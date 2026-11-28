@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Plantis_Zombie_Gangsters/board/detail/8518791",
   "howTo": "개임 내 프로필 -> 교환 -> 교환코드 입력 *교환 후 직접 획득됩니다~ 힘을 팍팍 충전하고 좀비 깡패들을 물리치세요! ✨",
   "postCount": 4,
-  "updatedAt": "2026-11-28T13:27:15.953Z",
+  "updatedAt": "2026-11-28T20:26:21.289Z",
   "codes": [
     {
       "code": "9VJ2H5",
@@ -16,16 +16,7 @@
       "expiry": "2026-12-03",
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "code": "2XQ4F9",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-14",
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "status": "active"
     },
     {
@@ -34,7 +25,16 @@
       "expiry": "2026-11-26",
       "postedAt": "2026-11-21",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
+      "status": "expired"
+    },
+    {
+      "code": "2XQ4F9",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-14",
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-11-29",
       "status": "expired"
     },
     {
@@ -43,7 +43,7 @@
       "expiry": "2026-11-12",
       "postedAt": "2026-11-07",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "status": "expired"
     },
     {
