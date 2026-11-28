@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-11-28T20:27:54.543Z",
+  "generatedAt": "2026-11-28T21:31:09.688Z",
   "today": "2026-11-29",
-  "todayNew": 0,
+  "todayNew": 3,
   "totals": {
     "games": 466,
-    "codes": 6727,
-    "active": 1164,
-    "expired": 5563,
+    "codes": 6730,
+    "active": 1156,
+    "expired": 5574,
     "withExpiry": 3862
   },
   "newByDate": [
-    {
-      "date": "2026-11-15",
-      "count": 23
-    },
     {
       "date": "2026-11-16",
       "count": 42
@@ -65,6 +61,10 @@
     {
       "date": "2026-11-28",
       "count": 57
+    },
+    {
+      "date": "2026-11-29",
+      "count": 3
     }
   ],
   "expiringSoon": [
@@ -94,7 +94,7 @@
     },
     {
       "slug": "genshin-impact",
-      "code": "ARCHONSANSWERS",
+      "code": "ArchonsAnswers",
       "expiry": "2026-11-29",
       "days": 0
     },
@@ -466,9 +466,9 @@
       "total": 29
     },
     {
-      "slug": "zenless-zone-zero",
-      "active": 12,
-      "total": 27
+      "slug": "blood-of-youth",
+      "active": 11,
+      "total": 34
     }
   ],
   "noImage": 109

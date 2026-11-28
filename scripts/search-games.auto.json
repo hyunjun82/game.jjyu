@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-11-28T13:22:43.154Z",
+  "generatedAt": "2026-11-28T21:11:18.070Z",
   "games": [
     {
       "slug": "three-kingdoms-senkiban",
@@ -13,6 +13,12 @@
       "loungeId": "Arcaine",
       "titleKo": "아르케인 온라인",
       "titleEn": "Arcaine"
+    },
+    {
+      "slug": "darkeden-r",
+      "loungeId": "DARKEDEN_R",
+      "titleKo": "다크에덴R",
+      "titleEn": "Darkeden R"
     },
     {
       "slug": "arknights-endfield",
@@ -33,10 +39,10 @@
       "titleEn": "Torchlight_Infinite"
     },
     {
-      "slug": "red-city",
-      "loungeId": "red_city",
-      "titleKo": "붉은 도시",
-      "titleEn": "Red City"
+      "slug": "marvel-rivals",
+      "loungeId": "Marvel_Rivals",
+      "titleKo": "마블 라이벌즈",
+      "titleEn": "Marvel Rivals"
     },
     {
       "slug": "oops-tomb-raid",
@@ -67,6 +73,54 @@
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
       "titleEn": "Echocalypse Scarlet Covenant"
+    },
+    {
+      "slug": "finalhunter",
+      "loungeId": "finalhunter",
+      "titleKo": "파이널 헌터",
+      "titleEn": "Finalhunter"
+    },
+    {
+      "slug": "fishclush",
+      "loungeId": "Fishclush",
+      "titleKo": "먹텐물꼬기",
+      "titleEn": "Fishclush"
+    },
+    {
+      "slug": "football-top-manager",
+      "loungeId": "Football_Top_Manager",
+      "titleKo": "풋볼 탑 매니저",
+      "titleEn": "Football Top Manager"
+    },
+    {
+      "slug": "gaiam",
+      "loungeId": "GAIAM",
+      "titleKo": "가이아M",
+      "titleEn": "Gaiam"
+    },
+    {
+      "slug": "game-of-money",
+      "loungeId": "Game_Of_Money",
+      "titleKo": "대표님을 부탁해",
+      "titleEn": "Game Of Money"
+    },
+    {
+      "slug": "weapon-master",
+      "loungeId": "WeaponMaster",
+      "titleKo": "웨폰마스터 키우기",
+      "titleEn": "Weapon Master"
+    },
+    {
+      "slug": "goblin-slayer",
+      "loungeId": "Goblin_Slayer",
+      "titleKo": "고블린 슬레이어 키우기",
+      "titleEn": "Goblin Slayer"
+    },
+    {
+      "slug": "god-slayer",
+      "loungeId": "God_Slayer",
+      "titleKo": "갓 슬레이어",
+      "titleEn": "God Slayer"
     },
     {
       "slug": "idle-king",
@@ -123,12 +177,6 @@
       "titleEn": "Samgukji_Kingdom"
     },
     {
-      "slug": "soul-land-second-coming",
-      "loungeId": "Soul_Land_Second_Coming",
-      "titleKo": "소울랜드:세컨드 커밍",
-      "titleEn": "Soul Land Second Coming"
-    },
-    {
       "slug": "star-of-the-overlord",
       "loungeId": "Star_of_the_Overlord",
       "titleKo": "패왕의별M",
@@ -141,28 +189,22 @@
       "titleEn": "Stone Three Kingdoms"
     },
     {
-      "slug": "striked-fixer",
-      "loungeId": "Striked_Fixer",
-      "titleKo": "내리침 해결사",
-      "titleEn": "Striked Fixer"
+      "slug": "warphero",
+      "loungeId": "warphero",
+      "titleKo": "워프히어로",
+      "titleEn": "Warphero"
     },
     {
-      "slug": "stylight",
-      "loungeId": "stylight",
-      "titleKo": "스타일라잇",
-      "titleEn": "Stylight"
+      "slug": "wild-hunt",
+      "loungeId": "Wild_Hunt",
+      "titleKo": "와일드헌트",
+      "titleEn": "Wild Hunt"
     },
     {
-      "slug": "sweethome",
-      "loungeId": "sweethome",
-      "titleKo": "스위트홈 : 욕망의 파편",
-      "titleEn": "Sweethome"
-    },
-    {
-      "slug": "wandering-mercenary-force",
-      "loungeId": "wandering_mercenary_force",
-      "titleKo": "방랑용병단",
-      "titleEn": "Wandering Mercenary Force"
+      "slug": "with",
+      "loungeId": "WITH",
+      "titleKo": "위드 : 신의 날개",
+      "titleEn": "With"
     },
     {
       "slug": "wtbk",

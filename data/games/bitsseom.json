@@ -5,16 +5,66 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-27T23:13:41.017Z",
+  "updatedAt": "2026-11-28T21:26:47.761Z",
   "codes": [
     {
       "code": "ZS7BM8J323",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-28",
+      "postedAt": "2026-11-27",
       "sourceUrl": "https://blog.naver.com/yellowicecream/224494225044",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "code": "LOVE5",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-15",
+      "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "code": "BITHUMB50",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-15",
+      "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "code": "ZTX1HEYU",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/sunflower-lab/224495326922",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "code": "2611WELCOME",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/sunflower-lab/224495326922",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "code": "FJ45NZYSB1",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/at_otter/224496132286",
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-11-29",
       "status": "active"
     },
     {
@@ -25,57 +75,7 @@
       "sourceUrl": "https://blog.naver.com/ldm4166/224490085568",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "code": "LOVE5",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-15",
-      "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
-      "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "code": "BITHUMB50",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-15",
-      "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
-      "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "code": "ZTX1HEYU",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/sunflower-lab/224495326922",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "code": "2611WELCOME",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/sunflower-lab/224495326922",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-28",
-      "status": "active"
-    },
-    {
-      "code": "FJ45NZYSB1",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-23",
-      "sourceUrl": "https://blog.naver.com/at_duck/224488979679",
-      "firstSeen": "2026-11-04",
-      "lastSeen": "2026-11-28",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "18H94MQRNF",

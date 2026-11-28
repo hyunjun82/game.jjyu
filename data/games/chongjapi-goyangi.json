@@ -5,18 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-27T23:11:50.652Z",
+  "updatedAt": "2026-11-28T21:25:10.886Z",
   "codes": [
-    {
-      "code": "CATGUN2609",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-14",
-      "sourceUrl": "https://blog.naver.com/mola__mola/224476481301",
-      "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-28",
-      "status": "active"
-    },
     {
       "code": "GUNCAT777",
       "reward": "",
@@ -24,7 +14,7 @@
       "postedAt": "2026-11-10",
       "sourceUrl": "https://blog.naver.com/mola__mola/224470860906",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "status": "expired"
     },
     {
@@ -34,7 +24,7 @@
       "postedAt": "2026-11-10",
       "sourceUrl": "https://blog.naver.com/mola__mola/224470860906",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "status": "expired"
     },
     {
@@ -65,6 +55,16 @@
       "sourceUrl": "https://blog.naver.com/rvaaymjivxtudk/224461187192",
       "firstSeen": "2026-11-01",
       "lastSeen": "2026-11-15",
+      "status": "expired"
+    },
+    {
+      "code": "CATGUN2609",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/mola__mola/224476481301",
+      "firstSeen": "2026-10-26",
+      "lastSeen": "2026-11-29",
       "status": "expired"
     }
   ]
