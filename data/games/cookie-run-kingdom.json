@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-29T10:55:15.427Z",
+  "updatedAt": "2026-11-29T19:17:35.831Z",
   "codes": [
+    {
+      "code": "HAPPYSONGKRANCRK",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-07",
+      "sourceUrl": "https://blog.naver.com/riwen/224468459791",
+      "firstSeen": "2026-11-15",
+      "lastSeen": "2026-11-30",
+      "status": "expired"
+    },
     {
       "code": "CRKREBIRTHLIVE",
       "reward": "",
@@ -14,8 +24,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477274435",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "TODEARESTFROMIHWAN",
@@ -24,8 +34,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477274435",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "SCOOPVOICEACTORS",
@@ -34,8 +44,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477274435",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "CRKKPDHCOLLABNOW",
@@ -44,27 +54,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477274435",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "code": "CRKCHRONOSLIVE26",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-15",
-      "sourceUrl": "https://blog.naver.com/naakey/224477274435",
-      "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "code": "HAPPYSONGKRANCRK",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-07",
-      "sourceUrl": "https://blog.naver.com/riwen/224468459791",
-      "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -74,7 +64,7 @@
       "postedAt": "2026-11-07",
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -84,7 +74,7 @@
       "postedAt": "2026-11-07",
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -94,7 +84,7 @@
       "postedAt": "2026-11-07",
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -104,7 +94,7 @@
       "postedAt": "2026-11-07",
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -114,7 +104,7 @@
       "postedAt": "2026-11-07",
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -178,13 +168,23 @@
       "status": "expired"
     },
     {
+      "code": "CRKCHRONOSLIVE26",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-15",
+      "sourceUrl": "https://blog.naver.com/naakey/224477274435",
+      "firstSeen": "2026-10-03",
+      "lastSeen": "2026-11-30",
+      "status": "expired"
+    },
+    {
       "code": "MISSEARTHBREAD26",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-07",
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -194,7 +194,7 @@
       "postedAt": "2026-11-07",
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {

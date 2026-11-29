@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-11-29T10:45:57.108Z",
+  "generatedAt": "2026-11-29T19:07:36.896Z",
   "games": [
     {
       "slug": "three-kingdoms-senkiban",
@@ -15,22 +15,10 @@
       "titleEn": "Arcaine"
     },
     {
-      "slug": "darkeden-r",
-      "loungeId": "DARKEDEN_R",
-      "titleKo": "다크에덴R",
-      "titleEn": "Darkeden R"
-    },
-    {
       "slug": "arknights-endfield",
       "loungeId": "Arknights_Endfield",
       "titleKo": "명일방주: 엔드필드",
       "titleEn": "Arknights_Endfield"
-    },
-    {
-      "slug": "tales-runner-rpg",
-      "loungeId": "TalesRunnerRPG",
-      "titleKo": "테일즈런너RPG",
-      "titleEn": "Tales Runner Rpg"
     },
     {
       "slug": "torchlight-infinite-kr",
@@ -39,52 +27,22 @@
       "titleEn": "Torchlight_Infinite"
     },
     {
+      "slug": "tales-runner-rpg",
+      "loungeId": "TalesRunnerRPG",
+      "titleKo": "테일즈런너RPG",
+      "titleEn": "Tales Runner Rpg"
+    },
+    {
+      "slug": "the-tale-of-five-kingdoms2",
+      "loungeId": "THE_TALE_OF_FIVE_KINGDOMS2",
+      "titleKo": "다섯 왕국 이야기2",
+      "titleEn": "The Tale Of Five Kingdoms2"
+    },
+    {
       "slug": "oops-tomb-raid",
       "loungeId": "Oops_Tomb_Raid",
       "titleKo": "어쩌다 도굴",
       "titleEn": "Oops Tomb Raid"
-    },
-    {
-      "slug": "angel-knights",
-      "loungeId": "Angel_Knights",
-      "titleKo": "엔젤나이츠",
-      "titleEn": "Angel Knights"
-    },
-    {
-      "slug": "bum-the-age-of-romance",
-      "loungeId": "BUM_The_age_of_Romance",
-      "titleKo": "범:낭만의 시대",
-      "titleEn": "Bum The Age Of Romance"
-    },
-    {
-      "slug": "cabal-red",
-      "loungeId": "CABAL_RED",
-      "titleKo": "카발RED",
-      "titleEn": "Cabal Red"
-    },
-    {
-      "slug": "catoutdoor",
-      "loungeId": "catoutdoor",
-      "titleKo": "숲속 고양이마을",
-      "titleEn": "Catoutdoor"
-    },
-    {
-      "slug": "clash-summoners",
-      "loungeId": "Clash_Summoners",
-      "titleKo": "클래시 서머너즈",
-      "titleEn": "Clash Summoners"
-    },
-    {
-      "slug": "disgaea-rpg",
-      "loungeId": "DISGAEA_RPG",
-      "titleKo": "마계전기 DISGAEA RPG",
-      "titleEn": "Disgaea Rpg"
-    },
-    {
-      "slug": "disney-realm-breakers",
-      "loungeId": "Disney_Realm_Breakers",
-      "titleKo": "디즈니 렐름 브레이커스",
-      "titleEn": "Disney Realm Breakers"
     },
     {
       "slug": "dokkaebi-girl",
@@ -93,10 +51,10 @@
       "titleEn": "Dokkaebi Girl"
     },
     {
-      "slug": "dothero",
-      "loungeId": "dothero",
-      "titleKo": "도트 공주들 구하기",
-      "titleEn": "Dothero"
+      "slug": "dragon-rider-idle",
+      "loungeId": "Dragon_Rider_Idle",
+      "titleKo": "드래곤 라이더 키우기",
+      "titleEn": "Dragon Rider Idle"
     },
     {
       "slug": "dragonblade-grow",
@@ -111,10 +69,70 @@
       "titleEn": "Dragonheir"
     },
     {
+      "slug": "dragoon-of-the-wind",
+      "loungeId": "Dragoon_Of_The_Wind",
+      "titleKo": "바람의 드래군M",
+      "titleEn": "Dragoon Of The Wind"
+    },
+    {
+      "slug": "dungeonand-breaker",
+      "loungeId": "DungeonandBreaker",
+      "titleKo": "던전앤브레이커",
+      "titleEn": "Dungeonand Breaker"
+    },
+    {
+      "slug": "dungeon-dungeon",
+      "loungeId": "DungeonDungeon",
+      "titleKo": "던전던전",
+      "titleEn": "Dungeon Dungeon"
+    },
+    {
+      "slug": "dwarfidlerpg",
+      "loungeId": "Dwarfidlerpg",
+      "titleKo": "드워프 키우기 : 방치형RPG",
+      "titleEn": "Dwarfidlerpg"
+    },
+    {
+      "slug": "dx-awaken",
+      "loungeId": "dx_awaken",
+      "titleKo": "DX: 각성자들",
+      "titleEn": "Dx Awaken"
+    },
+    {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
       "titleEn": "Echocalypse Scarlet Covenant"
+    },
+    {
+      "slug": "eggmon",
+      "loungeId": "eggmon",
+      "titleKo": "에그몬 월드:저니",
+      "titleEn": "Eggmon"
+    },
+    {
+      "slug": "elfidle",
+      "loungeId": "elfidle",
+      "titleKo": "엘프키우기",
+      "titleEn": "Elfidle"
+    },
+    {
+      "slug": "eternal-three-kingdoms",
+      "loungeId": "Eternal_Three_Kingdoms",
+      "titleKo": "이터널삼국지",
+      "titleEn": "Eternal Three Kingdoms"
+    },
+    {
+      "slug": "fantasysamgook",
+      "loungeId": "fantasysamgook",
+      "titleKo": "판타지 삼국",
+      "titleEn": "Fantasysamgook"
+    },
+    {
+      "slug": "fresh-rpg",
+      "loungeId": "FreshRPG",
+      "titleKo": "싱싱한RPG : 강남상어 키우기",
+      "titleEn": "Fresh Rpg"
     },
     {
       "slug": "idle-king",
@@ -189,16 +207,16 @@
       "titleEn": "wtbk"
     },
     {
-      "slug": "zombie-hunter",
-      "loungeId": "ZombieHunter",
-      "titleKo": "이세계 좀비 헌터",
-      "titleEn": "Zombie Hunter"
-    },
-    {
       "slug": "tree-world",
       "loungeId": "Tree_World",
       "titleKo": "숲의 소환단:방치형 판타지 수집 RPG",
       "titleEn": "Tree_World"
+    },
+    {
+      "slug": "gfllc-kr",
+      "loungeId": "GFLLC_KR",
+      "titleKo": "소녀전선: 블루코버넌트",
+      "titleEn": "Gfllc Kr"
     }
   ]
 }

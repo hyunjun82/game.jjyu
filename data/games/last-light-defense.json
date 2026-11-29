@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Last_Light_Defense/board/detail/7638085",
   "howTo": "",
   "postCount": 2,
-  "updatedAt": "2026-11-29T10:47:51.230Z",
+  "updatedAt": "2026-11-29T19:09:39.285Z",
   "codes": [
     {
       "code": "TURKEY",
@@ -16,7 +16,7 @@
       "expiry": "2026-12-30",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "active"
     },
     {
@@ -25,16 +25,7 @@
       "expiry": "2027-01-30",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-29",
-      "status": "active"
-    },
-    {
-      "code": "HALLOWEEN",
-      "reward": "",
-      "expiry": "2026-11-29",
-      "postedAt": "2026-03-10",
-      "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "active"
     },
     {
@@ -43,7 +34,7 @@
       "expiry": "2026-12-30",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "active"
     },
     {
@@ -52,7 +43,7 @@
       "expiry": "2026-12-30",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "active"
     },
     {
@@ -61,7 +52,7 @@
       "expiry": "2027-01-01",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "active"
     },
     {
@@ -72,6 +63,15 @@
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-11-09",
       "status": "active"
+    },
+    {
+      "code": "HALLOWEEN",
+      "reward": "",
+      "expiry": "2026-11-29",
+      "postedAt": "2026-03-10",
+      "firstSeen": "2026-10-30",
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "PURRFECT",
@@ -88,7 +88,7 @@
       "expiry": "2026-05-31",
       "postedAt": "2026-05-08",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -97,7 +97,7 @@
       "expiry": "2026-09-29",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -106,7 +106,7 @@
       "expiry": "2026-09-29",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -115,7 +115,7 @@
       "expiry": "2026-09-29",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -124,7 +124,7 @@
       "expiry": "2026-09-29",
       "postedAt": "2026-03-10",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "expired"
     }
   ]

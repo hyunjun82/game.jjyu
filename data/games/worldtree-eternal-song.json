@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-29T11:04:21.424Z",
+  "updatedAt": "2026-11-29T19:27:10.696Z",
   "codes": [
     {
       "code": "SONG1028",
@@ -14,8 +14,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477275325",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "WELCOMESONG",
@@ -24,8 +24,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477275325",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "WORLDTREE",
@@ -34,8 +34,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477275325",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "WORLDSONG2026",
@@ -44,8 +44,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477275325",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "YGGDRASILGO",
@@ -54,8 +54,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/naakey/224477275325",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     }
   ]
 }

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-29T11:03:39.335Z",
+  "updatedAt": "2026-11-29T19:26:30.636Z",
   "codes": [
     {
       "code": "ZMQRQK7THD",
@@ -14,7 +14,7 @@
       "postedAt": "2026-11-18",
       "sourceUrl": "https://blog.naver.com/jonges_/224481940060",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-11-18",
       "sourceUrl": "https://blog.naver.com/jonges_/224481940060",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-11-29",
+      "lastSeen": "2026-11-30",
       "status": "active"
     },
     {
@@ -34,8 +34,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "EXILIUM2026",
@@ -44,8 +44,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "VIPCOMMANDER",
@@ -54,8 +54,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "GROZA01GIFT",
@@ -64,8 +64,8 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-11-29",
-      "status": "active"
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     }
   ]
 }
