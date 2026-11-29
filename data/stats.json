@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-28T21:31:09.688Z",
+  "generatedAt": "2026-11-29T02:45:45.456Z",
   "today": "2026-11-29",
-  "todayNew": 3,
+  "todayNew": 8,
   "totals": {
     "games": 466,
-    "codes": 6730,
-    "active": 1156,
-    "expired": 5574,
-    "withExpiry": 3862
+    "codes": 6735,
+    "active": 1157,
+    "expired": 5578,
+    "withExpiry": 3865
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-11-29",
-      "count": 3
+      "count": 8
     }
   ],
   "expiringSoon": [
@@ -452,13 +452,13 @@
     },
     {
       "slug": "busy-savior",
-      "active": 12,
-      "total": 41
+      "active": 13,
+      "total": 42
     },
     {
       "slug": "byeolbyeol-hero",
-      "active": 12,
-      "total": 15
+      "active": 13,
+      "total": 16
     },
     {
       "slug": "sword-frontier",
