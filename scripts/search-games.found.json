@@ -498,6 +498,19 @@
       "titleEn": "Echocalypse_Scarlet_Covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "found": "2026-11-28"
+    },
+    {
+      "slug": "bunggoe3rd",
+      "titleKo": "붕괴3rd",
+      "titleEn": "bunggoe3rd",
+      "found": "2026-11-30"
+    },
+    {
+      "slug": "pathtonowherekr",
+      "titleKo": "무기미도",
+      "titleEn": "pathtonowherekr",
+      "loungeId": "pathtonowherekr",
+      "found": "2026-11-30"
     }
   ],
   "rejected": [
