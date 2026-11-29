@@ -1,16 +1,16 @@
 {
- "generatedAt": "2026-11-28T07:32:35.712Z",
- "window": "20261126~20261128",
+ "generatedAt": "2026-11-29T07:06:47.615Z",
+ "window": "20261127~20261129",
  "lounges": 2418,
- "posts": 722,
- "couponPosts": 76,
+ "posts": 503,
+ "couponPosts": 54,
  "fixedTracked": [
-  "천지겁 | 2026December | 12월 달력 공유 | 2026년 마지막 한 달도 힘내세요!💪 (깜짝 선",
+  "그놈은 드래곤 | Heartpiercer | [토키사키 쿠루미] 다트가 빗나갔다고요? 후후, 계획대로랍니다 (교환 코",
+  "올림포스X아스가르드 총력전 | 1OAPYS1 | [올림포스X아스가르드 총력전] 11월 29일 플레이스토어 1위 등극&쿠폰",
   "솔리온 | SOLIONACT5UPDAT | Act.5 업데이트 「아홉 겹 하늘」 신규 마을 · 보스 · 레이드 추가"
  ],
  "addedLounges": [],
  "labelOnly": [
-  "이사만루26 | 2026-11-26 | [이벤트] 키워드 쿠폰 이벤트 안내 (보상 상향)",
   "애니멀 가든 | 2026-11-28 | [주말코드]🎁깜짝 선물 코드 안내🎁",
   "뱅드림! 아워 노트 | 2026-11-28 | 🎁 AGF 2026 참가 기념 특별 보상 안내 🎁(AGF 초대권 추첨 이벤트 포함)",
   "바이오하자드 서바이벌 유닛 | 2026-11-27 | ◤ 『BIOHAZARD Survival Unit』 특별 기프트 코드 배포 ◢",
@@ -18,28 +18,13 @@
   "드래곤 나이트 키우기 : 방치형 RPG | 2026-11-27 | [안내] v5.0.0 업데이트 GM 노트",
   "드래곤에어 : 침묵의 신 | 2026-11-27 | 【이벤트】 <드래곤에어: 침묵의 신> '드래곤에어 계열별 티어리스트' 위크 오픈! 📊⚔️",
   "드림 가든: 추억의 힐링 경영 | 2026-11-27 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
-  "드림 가든: 추억의 힐링 경영 | 2026-11-26 | 🌟【댓글 이벤트 | 밤비의 새로운 모습】🌟",
   "포트리스3 BLUE | 2026-11-28 | [LIVE] 2026 FPL 마스터즈 결승전 생중계 안내",
   "귀혼키우기 | 2026-11-27 | 🎟️귀혼 키우기 정식 오픈 기념 영상! 쿠폰도 받아가세요!~",
-  "NBA 2K Mobile - 모바일 농구 게임 | 2026-11-26 | [이벤트] Blueprints 획득 인증 이벤트!",
   "슬라임 군단 | 2026-11-28 | [이벤트]셀카 찾기! 정답을 맞혀라!",
   "잔불의 기사 키우기: 방치형 RPG | 2026-11-27 | [공지] ⏰ 출시 D-3! 11월 30일(월) 오후 3시 서버 오픈",
-  "타워 오브 판타지 | 2026-11-26 | 6.5 버전 「시간의 뒷면에 숨겨진 답」 일러스트 공모전 시작!",
-  "Total Football - 25/26 시즌 | 2026-11-27 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (11/30 ~ 12/6)",
-  "트릭컬 리바이브 | 2026-11-26 | [쿠폰] PC 클라이언트 출시 기념 쿠폰 안내(~12월 10일)",
-  "열혈강호: 넥스트 | 2026-11-26 | 【추수감사절 기념 쿠폰 공개】 특별한 선물을 받아 가세요!"
+  "Total Football - 25/26 시즌 | 2026-11-27 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (11/30 ~ 12/6)"
  ],
  "imageOnly": [
-  {
-   "game": "이사만루26",
-   "loungeId": "24manru3",
-   "feedId": 8510788,
-   "date": "2026-11-26",
-   "title": "[이벤트] 키워드 쿠폰 이벤트 안내 (보상 상향)",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjA0MzBfMjI0/MDAxNzc3NTM0NzcwNDY2.CSm8ZFCd0wT-k47m3MPt5FNZr1grZXpOpen5EUIt-vgg.WxHgEMfl930Wrauk3_KW7UgQKR3SQR3AQrTQq7CzEUIg.JPEG/event.jpg?type=w1678"
-   ]
-  },
   {
    "game": "애니멀 가든",
    "loungeId": "Animals_Garden",
@@ -73,20 +58,6 @@
    ]
   },
   {
-   "game": "레알팜 크래프트",
-   "loungeId": "REALFARM_CRAFT",
-   "feedId": 8511927,
-   "date": "2026-11-26",
-   "title": "🎁[레알쿠폰 9차 특별 이벤트 사전 안내] (12/09 ~ 12/22)🎁",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfMTMx/MDAxNzk1NjY4NTM4ODUy.O1R9X1seEax345EN_aL84hmTd7IQhhrk_B2_7iYnd0Eg.zd4A9CrYbQz57GmIagcUhOiar68QJnDwUNwYMEHhw74g.PNG/%EA%B7%B8%EB%A6%BC1.png?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfNDUg/MDAxNzk1NjY4NTcwOTg4.dyx3lv4dSO_cdxLNOrxDE0dvQsHvfMjpLvxvPoqHZGAg.mVF-nOfO6mVE5cYY5VVcuCADuQWh58gRwjw34vx--o0g.PNG/%EA%B7%B8%EB%A6%BC2.png?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfNDMg/MDAxNzk1NjY4NTkwNjM2.eqhIVhgu3DUmbMvRTGHN4zdIBPUfuIoXAvrQH6vLxo4g.-Jfi9yfMGUxaBD3AFmlA8gadQSLoc9zNxANVmEqyon0g.PNG/%EA%B7%B8%EB%A6%BC3.png?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjMg/MDAxNzk1NjY4NjExNjg3.Xb2dG2j-K6AvaItxcP6Loyb1z9d8IKp8dLOTcp5mmzgg.AxUxLSRjay1CHIyJyR69BfIi2NqM8irh1yIXkPCBCJwg.PNG/%EA%B7%B8%EB%A6%BC4.png?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfNjEg/MDAxNzk1NjY4NjI3ODgy.PxX5O7K8CZob2_5w7i75eI9cNzOrhBTK0TQ2jFilsIUg.M3YRWKCNYodKNgFcTflPam-7zwLZnxBG-mini7AbFjwg.PNG/%EA%B7%B8%EB%A6%BC5.png?type=w1678"
-   ]
-  },
-  {
    "game": "솔리온",
    "loungeId": "SOLION",
    "feedId": 8515187,
@@ -94,28 +65,6 @@
    "title": "Act.5 업데이트 기념 쿠폰 링크",
    "images": [
     "https://nng-phinf.pstatic.net/MjAyNjExMjdfNzAg/MDAxNzk1NzQ4NjkwODQ3.ymsXOBGjXBXfMYe49cqZrOWEkUWt7FJVsNah0Ktvzy0g.W6SeyKnM_hQDbiEdyFyp3cjRO8OcpaoluDcnt8uTc0kg.JPEG/v50_banner_%EB%A0%88%EC%9D%B4%EB%93%9C%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8.jpg?type=w1678"
-   ]
-  },
-  {
-   "game": "트릭컬 리바이브",
-   "loungeId": "Trickcal",
-   "feedId": 8512297,
-   "date": "2026-11-26",
-   "title": "[쿠폰] PC 클라이언트 출시 기념 쿠폰 안내(~12월 10일)",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjE3/MDAxNzk1NjgxMjU0Njk1._0xConllXM4j2nwrigVn0avzV4FCulPxrSC01cEZ9kgg.YHUOzGtGly43xiAlJsvrnnvqGUyMlHBsR-dke1b7FzAg.GIF/3.gif?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfMTk0/MDAxNzk1NjgxMjczNzY5.Raz23Fhco_9V55F4EGFZpNAAKEpnr6MG7NqQlJFCMtQg.VQkPwSqUPBX9ilsryg4bS1NclXLY753LFIyagkA-Aukg.GIF/1.gif?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjExMjZfOTQg/MDAxNzk1NjgxMjQ4NjMy.4Aooq-ESROCuIXaZaVxUNHB5tEVKgmRL5z6xUOw21K4g.ngJ1MKx5MU_Nw4wJ_6fCNFpWtoXDvCJVIU6cxSJY5fUg.PNG/3_3.png?type=w1678"
-   ]
-  },
-  {
-   "game": "열혈강호: 넥스트",
-   "loungeId": "yulgang_next",
-   "feedId": 8510665,
-   "date": "2026-11-26",
-   "title": "【추수감사절 기념 쿠폰 공개】 특별한 선물을 받아 가세요!",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjExMjRfNTgg/MDAxNzk1NTE0NDg0MDQ1.y0lnkpj_edDon4kjYAAT09bQOBQ3gVlWA7KZw54aC74g.kTsIvi3VQcnK7CyEItz2SXABJHUxgeLqVxaQxcbnWx4g.PNG/%E5%85%AC%E5%91%8A%E5%9B%BE-800x160.png?type=w1678"
    ]
   }
  ]

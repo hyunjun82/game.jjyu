@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-29T02:36:13.369Z",
+  "updatedAt": "2026-11-29T07:24:02.257Z",
   "codes": [
     {
       "code": "PTHELLOAUTUMN",
@@ -38,27 +38,37 @@
       "status": "active"
     },
     {
-      "code": "PTHALLOWEENTRICK",
+      "code": "PTMERGEHOTEL",
       "reward": "",
-      "expiry": "2026-11-15",
-      "postedAt": "2026-10-30",
-      "sourceUrl": "https://blog.naver.com/neopgame/224459040794",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-11",
+      "sourceUrl": "https://blog.naver.com/laakaaa/224472778039",
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-11-29",
-      "status": "expired"
+      "status": "active"
+    },
+    {
+      "code": "PTHALLOWEENTRICK",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-11",
+      "sourceUrl": "https://blog.naver.com/laakaaa/224472778039",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "code": "PTWITHYAMINORA",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-11",
+      "sourceUrl": "https://blog.naver.com/laakaaa/224472778039",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-11-29",
+      "status": "active"
     },
     {
       "code": "SETEMOTEFREE",
-      "reward": "",
-      "expiry": "2026-11-15",
-      "postedAt": "2026-10-30",
-      "sourceUrl": "https://blog.naver.com/neopgame/224459040794",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-29",
-      "status": "expired"
-    },
-    {
-      "code": "PTMERGEHOTEL",
       "reward": "",
       "expiry": "2026-11-15",
       "postedAt": "2026-10-30",
@@ -79,16 +89,6 @@
     },
     {
       "code": "PTWELCOME1",
-      "reward": "",
-      "expiry": "2026-11-15",
-      "postedAt": "2026-10-30",
-      "sourceUrl": "https://blog.naver.com/neopgame/224459040794",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-29",
-      "status": "expired"
-    },
-    {
-      "code": "PTWITHYAMINORA",
       "reward": "",
       "expiry": "2026-11-15",
       "postedAt": "2026-10-30",

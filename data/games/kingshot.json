@@ -5,15 +5,15 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-29T02:38:09.248Z",
+  "updatedAt": "2026-11-29T07:26:04.302Z",
   "codes": [
     {
-      "code": "THANKS4WORK",
+      "code": "GOBBLE",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
-      "firstSeen": "2026-11-24",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
+      "firstSeen": "2026-11-29",
       "lastSeen": "2026-11-29",
       "status": "active"
     },
@@ -21,8 +21,18 @@
       "code": "KS27TGS",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-11-29",
+      "status": "active"
+    },
+    {
+      "code": "THANKS4WORK",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-11-29",
       "status": "active"
@@ -31,8 +41,8 @@
       "code": "FORTHEKINGDOM",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
       "status": "active"
@@ -41,8 +51,8 @@
       "code": "KS1104",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/danbong23/224466384929",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-11-29",
       "status": "active"
@@ -58,21 +68,11 @@
       "status": "active"
     },
     {
-      "code": "GOBBLE",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/danbong23/224466384929",
-      "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-29",
-      "status": "expired"
-    },
-    {
       "code": "SAYHIHI",
       "reward": "",
       "expiry": "2026-11-26",
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-11-29",
       "status": "expired"
@@ -81,8 +81,8 @@
       "code": "1T1G2D2",
       "reward": "",
       "expiry": "2026-11-25",
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-11-29",
       "status": "expired"
@@ -101,8 +101,8 @@
       "code": "11OFFICIALSTORE08",
       "reward": "",
       "expiry": "2026-11-13",
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/danbong23/224466384929",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-29",
       "status": "expired"
@@ -111,20 +111,20 @@
       "code": "KS1102",
       "reward": "",
       "expiry": "2026-11-05",
-      "postedAt": "2026-11-03",
-      "sourceUrl": "https://blog.naver.com/jonges_/224462939132",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "status": "expired"
     },
     {
       "code": "TREAT4U",
       "reward": "",
       "expiry": "2026-11-05",
-      "postedAt": "2026-11-03",
-      "sourceUrl": "https://blog.naver.com/jonges_/224462939132",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-11-28",
+      "lastSeen": "2026-11-29",
       "status": "expired"
     },
     {
