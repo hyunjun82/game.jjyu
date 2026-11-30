@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T21:01:04.962Z",
+  "generatedAt": "2026-11-30T02:01:59.141Z",
   "today": "2026-11-30",
-  "todayNew": 19,
+  "todayNew": 23,
   "totals": {
     "games": 469,
-    "codes": 6760,
-    "active": 1148,
+    "codes": 6764,
+    "active": 1152,
     "expired": 5612,
-    "withExpiry": 3876
+    "withExpiry": 3878
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 19
+      "count": 23
     }
   ],
   "expiringSoon": [
@@ -406,14 +406,14 @@
       "total": 20
     },
     {
+      "slug": "randomgarden",
+      "active": 19,
+      "total": 19
+    },
+    {
       "slug": "raas",
       "active": 18,
       "total": 20
-    },
-    {
-      "slug": "randomgarden",
-      "active": 18,
-      "total": 18
     },
     {
       "slug": "apex-girls",

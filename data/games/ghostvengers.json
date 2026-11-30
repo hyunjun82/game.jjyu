@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNTEyMjJfNjkg/MDAxNzY2MzY4NDYxMzQ3.qWMN0mlr-wswu-xtQFWdxwv8YyFxYF1ru_otqXkPwFYg.0QdCDv4k6OH9Un5KX4Ov_UvghUBVDbt3yeVdJ4IxZS4g.PNG/%E5%85%AC%E5%91%8A-%E7%89%B9%E6%AE%8A%E7%A4%BC%E5%8C%85%E7%A0%811000x220.png",
   "source": "naver-lounge",
   "loungeId": "Ghostvengers",
-  "sourceUrl": "https://game.naver.com/lounge/Ghostvengers/board/detail/8498996",
+  "sourceUrl": "https://game.naver.com/lounge/Ghostvengers/board/detail/8525540",
   "howTo": "1. 좌측 상단의 프로필 아이콘 2. 하단의 [설정] → [교환코드] 3. 교환코드(쿠폰) 입력 4. 보상 아이템 확인 🔴주의사항",
-  "postCount": 1617,
-  "updatedAt": "2026-11-29T20:56:44.898Z",
+  "postCount": 1618,
+  "updatedAt": "2026-11-30T01:38:46.127Z",
   "codes": [
+    {
+      "code": "CSU9TUK6",
+      "reward": "",
+      "expiry": "2026-12-06",
+      "postedAt": "2026-11-30",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "status": "active"
+    },
     {
       "code": "WDWX3UGE",
       "reward": "",
@@ -317,19 +326,19 @@
       "status": "expired"
     },
     {
-      "code": "UL64IRHC",
+      "code": "WC2026",
       "reward": "",
-      "expiry": "2026-05-03",
-      "postedAt": "2026-04-27",
+      "expiry": "2026-06-30",
+      "postedAt": "2026-06-12",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
-      "code": "WC2026",
+      "code": "UL64IRHC",
       "reward": "",
-      "expiry": "2026-06-30",
-      "postedAt": "2026-06-12",
+      "expiry": "2026-05-03",
+      "postedAt": "2026-04-27",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-11-30",
       "status": "expired"
