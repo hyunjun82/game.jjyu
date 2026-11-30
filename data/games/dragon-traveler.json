@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjA2MTJfMTg1/MDAxNzgxMjM0MjcxODUz.4dbOlDOC-f9nVnTRHuyNyDssYyaZ5IwqVnugx4kIm_gg.P1PG42OeL64P0Gsgar4vElDuXIjcaUNNYlLbafM-mkIg.PNG/2_%EB%8C%80%ED%91%9C_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD.png",
   "source": "naver-lounge",
   "loungeId": "Dragon_Traveler",
-  "sourceUrl": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8522681",
+  "sourceUrl": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8525967",
   "howTo": "",
   "postCount": 72,
-  "updatedAt": "2026-11-30T01:40:23.417Z",
+  "updatedAt": "2026-11-30T08:31:35.311Z",
   "codes": [
+    {
+      "code": "SQKSJNJSHW",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-11-30",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-11-30",
+      "status": "active"
+    },
     {
       "code": "Heartpiercer",
       "reward": "",
@@ -758,24 +767,6 @@
       "status": "expired"
     },
     {
-      "code": "888GIFT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-01-18",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "666GIFT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-01-18",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
       "code": "DHZSPLMXS",
       "reward": "",
       "expiry": "2026-10-06",
@@ -789,6 +780,24 @@
       "reward": "",
       "expiry": "2026-10-06",
       "postedAt": "2026-08-20",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-11-30",
+      "status": "expired"
+    },
+    {
+      "code": "888GIFT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-01-18",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-11-30",
+      "status": "expired"
+    },
+    {
+      "code": "666GIFT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-01-18",
       "firstSeen": "2026-09-28",
       "lastSeen": "2026-11-30",
       "status": "expired"

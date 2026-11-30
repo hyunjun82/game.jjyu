@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-30T02:01:59.141Z",
+  "generatedAt": "2026-11-30T08:34:19.488Z",
   "today": "2026-11-30",
-  "todayNew": 23,
+  "todayNew": 73,
   "totals": {
-    "games": 469,
-    "codes": 6764,
-    "active": 1152,
-    "expired": 5612,
-    "withExpiry": 3878
+    "games": 471,
+    "codes": 6814,
+    "active": 1205,
+    "expired": 5609,
+    "withExpiry": 3904
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 23
+      "count": 73
     }
   ],
   "expiringSoon": [
@@ -372,13 +372,13 @@
   "topGames": [
     {
       "slug": "soul-eater-idle",
-      "active": 42,
-      "total": 43
+      "active": 43,
+      "total": 44
     },
     {
       "slug": "rogw-remains-of-gods",
-      "active": 36,
-      "total": 36
+      "active": 37,
+      "total": 37
     },
     {
       "slug": "echocalypse-scarlet-covenant",
@@ -392,8 +392,8 @@
     },
     {
       "slug": "dungeon-hunter6-awakening",
-      "active": 22,
-      "total": 48
+      "active": 23,
+      "total": 49
     },
     {
       "slug": "sodeu-obeu-konbalraria",
@@ -411,14 +411,14 @@
       "total": 19
     },
     {
+      "slug": "apex-girls",
+      "active": 18,
+      "total": 73
+    },
+    {
       "slug": "raas",
       "active": 18,
       "total": 20
-    },
-    {
-      "slug": "apex-girls",
-      "active": 17,
-      "total": 72
     },
     {
       "slug": "solo-leveling-arise",
@@ -471,5 +471,5 @@
       "total": 29
     }
   ],
-  "noImage": 111
+  "noImage": 112
 }
