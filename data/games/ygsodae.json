@@ -2,14 +2,23 @@
   "slug": "ygsodae",
   "titleEn": "Ygsodae",
   "titleKo": "요괴잡이소대",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEwMzBfMjY1/MDAxNzkzMzU1NDUyODU3.CaEf0k93fdonhgTccXyn8_eFFOkIhG71ASEd9XNmz4wg.PX3yxxs186pSdNgJlp1gnqYEKeJQQubhUGIzbs8uUMcg.PNG/sodae_lounge_preview_event_all.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjExMTNfMTA1/MDAxNzk0NTM4MDI0MTA1.VpHH6AhVvvYud8AxvIfkldd1pyKjxtMQu8IbikgCYVsg.cLE99ZRDXIOfPo4mNFeEnOptaj8n-LuhJTviATCahkgg.PNG/sodae_lounge_preview_event_all.png",
   "source": "naver-lounge",
   "loungeId": "ygsodae",
-  "sourceUrl": "https://game.naver.com/lounge/ygsodae/board/detail/8395051",
-  "howTo": "🔸11월 특별선물 쿠폰 보상 쿠폰 코드 쿠폰 보상 유효 기간 월동준비",
-  "postCount": 12,
-  "updatedAt": "2026-11-30T23:57:24.877Z",
+  "sourceUrl": "https://game.naver.com/lounge/ygsodae/board/detail/8529561",
+  "howTo": "🔸12월 특별선물 쿠폰 보상 쿠폰 코드 쿠폰 보상 유효 기간 한해마무리",
+  "postCount": 13,
+  "updatedAt": "2026-12-01T02:26:28.680Z",
   "codes": [
+    {
+      "code": "한해마무리",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "status": "active"
+    },
     {
       "code": "1주년선물",
       "reward": "",
