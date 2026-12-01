@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-11-30T11:13:02.264Z",
-  "today": "2026-11-30",
-  "todayNew": 77,
+  "generatedAt": "2026-12-01T00:20:21.401Z",
+  "today": "2026-12-01",
+  "todayNew": 9,
   "totals": {
     "games": 471,
-    "codes": 6818,
-    "active": 1210,
-    "expired": 5608,
-    "withExpiry": 3906
+    "codes": 6827,
+    "active": 1072,
+    "expired": 5755,
+    "withExpiry": 3913
   },
   "newByDate": [
-    {
-      "date": "2026-11-17",
-      "count": 52
-    },
     {
       "date": "2026-11-18",
       "count": 55
@@ -65,307 +61,311 @@
     {
       "date": "2026-11-30",
       "count": 77
+    },
+    {
+      "date": "2026-12-01",
+      "count": 9
     }
   ],
   "expiringSoon": [
     {
-      "slug": "32-heroes",
-      "code": "2026HALLOWEEN",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "9-up-probaseball",
-      "code": "9up11solo",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "9-up-probaseball",
-      "code": "26kbochampion",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "acecraft",
-      "code": "EDITHLOOT",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "astro-defenders",
-      "code": "GALAXYGUARD",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "blood-of-youth",
-      "code": "EXAMFIGHTING",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "blood-of-youth",
-      "code": "GANGHO76138420",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "blood-of-youth",
-      "code": "GANGHO42851796",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "blood-of-youth",
-      "code": "GANGHO1111",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "blood-of-youth",
-      "code": "GANGHO73190528",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "blood-of-youth",
-      "code": "GANGHO58241673",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "blood-of-youth",
-      "code": "HALLOWEEN26",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "bunggoe3rd",
-      "code": "QPAS261QC8",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "busy-savior",
-      "code": "y9cn5lqe",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "busy-savior",
-      "code": "b6xp2jhd",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "busy-savior",
-      "code": "r3tk7wfa",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "busy-savior",
-      "code": "m8qz4nvc",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "cheonsangbi-m",
-      "code": "1003BMDEV11",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "V26A7K9P2X4B",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "V26K8M4Q7X2P",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "V26Q7M2X9K4P",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "STARTWITHGENIE",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "TRAININGSTART",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "V26STARTPACK",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "V26A7K9P3XQ2",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "com2us-pro-baseball-v22",
-      "code": "K8R3V7N2Q9X5",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "cookie-run-crumble",
-      "code": "CRUMBLEBESTPLAY",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "cookie-run-crumble",
-      "code": "CAINECOOKIEKNOWS",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "cookie-run-crumble",
-      "code": "COOKIERUNCRUMBLENO1",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "cookie-run-crumble",
-      "code": "COOKIERUNCRUMBLE1ST",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "cross-idle-rpg",
-      "code": "VALKYR2026",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "devil-2m",
-      "code": "dexmn1123",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "do-e-dungeon-of-exile",
-      "code": "HALLOWEEN2026",
-      "expiry": "2026-11-30",
-      "days": 0
-    },
-    {
-      "slug": "doomsday-last-survivors-kr",
-      "code": "TRICKORTREAT",
-      "expiry": "2026-11-30",
+      "slug": "boneagain",
+      "code": "M8TEV3",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
       "slug": "doomsday-warrior",
-      "code": "수능대박",
-      "expiry": "2026-11-30",
+      "code": "지휘관고마워",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dragon-rise",
-      "code": "DRAGONRISE11",
-      "expiry": "2026-11-30",
+      "slug": "dragon-traveler",
+      "code": "Sadewhip",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dragonheir-silent-gods",
-      "code": "CANDYTIDE",
-      "expiry": "2026-11-30",
+      "slug": "dunjeonpang",
+      "code": "9B7AKV",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dream-samguk",
-      "code": "C9J4N1S",
-      "expiry": "2026-11-30",
+      "slug": "gear-paw-defenders",
+      "code": "1wnsus",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzf44bg",
-      "expiry": "2026-11-30",
+      "slug": "goddess-of-victory-nikke",
+      "code": "TOMONICHIJOUE",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzf4ff6",
-      "expiry": "2026-11-30",
+      "slug": "goddess-of-victory-nikke",
+      "code": "4ANNIVVICTORY",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzf4e86",
-      "expiry": "2026-11-30",
+      "slug": "goddess-of-victory-nikke",
+      "code": "NIKKEGIFT",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzf4dmg",
-      "expiry": "2026-11-30",
+      "slug": "goddess-of-victory-nikke",
+      "code": "NIKKE1104",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzf42mz",
-      "expiry": "2026-11-30",
+      "slug": "heartopia",
+      "code": "pumpkin2026",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzff6r2",
-      "expiry": "2026-11-30",
+      "slug": "hero-clash",
+      "code": "GODVERITAS",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzffpe2",
-      "expiry": "2026-11-30",
+      "slug": "hero-clash",
+      "code": "CHEFDAYOCT",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzffnm8",
-      "expiry": "2026-11-30",
+      "slug": "horde-war-avengers-summon",
+      "code": "halloween",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzffmdj",
-      "expiry": "2026-11-30",
+      "slug": "immortal-adventure",
+      "code": "rystal113",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dzffkfw",
-      "expiry": "2026-11-30",
+      "slug": "nba-basketball-world",
+      "code": "ENERGY26",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dy5f4ge",
-      "expiry": "2026-11-30",
+      "slug": "play-together",
+      "code": "PTHELLOAUTUMN",
+      "expiry": "2026-12-01",
       "days": 0
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "code": "dy5ffgs",
-      "expiry": "2026-11-30",
+      "slug": "play-together",
+      "code": "SWEETHALLOWEEN",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "play-together",
+      "code": "PT26BATPET",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "play-together",
+      "code": "PTMERGEHOTEL",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "play-together",
+      "code": "PTHALLOWEENTRICK",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "play-together",
+      "code": "PTWITHYAMINORA",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "samguk-origin",
+      "code": "1699-2dd2b96bc-1",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "samgukji-lords-war",
+      "code": "1699-2dd2b96bc-1",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "NPC2026",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "PETLOVE",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "SXSFACEBOOK",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "YUMMYVIP",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "SUPERSKILL",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "LEVELUPNOW",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "LUCKYGACHA",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "WORLDOPEN",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "ssinvenpre",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "ssqmpre",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "ssgfpre",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "sshgpre",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "SXSWITHYOU",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "sodeu-seutaepeu",
+      "code": "SSYTPRE",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "syungsyung",
+      "code": "POOJWQEN",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "syungsyung",
+      "code": "PQIEOWQP",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "syungsyung",
+      "code": "POWUQJEP",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "syungsyung",
+      "code": "WNQKEOPI",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "syungsyung",
+      "code": "KKWHQEKP",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "the-cozy-florist",
+      "code": "ThanksKR2026",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "three-kingdoms-card-clash",
+      "code": "3DCEZS",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "titan-war",
+      "code": "pumpkin",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB872ABBAA",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "topisekai",
+      "code": "FEASTGIFT26",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "tree-world",
+      "code": "CHEERGOAL",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "tree-world",
+      "code": "IDLEWEEKEND",
+      "expiry": "2026-12-01",
+      "days": 0
+    },
+    {
+      "slug": "tree-world",
+      "code": "HAPPYWEEK",
+      "expiry": "2026-12-01",
       "days": 0
     }
   ],
@@ -389,11 +389,6 @@
       "slug": "changsulsa-kiugix",
       "active": 23,
       "total": 23
-    },
-    {
-      "slug": "dungeon-hunter6-awakening",
-      "active": 23,
-      "total": 49
     },
     {
       "slug": "sodeu-obeu-konbalraria",
@@ -436,11 +431,6 @@
       "total": 19
     },
     {
-      "slug": "max-level-idle",
-      "active": 14,
-      "total": 83
-    },
-    {
       "slug": "sodeu-seutaepeu",
       "active": 14,
       "total": 15
@@ -451,24 +441,34 @@
       "total": 14
     },
     {
-      "slug": "busy-savior",
-      "active": 13,
-      "total": 42
-    },
-    {
       "slug": "byeolbyeol-hero",
       "active": 13,
       "total": 16
     },
     {
-      "slug": "blood-of-youth",
-      "active": 12,
-      "total": 35
+      "slug": "max-level-idle",
+      "active": 13,
+      "total": 83
     },
     {
       "slug": "sword-frontier",
       "active": 12,
       "total": 29
+    },
+    {
+      "slug": "dragon-traveler",
+      "active": 11,
+      "total": 100
+    },
+    {
+      "slug": "gray-saga",
+      "active": 11,
+      "total": 14
+    },
+    {
+      "slug": "heartopia",
+      "active": 11,
+      "total": 21
     }
   ],
   "noImage": 112
