@@ -2,14 +2,23 @@
   "slug": "hero-clash",
   "titleEn": "Hero Clash",
   "titleKo": "히어로 클래시",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMjNfMTcw/MDAxNzk1NDI4MzA0NDA1.D0Dq5Ezazwg8NglWVsV8ZmPXxGR6-YHsasrNRryEKwog.rudQz002kuHItVkNqK_wrL7H_qUG1qVorA3aUGUD8Tgg.JPEG/%E6%84%9F%E6%81%A9%E8%8A%82%E5%85%91%E6%8D%A2%E7%A0%81(%E9%9F%A9%E6%96%87%EF%BC%89.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjExMzBfMjUx/MDAxNzk2MDE5NzI1MDk0.zvTpJ8MJrTx0zGz93QGG132Y_M8Y3ty52wHK_iqNvoYg.tA3A4oAR-yZHTZaNCiy3YTDnPaQxjiPCCnrTo9tzrWgg.PNG/%E9%9F%A9%E6%96%87.png",
   "source": "naver-lounge",
   "loungeId": "Hero_Clash",
-  "sourceUrl": "https://game.naver.com/lounge/Hero_Clash/board/detail/8510917",
+  "sourceUrl": "https://game.naver.com/lounge/Hero_Clash/board/detail/8530037",
   "howTo": "",
   "postCount": null,
-  "updatedAt": "2026-12-01T02:26:09.241Z",
+  "updatedAt": "2026-12-01T12:23:25.499Z",
   "codes": [
+    {
+      "code": "WINTER26HC",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-01",
+      "status": "active"
+    },
     {
       "code": "THANKSGV26",
       "reward": "",

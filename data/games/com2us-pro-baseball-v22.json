@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-30T11:04:28.858Z",
+  "updatedAt": "2026-12-01T12:34:33.700Z",
   "codes": [
     {
       "code": "V26A7K9P2X4B",
@@ -14,7 +14,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/pkc9455/224482963393",
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "status": "expired"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/pkc9455/224482963393",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "status": "expired"
     },
     {
@@ -34,57 +34,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/pkc9455/224482963393",
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "STARTWITHGENIE",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224497310409",
-      "firstSeen": "2026-10-06",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "TRAININGSTART",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224497310409",
-      "firstSeen": "2026-10-06",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "V26STARTPACK",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224497310409",
-      "firstSeen": "2026-10-06",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "V26A7K9P3XQ2",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-11-08",
-      "sourceUrl": "https://blog.naver.com/sofeman21/224468993592",
-      "firstSeen": "2026-10-06",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "K8R3V7N2Q9X5",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-11-08",
-      "sourceUrl": "https://blog.naver.com/sofeman21/224468993592",
-      "firstSeen": "2026-10-06",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "status": "expired"
     },
     {
@@ -115,6 +65,56 @@
       "sourceUrl": "https://blog.naver.com/naakey/224449250519",
       "firstSeen": "2026-10-15",
       "lastSeen": "2026-11-20",
+      "status": "expired"
+    },
+    {
+      "code": "STARTWITHGENIE",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224497310409",
+      "firstSeen": "2026-10-06",
+      "lastSeen": "2026-12-01",
+      "status": "expired"
+    },
+    {
+      "code": "TRAININGSTART",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224497310409",
+      "firstSeen": "2026-10-06",
+      "lastSeen": "2026-12-01",
+      "status": "expired"
+    },
+    {
+      "code": "V26STARTPACK",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224497310409",
+      "firstSeen": "2026-10-06",
+      "lastSeen": "2026-12-01",
+      "status": "expired"
+    },
+    {
+      "code": "V26A7K9P3XQ2",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-08",
+      "sourceUrl": "https://blog.naver.com/sofeman21/224468993592",
+      "firstSeen": "2026-10-06",
+      "lastSeen": "2026-12-01",
+      "status": "expired"
+    },
+    {
+      "code": "K8R3V7N2Q9X5",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-08",
+      "sourceUrl": "https://blog.naver.com/sofeman21/224468993592",
+      "firstSeen": "2026-10-06",
+      "lastSeen": "2026-12-01",
       "status": "expired"
     },
     {

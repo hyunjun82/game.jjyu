@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01T02:30:48.959Z",
+  "generatedAt": "2026-12-01T12:43:57.664Z",
   "today": "2026-12-01",
-  "todayNew": 25,
+  "todayNew": 38,
   "totals": {
     "games": 471,
-    "codes": 6843,
-    "active": 1088,
-    "expired": 5755,
-    "withExpiry": 3928
+    "codes": 6856,
+    "active": 1112,
+    "expired": 5744,
+    "withExpiry": 3938
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-01",
-      "count": 25
+      "count": 38
     }
   ],
   "expiringSoon": [
@@ -377,8 +377,8 @@
     },
     {
       "slug": "rogw-remains-of-gods",
-      "active": 37,
-      "total": 37
+      "active": 38,
+      "total": 38
     },
     {
       "slug": "echocalypse-scarlet-covenant",
@@ -451,24 +451,24 @@
       "total": 83
     },
     {
+      "slug": "whiteout-survival",
+      "active": 13,
+      "total": 43
+    },
+    {
+      "slug": "dragon-traveler",
+      "active": 12,
+      "total": 101
+    },
+    {
       "slug": "sword-frontier",
       "active": 12,
       "total": 29
     },
     {
-      "slug": "dragon-traveler",
-      "active": 11,
-      "total": 100
-    },
-    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
-    },
-    {
-      "slug": "heartopia",
-      "active": 11,
-      "total": 21
     }
   ],
   "noImage": 112

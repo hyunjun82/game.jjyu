@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-30T11:05:06.683Z",
+  "updatedAt": "2026-12-01T12:35:18.239Z",
   "codes": [
     {
       "code": "CZNNOVEMBERGIFT2",
@@ -14,17 +14,27 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "status": "active"
     },
     {
-      "code": "CZNNOVEMBERGIFT",
+      "code": "HAPPY1YEARCZN",
       "reward": "",
       "expiry": "2026-12-02",
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/bb6888/224466097575",
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-30",
+      "postedAt": "2026-11-02",
+      "sourceUrl": "https://blog.naver.com/aispark/224461933380",
+      "firstSeen": "2026-10-30",
+      "lastSeen": "2026-12-01",
+      "status": "active"
+    },
+    {
+      "code": "10211STANNIVERSARY",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-02",
+      "sourceUrl": "https://blog.naver.com/aispark/224461933380",
+      "firstSeen": "2026-10-23",
+      "lastSeen": "2026-12-01",
       "status": "active"
     },
     {
@@ -34,7 +44,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "status": "active"
     },
     {
@@ -44,7 +54,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "status": "active"
     },
     {
@@ -54,8 +64,28 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-01",
       "status": "active"
+    },
+    {
+      "code": "NIGHTMARECARNIVAL",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-02",
+      "sourceUrl": "https://blog.naver.com/aispark/224461933380",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-01",
+      "status": "active"
+    },
+    {
+      "code": "CZNNOVEMBERGIFT",
+      "reward": "",
+      "expiry": "2026-11-17",
+      "postedAt": "2026-11-08",
+      "sourceUrl": "https://blog.naver.com/mola__mola/224468614274",
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-12-01",
+      "status": "expired"
     },
     {
       "code": "CHAOS2026GO",
@@ -65,16 +95,6 @@
       "sourceUrl": "https://blog.naver.com/rvaaymjivxtudk/224461141141",
       "firstSeen": "2026-11-01",
       "lastSeen": "2026-11-04",
-      "status": "expired"
-    },
-    {
-      "code": "HAPPY1YEARCZN",
-      "reward": "",
-      "expiry": "2026-11-11",
-      "postedAt": "2026-11-01",
-      "sourceUrl": "https://blog.naver.com/naakey/224460520791",
-      "firstSeen": "2026-10-30",
-      "lastSeen": "2026-11-30",
       "status": "expired"
     },
     {
@@ -105,26 +125,6 @@
       "sourceUrl": "https://blog.naver.com/kkodug9/224453340447",
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-11-24",
-      "status": "expired"
-    },
-    {
-      "code": "10211STANNIVERSARY",
-      "reward": "",
-      "expiry": "2026-11-19",
-      "postedAt": "2026-11-01",
-      "sourceUrl": "https://blog.naver.com/naakey/224460520791",
-      "firstSeen": "2026-10-23",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "NIGHTMARECARNIVAL",
-      "reward": "",
-      "expiry": "2026-11-09",
-      "postedAt": "2026-11-01",
-      "sourceUrl": "https://blog.naver.com/naakey/224460520791",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-30",
       "status": "expired"
     }
   ]
