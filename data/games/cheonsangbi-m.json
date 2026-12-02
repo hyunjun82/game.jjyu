@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMTdfMjk0/MDAxNzk0ODk5NTgyNzMx.3BHJw3jRDSG4GnhMBEFnQygQB_BTMB2hO-pBR1BDjN0g.hmECvmAFt053sT1oa57yiA6PPbh8SL27UGlnD27PDZkg.PNG/image.png",
   "source": "naver-lounge",
   "loungeId": "1003BM",
-  "sourceUrl": "https://game.naver.com/lounge/1003BM/board/detail/8475203",
+  "sourceUrl": "https://game.naver.com/lounge/1003BM/board/detail/8534203",
   "howTo": "",
-  "postCount": 5,
-  "updatedAt": "2026-12-02T02:42:58.730Z",
+  "postCount": 6,
+  "updatedAt": "2026-12-02T11:12:15.769Z",
   "codes": [
+    {
+      "code": "DEC1003BMDEV",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "status": "active"
+    },
     {
       "code": "1003BM4thAnni",
       "reward": "",

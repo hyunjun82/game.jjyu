@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T02:47:43.950Z",
+  "generatedAt": "2026-12-02T11:30:22.424Z",
   "today": "2026-12-02",
-  "todayNew": 9,
+  "todayNew": 48,
   "totals": {
-    "games": 471,
-    "codes": 6865,
-    "active": 1053,
-    "expired": 5812,
-    "withExpiry": 3945
+    "games": 472,
+    "codes": 6904,
+    "active": 1051,
+    "expired": 5853,
+    "withExpiry": 3954
   },
   "newByDate": [
     {
@@ -64,25 +64,13 @@
     },
     {
       "date": "2026-12-02",
-      "count": 9
+      "count": 48
     }
   ],
   "expiringSoon": [
     {
       "slug": "become-a-lord",
       "code": "WK261127",
-      "expiry": "2026-12-02",
-      "days": 0
-    },
-    {
-      "slug": "chaos-zero-nightmare",
-      "code": "HAPPY1YEARCZN",
-      "expiry": "2026-12-02",
-      "days": 0
-    },
-    {
-      "slug": "chaos-zero-nightmare",
-      "code": "10211STANNIVERSARY",
       "expiry": "2026-12-02",
       "days": 0
     },
@@ -148,12 +136,6 @@
     },
     {
       "slug": "honkai-star-rail",
-      "code": "IFYOUAREREADINGTHIS",
-      "expiry": "2026-12-02",
-      "days": 0
-    },
-    {
-      "slug": "honkai-star-rail",
       "code": "OMEGA",
       "expiry": "2026-12-02",
       "days": 0
@@ -166,6 +148,12 @@
     },
     {
       "slug": "honkai-star-rail",
+      "code": "IFYOUAREREADINGTHIS",
+      "expiry": "2026-12-02",
+      "days": 0
+    },
+    {
+      "slug": "honkai-star-rail",
       "code": "CREATIONNYMPH",
       "expiry": "2026-12-02",
       "days": 0
@@ -173,6 +161,18 @@
     {
       "slug": "honkai-star-rail",
       "code": "STARRAILGIFT",
+      "expiry": "2026-12-02",
+      "days": 0
+    },
+    {
+      "slug": "jamryong",
+      "code": "1STAWKTHANKU",
+      "expiry": "2026-12-02",
+      "days": 0
+    },
+    {
+      "slug": "kolobeudeuraegonjeu",
+      "code": "이유",
       "expiry": "2026-12-02",
       "days": 0
     },
@@ -387,8 +387,8 @@
     },
     {
       "slug": "changsulsa-kiugix",
-      "active": 23,
-      "total": 23
+      "active": 30,
+      "total": 30
     },
     {
       "slug": "sodeu-obeu-konbalraria",
@@ -396,9 +396,9 @@
       "total": 22
     },
     {
-      "slug": "king-regeosi",
-      "active": 20,
-      "total": 20
+      "slug": "ilgop-gaeui-daejoe-grand-cross",
+      "active": 19,
+      "total": 19
     },
     {
       "slug": "randomgarden",
@@ -416,17 +416,17 @@
       "total": 20
     },
     {
-      "slug": "solo-leveling-arise",
-      "active": 17,
-      "total": 19
-    },
-    {
       "slug": "idle-berserker",
       "active": 16,
       "total": 61
     },
     {
       "slug": "aniimo",
+      "active": 15,
+      "total": 19
+    },
+    {
+      "slug": "solo-leveling-arise",
       "active": 15,
       "total": 19
     },
@@ -451,14 +451,14 @@
       "total": 43
     },
     {
+      "slug": "dragon-traveler",
+      "active": 12,
+      "total": 102
+    },
+    {
       "slug": "sword-frontier",
       "active": 12,
       "total": 29
-    },
-    {
-      "slug": "dragon-traveler",
-      "active": 11,
-      "total": 101
     },
     {
       "slug": "gray-saga",
@@ -466,10 +466,10 @@
       "total": 14
     },
     {
-      "slug": "sabuk-ice-kingdom",
+      "slug": "heartopia",
       "active": 11,
-      "total": 18
+      "total": 22
     }
   ],
-  "noImage": 112
+  "noImage": 113
 }

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-30T11:10:57.723Z",
+  "updatedAt": "2026-12-02T11:28:23.431Z",
   "codes": [
     {
       "code": "ROMGLOBALWAR2026",
@@ -14,8 +14,8 @@
       "postedAt": "2026-11-17",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224479671401",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30",
-      "status": "active"
+      "lastSeen": "2026-12-02",
+      "status": "expired"
     },
     {
       "code": "CALDERASHEROES",
@@ -24,8 +24,8 @@
       "postedAt": "2026-11-17",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224479671401",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30",
-      "status": "active"
+      "lastSeen": "2026-12-02",
+      "status": "expired"
     },
     {
       "code": "REDLABTHANKYOU",
@@ -34,8 +34,8 @@
       "postedAt": "2026-11-17",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224479671401",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30",
-      "status": "active"
+      "lastSeen": "2026-12-02",
+      "status": "expired"
     },
     {
       "code": "GUILDSIEGEVICTORY",
@@ -44,8 +44,8 @@
       "postedAt": "2026-11-17",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224479671401",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-11-30",
-      "status": "active"
+      "lastSeen": "2026-12-02",
+      "status": "expired"
     }
   ]
 }

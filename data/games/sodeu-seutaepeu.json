@@ -5,148 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-11-30T11:08:22.532Z",
+  "updatedAt": "2026-12-02T11:26:10.214Z",
   "codes": [
-    {
-      "code": "NPC2026",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "PETLOVE",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "SXSFACEBOOK",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "YUMMYVIP",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "SUPERSKILL",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "LEVELUPNOW",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "LUCKYGACHA",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "WORLDOPEN",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-06",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "ssinvenpre",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "ssqmpre",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "ssgfpre",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "sshgpre",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "SXSWITHYOU",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "SSYTPRE",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/obama8775/224467207197",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
     {
       "code": "memolkim",
       "reward": "",
@@ -154,7 +14,147 @@
       "postedAt": "2026-11-14",
       "sourceUrl": "https://blog.naver.com/naakey/224477078756",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "SXSFACEBOOK",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "SUPERSKILL",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "PETLOVE",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "YUMMYVIP",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "NPC2026",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "LEVELUPNOW",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "LUCKYGACHA",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "WORLDOPEN",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-06",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "SSYTPRE",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "SXSWITHYOU",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "ssinvenpre",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "ssqmpre",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "ssgfpre",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "sshgpre",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-14",
+      "sourceUrl": "https://blog.naver.com/naakey/224477078756",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     }
   ]

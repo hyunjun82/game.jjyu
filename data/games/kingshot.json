@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-01T12:34:52.939Z",
+  "updatedAt": "2026-12-02T11:22:55.491Z",
   "codes": [
     {
       "code": "SAUL1130",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -22,9 +22,9 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -44,17 +44,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-01",
-      "status": "active"
-    },
-    {
-      "code": "SAYHIHI",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
-      "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -62,9 +52,19 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
+      "status": "active"
+    },
+    {
+      "code": "SAYHIHI",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-01",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -72,9 +72,9 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -84,7 +84,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -94,7 +94,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -104,7 +104,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-10-06",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -124,7 +124,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {
@@ -134,7 +134,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {
@@ -144,7 +144,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {
