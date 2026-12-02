@@ -5,19 +5,28 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjA4MzFfODMg/MDAxNzg4MTg1NTY3MDE0.t65l72gWRpYPTb21183T-rKIBmg2nyOH69hP8DXBWsUg.pBnNrFcd5H7H7hO_Gws0-1bqV8FFweIr67EQmlGuxakg.JPEG/img_v3_02153_f4d22873-6bdc-4ee0-9d44-efe1b4a664bg.jpg",
   "source": "naver-lounge",
   "loungeId": "Samguk_Origin",
-  "sourceUrl": "https://game.naver.com/lounge/Samguk_Origin/board/detail/8505595",
+  "sourceUrl": "https://game.naver.com/lounge/Samguk_Origin/board/detail/8533968",
   "howTo": "",
-  "postCount": 5,
-  "updatedAt": "2026-12-01T12:26:02.629Z",
+  "postCount": 6,
+  "updatedAt": "2026-12-02T02:45:19.977Z",
   "codes": [
+    {
+      "code": "1744-9d9d9a397-1",
+      "reward": "",
+      "expiry": "2026-12-08",
+      "postedAt": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "status": "active"
+    },
     {
       "code": "1699-2dd2b96bc-1",
       "reward": "",
       "expiry": "2026-12-01",
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-01",
-      "status": "active"
+      "lastSeen": "2026-12-02",
+      "status": "expired"
     },
     {
       "code": "1688-fbebb0100-1",
@@ -25,7 +34,7 @@
       "expiry": "2026-11-16",
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-11-17",
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": "2026-11-10",
       "postedAt": "2026-11-04",
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": "2026-10-08",
       "postedAt": "2026-10-03",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     }
   ]

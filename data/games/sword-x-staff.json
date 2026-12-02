@@ -2,21 +2,30 @@
   "slug": "sword-x-staff",
   "titleEn": "Swordx Staff",
   "titleKo": "소드 x 스태프",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMTZfMjMx/MDAxNzk0Nzk1ODI5Mzg3.-CKO0zyWO8p5tgmPrVmOZKSLCX0gDcuQ2Uz-4xOOTbsg.U5PObh9JxKJNLQb2dpyipdH9SN5adXT98BIwz1aRL4Ag.JPEG/2-%E5%85%91%E6%8D%A2%E7%A0%81-%E6%A3%AE%E6%A3%AE-%E9%9F%A9%E8%AF%AD.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDJfMjQ3/MDAxNzk2MTc2ODMwNzcy.3H3EGaHjq32dhPQQ2He0bVfxKbfZwf4NxYdPOoDcg8Mg.RNZvsjMj3XTp_8FrqtL-1wiCj8ycQQlyE_7FhGu_mjsg.PNG/1.png",
   "source": "naver-lounge",
   "loungeId": "SwordxStaff",
-  "sourceUrl": "https://game.naver.com/lounge/SwordxStaff/board/detail/8525541",
+  "sourceUrl": "https://game.naver.com/lounge/SwordxStaff/board/detail/8534014",
   "howTo": "",
-  "postCount": 3,
-  "updatedAt": "2026-12-01T12:24:47.269Z",
+  "postCount": 4,
+  "updatedAt": "2026-12-02T02:44:05.042Z",
   "codes": [
+    {
+      "code": "SSOBGIFT",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-02",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "status": "active"
+    },
     {
       "code": "WELCOME04",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-11-16",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {

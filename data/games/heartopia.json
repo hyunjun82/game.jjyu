@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Heartopia/board/detail/8526218",
   "howTo": "",
   "postCount": 3,
-  "updatedAt": "2026-12-01T12:27:14.447Z",
+  "updatedAt": "2026-12-02T02:46:26.329Z",
   "codes": [
     {
       "code": "r6q1m9a3n7k5",
@@ -16,7 +16,7 @@
       "expiry": "2026-12-04",
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "expiry": "2026-12-24",
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "expiry": "2026-12-04",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-01",
+      "lastSeen": "2026-12-02",
       "status": "active"
     },
     {
@@ -62,15 +62,6 @@
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
       "lastSeen": "2026-11-09",
-      "status": "active"
-    },
-    {
-      "code": "pumpkin2026",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-10-31",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-07",
       "status": "active"
     },
     {
@@ -118,6 +109,15 @@
       "postedAt": "2026-11-19",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-11-27",
+      "status": "expired"
+    },
+    {
+      "code": "pumpkin2026",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-10-31",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-11-07",
       "status": "expired"
     },
     {
