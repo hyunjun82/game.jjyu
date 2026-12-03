@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-02T11:23:17.325Z",
+  "updatedAt": "2026-12-03T13:54:12.730Z",
   "codes": [
     {
       "code": "CZNNOVEMBERGIFT2",
       "reward": "",
       "expiry": "2026-12-13",
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/bb6888/224501770494",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -44,18 +44,8 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
-    },
-    {
-      "code": "NIGHTMARECARNIVAL",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/bb6888/224466097575",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-02",
-      "status": "expired"
     },
     {
       "code": "CZNNOVEMBERGIFT",
@@ -64,7 +54,7 @@
       "postedAt": "2026-11-08",
       "sourceUrl": "https://blog.naver.com/mola__mola/224468614274",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -84,7 +74,7 @@
       "postedAt": "2026-11-08",
       "sourceUrl": "https://blog.naver.com/mola__mola/224468614274",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -124,6 +114,16 @@
       "postedAt": "2026-11-08",
       "sourceUrl": "https://blog.naver.com/mola__mola/224468614274",
       "firstSeen": "2026-10-23",
+      "lastSeen": "2026-12-03",
+      "status": "expired"
+    },
+    {
+      "code": "NIGHTMARECARNIVAL",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-05",
+      "sourceUrl": "https://blog.naver.com/bb6888/224466097575",
+      "firstSeen": "2026-10-13",
       "lastSeen": "2026-12-02",
       "status": "expired"
     }

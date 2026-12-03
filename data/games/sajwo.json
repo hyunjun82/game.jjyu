@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-02T11:27:32.115Z",
+  "updatedAt": "2026-12-03T13:58:10.102Z",
   "codes": [
     {
-      "code": "WGDVY3",
+      "code": "WNKZQV",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/happysilver_a/224491204515",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-02",
+      "postedAt": "2026-12-03",
+      "sourceUrl": "https://blog.naver.com/kimgbgkr/224502804493",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -35,6 +35,16 @@
       "sourceUrl": "https://blog.naver.com/tachibanahon9/224491293358",
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-11-26",
+      "status": "expired"
+    },
+    {
+      "code": "WGDVY3",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-25",
+      "sourceUrl": "https://blog.naver.com/happysilver_a/224491204515",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-02",
       "status": "expired"
     },
     {

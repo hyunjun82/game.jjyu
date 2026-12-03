@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-02T11:24:09.702Z",
+  "updatedAt": "2026-12-03T13:55:02.423Z",
   "codes": [
     {
       "code": "ROWL2026F2",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -24,7 +24,17 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
+      "status": "active"
+    },
+    {
+      "code": "League2026",
+      "reward": "",
+      "expiry": "2026-12-06",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
+      "firstSeen": "2026-10-22",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -34,18 +44,8 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
-    },
-    {
-      "code": "League2026",
-      "reward": "",
-      "expiry": "2026-12-06",
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
-      "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-02",
-      "status": "active"
     },
     {
       "code": "CODMOON888",

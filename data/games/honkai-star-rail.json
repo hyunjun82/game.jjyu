@@ -5,7 +5,7 @@
   "image": "https://media.pocketgamer.com/artwork/ra-94240-1683020037/an-image-of-honkai-star-rail-s-cover.jpg",
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-02T11:18:05.424Z",
+  "updatedAt": "2026-12-03T13:48:24.110Z",
   "codes": [
     {
       "code": "NS4DU8AAGXBP",
@@ -14,7 +14,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -44,67 +44,17 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
       "code": "5S6ZHRWTDNJB",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/bj_15194/224490655868",
-      "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-02",
-      "status": "active"
-    },
-    {
-      "code": "OMEGA",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
-      "status": "expired"
-    },
-    {
-      "code": "FAREWELL",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/hschoi82/224465553584",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
-      "status": "expired"
-    },
-    {
-      "code": "IFYOUAREREADINGTHIS",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/bj_15194/224490655868",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
-      "status": "expired"
-    },
-    {
-      "code": "CREATIONNYMPH",
-      "reward": "",
-      "expiry": "2026-12-02",
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
-      "status": "expired"
-    },
-    {
-      "code": "STARRAILGIFT",
-      "reward": "50 Stellar Jade, 10,000 Credits",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
-      "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-02",
+      "firstSeen": "2026-11-13",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -114,7 +64,7 @@
       "postedAt": "2026-11-05",
       "sourceUrl": "https://blog.naver.com/hschoi82/224465553584",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -124,7 +74,7 @@
       "postedAt": "2026-11-05",
       "sourceUrl": "https://blog.naver.com/hschoi82/224465553584",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -328,13 +278,33 @@
       "status": "expired"
     },
     {
+      "code": "OMEGA",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-03",
+      "status": "expired"
+    },
+    {
+      "code": "FAREWELL",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-05",
+      "sourceUrl": "https://blog.naver.com/hschoi82/224465553584",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-03",
+      "status": "expired"
+    },
+    {
       "code": "NSJR3B97ZZ5X",
       "reward": "",
       "expiry": "2026-09-28",
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -344,7 +314,7 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -354,7 +324,27 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
+      "status": "expired"
+    },
+    {
+      "code": "IFYOUAREREADINGTHIS",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-13",
+      "sourceUrl": "https://blog.naver.com/riwen/224475654011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-03",
+      "status": "expired"
+    },
+    {
+      "code": "CREATIONNYMPH",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-13",
+      "sourceUrl": "https://blog.naver.com/riwen/224475654011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -405,6 +395,16 @@
       "sourceUrl": "https://blog.naver.com/xehgzpzrzislmy/224384412226",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-09-19",
+      "status": "expired"
+    },
+    {
+      "code": "STARRAILGIFT",
+      "reward": "50 Stellar Jade, 10,000 Credits",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
+      "firstSeen": "2026-08-31",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     }
   ]

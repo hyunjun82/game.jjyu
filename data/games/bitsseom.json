@@ -5,18 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-02T11:25:50.246Z",
+  "updatedAt": "2026-12-03T13:56:38.715Z",
   "codes": [
-    {
-      "code": "EU5HG1TIZ8",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/meow0147/224501603765",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-02",
-      "status": "active"
-    },
     {
       "code": "T4GC3GFUKY",
       "reward": "",
@@ -24,7 +14,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/plng0619/224500498868",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -34,8 +24,18 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/clarify829/224501416610",
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
+    },
+    {
+      "code": "EU5HG1TIZ8",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/meow0147/224501603765",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-02",
+      "status": "expired"
     },
     {
       "code": "ZS7BM8J323",
@@ -114,7 +114,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
@@ -124,7 +124,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {
