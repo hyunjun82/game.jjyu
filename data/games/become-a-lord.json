@@ -8,25 +8,25 @@
   "sourceUrl": "https://game.naver.com/lounge/Become_a_lord/board/detail/8519481",
   "howTo": "",
   "postCount": null,
-  "updatedAt": "2026-12-02T11:15:40.805Z",
+  "updatedAt": "2026-12-03T07:41:41.225Z",
   "codes": [
-    {
-      "code": "WK261127",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-28",
-      "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-02",
-      "status": "active"
-    },
     {
       "code": "FEST2630",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
+    },
+    {
+      "code": "WK261127",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-28",
+      "firstSeen": "2026-11-28",
+      "lastSeen": "2026-12-03",
+      "status": "expired"
     },
     {
       "code": "HOLDAY626",
@@ -43,7 +43,7 @@
       "expiry": null,
       "postedAt": "2025-06-24",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "expired"
     },
     {

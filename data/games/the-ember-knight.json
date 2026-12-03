@@ -5,18 +5,27 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDFfMTEg/MDAxNzk2MTEyMTk5NDEz.IXXOG0bwoabfv6Mnl6y2EAZTw87nGb1Xc3cgCuQ-NCog.sKCyRggdYdNyCsrcwHT_xHwQ_qRbbBwo_oLlRtQKlp8g.PNG/%EB%A8%B8%EB%A6%AC_5_%EC%BF%A0%ED%8F%B0.png",
   "source": "naver-lounge",
   "loungeId": "The_Ember_Knight",
-  "sourceUrl": "https://game.naver.com/lounge/The_Ember_Knight/board/detail/8531114",
+  "sourceUrl": "https://game.naver.com/lounge/The_Ember_Knight/board/detail/8536320",
   "howTo": "",
-  "postCount": 5,
-  "updatedAt": "2026-12-02T11:16:23.406Z",
+  "postCount": 6,
+  "updatedAt": "2026-12-03T07:42:14.921Z",
   "codes": [
+    {
+      "code": "EMBER3DAYS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "status": "active"
+    },
     {
       "code": "EMBERKNIGHT",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-01",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-01",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-02",
+      "lastSeen": "2026-12-03",
       "status": "active"
     }
   ]
