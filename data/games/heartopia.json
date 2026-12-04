@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Heartopia/board/detail/8535400",
   "howTo": "",
   "postCount": 3,
-  "updatedAt": "2026-12-04T08:40:38.597Z",
+  "updatedAt": "2026-12-04T17:42:00.306Z",
   "codes": [
     {
       "code": "BESTWISH26",
@@ -16,16 +16,7 @@
       "expiry": "2027-01-04",
       "postedAt": "2026-12-02",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-04",
-      "status": "active"
-    },
-    {
-      "code": "r6q1m9a3n7k5",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-11-30",
-      "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "active"
     },
     {
@@ -34,8 +25,17 @@
       "expiry": "2026-12-24",
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "active"
+    },
+    {
+      "code": "r6q1m9a3n7k5",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-12-05",
+      "status": "expired"
     },
     {
       "code": "a5n7k2q8r4m1",
@@ -44,72 +44,7 @@
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-02",
-      "status": "active"
-    },
-    {
-      "code": "m3r9k6a4q2n7",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-11-16",
-      "firstSeen": "2026-11-16",
-      "lastSeen": "2026-11-22",
-      "status": "active"
-    },
-    {
-      "code": "q8a2n7m5r3k9",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-11-09",
-      "firstSeen": "2026-11-09",
-      "lastSeen": "2026-11-13",
-      "status": "active"
-    },
-    {
-      "code": "n1q6m4r9k8a2",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-11-02",
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-11-09",
-      "status": "active"
-    },
-    {
-      "code": "p7k5a3n9r2m8",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-10-26",
-      "firstSeen": "2026-10-29",
-      "lastSeen": "2026-11-01",
-      "status": "active"
-    },
-    {
-      "code": "a4m8r2k7n6q5",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-10-19",
-      "firstSeen": "2026-10-20",
-      "lastSeen": "2026-10-30",
-      "status": "active"
-    },
-    {
-      "code": "k9n3m5q1a7r4",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-10-20",
-      "sourceUrl": "https://blog.naver.com/usxmfh0903/224447185267",
-      "firstSeen": "2026-10-20",
-      "lastSeen": "2026-10-28",
-      "status": "active"
-    },
-    {
-      "code": "r2q7a4m9k3n6",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2026-10-20",
-      "sourceUrl": "https://blog.naver.com/usxmfh0903/224447185267",
-      "firstSeen": "2026-10-20",
-      "lastSeen": "2026-10-28",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "letsgoall100",
@@ -118,6 +53,33 @@
       "postedAt": "2026-11-19",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-11-27",
+      "status": "expired"
+    },
+    {
+      "code": "m3r9k6a4q2n7",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-16",
+      "firstSeen": "2026-11-16",
+      "lastSeen": "2026-11-22",
+      "status": "expired"
+    },
+    {
+      "code": "q8a2n7m5r3k9",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-09",
+      "firstSeen": "2026-11-09",
+      "lastSeen": "2026-11-13",
+      "status": "expired"
+    },
+    {
+      "code": "n1q6m4r9k8a2",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-02",
+      "firstSeen": "2026-11-02",
+      "lastSeen": "2026-11-09",
       "status": "expired"
     },
     {
@@ -130,12 +92,50 @@
       "status": "expired"
     },
     {
+      "code": "p7k5a3n9r2m8",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-10-26",
+      "firstSeen": "2026-10-29",
+      "lastSeen": "2026-11-01",
+      "status": "expired"
+    },
+    {
       "code": "hangeulday1009",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-10-23",
       "sourceUrl": "https://blog.naver.com/gguzing/224450758055",
       "firstSeen": "2026-10-23",
+      "lastSeen": "2026-10-28",
+      "status": "expired"
+    },
+    {
+      "code": "a4m8r2k7n6q5",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-10-19",
+      "firstSeen": "2026-10-20",
+      "lastSeen": "2026-10-30",
+      "status": "expired"
+    },
+    {
+      "code": "k9n3m5q1a7r4",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-10-20",
+      "sourceUrl": "https://blog.naver.com/usxmfh0903/224447185267",
+      "firstSeen": "2026-10-20",
+      "lastSeen": "2026-10-28",
+      "status": "expired"
+    },
+    {
+      "code": "r2q7a4m9k3n6",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-10-20",
+      "sourceUrl": "https://blog.naver.com/usxmfh0903/224447185267",
+      "firstSeen": "2026-10-20",
       "lastSeen": "2026-10-28",
       "status": "expired"
     },

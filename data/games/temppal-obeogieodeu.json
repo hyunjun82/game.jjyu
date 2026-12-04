@@ -5,56 +5,66 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-04T08:21:29.573Z",
+  "updatedAt": "2026-12-04T17:56:53.597Z",
   "codes": [
     {
-      "code": "OVERTALK1201",
+      "code": "OVER1STTALK1021",
       "reward": "",
-      "expiry": "2026-12-16",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/ldkboaz/224503233906",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "status": "active"
-    },
-    {
-      "code": "OVER1STTALK1201",
-      "reward": "",
-      "expiry": "2026-12-16",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/ldkboaz/224503233906",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/mastermyth/224501849659",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
       "status": "active"
     },
     {
       "code": "THANKYOUSTORENO1",
       "reward": "",
       "expiry": "2026-12-16",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/ldkboaz/224503233906",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
+      "status": "active"
+    },
+    {
+      "code": "OVERTALK1201",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/greedady/224504488722",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "active"
     },
     {
       "code": "1201LIVEGIFT",
       "reward": "",
       "expiry": "2026-12-16",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/ldkboaz/224503233906",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "active"
     },
     {
       "code": "UPDATELIVE1201",
       "reward": "",
       "expiry": "2026-12-16",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/ldkboaz/224503233906",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
+      "status": "active"
+    },
+    {
+      "code": "OVER1STTALK1201",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/greedady/224504488722",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "active"
     }
   ]

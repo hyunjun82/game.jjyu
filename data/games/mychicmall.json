@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-04T08:53:59.932Z",
+  "updatedAt": "2026-12-04T17:55:37.318Z",
   "codes": [
     {
       "code": "FP888",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/jina3421/224499932887",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "active"
     },
     {
@@ -24,27 +24,27 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/jina3421/224499932887",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "active"
     },
     {
       "code": "MYCM1004",
       "reward": "",
       "expiry": "2026-12-03",
-      "postedAt": "2026-12-04",
+      "postedAt": "2026-12-03",
       "sourceUrl": "https://blog.naver.com/kkodug9/224503122929",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "expired"
     },
     {
       "code": "FP666",
       "reward": "",
       "expiry": "2026-12-03",
-      "postedAt": "2026-12-04",
+      "postedAt": "2026-12-03",
       "sourceUrl": "https://blog.naver.com/kkodug9/224503122929",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-04",
+      "lastSeen": "2026-12-05",
       "status": "expired"
     },
     {
@@ -54,7 +54,7 @@
       "postedAt": "2026-11-17",
       "sourceUrl": "https://blog.naver.com/seome_/224480155053",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-05",
       "status": "expired"
     }
   ]
