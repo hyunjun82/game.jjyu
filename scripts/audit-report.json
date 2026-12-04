@@ -1,48 +1,51 @@
 {
- "generatedAt": "2026-12-03T06:57:43.199Z",
- "window": "20261201~20261203",
+ "generatedAt": "2026-12-04T07:45:27.578Z",
+ "window": "20261202~20261204",
  "lounges": 2427,
- "posts": 967,
- "couponPosts": 55,
+ "posts": 887,
+ "couponPosts": 50,
  "fixedTracked": [
-  "이터널 에볼루션 | EE1203YF9W | 주간 선물 코드",
+  "이터널 리턴 | ER2026END | 12월의 시작, 연말 기념 쿠폰",
+  "라스트 소녀 전사 | WISHRUSH | 🔥 블프핫딜 3주 차丨12/8(화) SSR 소녀 전원 복각! 🎉 (쿠",
+  "드래곤네스트 월드 | HAPPYWEEKLY1204T | 🎁 금요일 주간 쿠폰 안내（2026.12.4）",
+  "EOC: 제국정복 | R4K8B3W9 | 12월 4일(금) 교환코드 안내",
   "에브리타운 | FIRST30, DECGIFT10W1 |  [에브리마켓] 최초&매주 할인 쿠폰 이벤트(1주차:~ 12/8)",
-  "에브리타운 | PROJECT4 | 🌱신규/복귀 유저 환영 프로젝트: 에브리 점핑 타운  ",
-  "포트리스 사가 | SNOWFS2026 | [안내] ❄️ 대설 대비 쿠폰 이벤트",
-  "히어로 랜드M | HLKR1231 | 🎁[코드 포함] 연례 축제 아이템권 증정 UP!",
-  "천지겁 | HEROINTRO1203 | 무쌍 | 내일은... 내가, 정말 깨어날 수 있을까?  (깜짝 선물 포함",
-  "삼국지 오리진2: 적벽대전 | 7160-0672fb3aa-1 | [주간 이벤트] 제153탄 주간 쿠폰",
-  "소울 헌터 키우기: 방치형 RPG | oneyear01 | [쿠폰] 1주년 감사 쿠폰(1주차)",
-  "정령킹 키우기 | JYKMZAPM | [공지사항] 12월 3일(목) 정기 점검 조기 종료 안내",
-  "정령킹 키우기 | HELLOSNOW | [이벤트] 눈꽃 축제 이벤트 기념 2주차 쿠폰 선물!",
-  "잔불의 기사 키우기: 방치형 RPG | EMBER3DAYS | [업데이트] ✅ 1.0.119 업데이트 완료 · 출시 3일 기념 선물 안",
-  "탑 히어로즈 | GB8E94A557E | DAY 3| ✨ 1000서버 3일차 쿠폰 공개!"
+  "건틀렛: 방치형 액션 RPG | SOFTLAUNCH | [쿠폰 안내] 글로벌 소프트 런칭 기념 특별 쿠폰",
+  "다크 슬레이어 : 방치형 RPG | 1205xma, 1206sdx | 12월 1주차 주말쿠",
+  "히어로 랜드M | DcD8hEsV | 주간 혜택（12/4~12/11）",
+  "오피스 퀸 키우기 | S1-S196 | [이벤트] 「오피스 퀸 키우기」 SP 순종 표범!! 12월5일~12월8일",
+  "레이드 : 그림자의 전설 | LEGENDORTREAT | 🔥 RAID: SHADOW LEGENDS 신규 유저 전용 프로모션 코드",
+  "스텔라 소라 | KAEDE | 🎁 별이의 선물! ",
+  "탑 히어로즈 | GBC786E1FC | DAY 4| ⚓ 절반 돌파! 4일차 쿠폰 도착!",
+  "바르디안 | UP1204 | 업데이트 기념 쿠폰 선물",
+  "응발로키우기 | YEPSEASONDECAN1 | [쿠폰] 시즈널 이벤트 : 1.5주년 크리스마스 축제 쿠폰 ①",
+  "응발로키우기 | YEP1ANDHALFANNI2 | [쿠폰] 1.5주년 기념 동료 소환 지원 쿠폰"
  ],
- "addedLounges": [],
+ "addedLounges": [
+  "잡템키우기 RPG (japtemrpg) → /japtemrpg/ | REOPEN",
+  "판테온의 황혼 : 소환사 키우기 (Twilight_of_the_Pantheon) → /twilight-of-the-pantheon/ | w1130hbrej, m2612g0w3s"
+ ],
  "labelOnly": [
   "이사만루26 | 2026-12-03 | [이벤트] 키워드 쿠폰 이벤트 안내",
-  "블레이드 오브 카오스: 글로벌 | 2026-12-01 | [블레이드 오브 카오스: 글로벌]FAQ 문의 방법 안내",
   "천상비M2 | 2026-12-03 | [이벤트] 강호 무기 비무대회 2회차 | 창 대 조",
   "다크엔젤:천사 강림 | 2026-12-03 | [이벤트] 숫자 한 방 로또 도전 이벤트! (12.03~12.09)",
+  "천마: 복수자들 | 2026-12-04 | 공식 카카오톡 채널 구독 이벤트 안내",
   "천마: 복수자들 | 2026-12-03 | 홍보 모델 티저 영상 감상평 이벤트 안내",
   "천마: 복수자들 | 2026-12-02 | 🎁사전예약 인증 이벤트 안내",
+  "라스트 소녀 전사 | 2026-12-04 | 🐱 신서버 S6113 오픈 안내",
   "드래곤에어 : 침묵의 신 | 2026-12-02 | 【이벤트】 💬 붉은 까마귀 길드 의뢰 - 캠프 옆의 수상한 신상 🗿",
-  "드림 가든: 추억의 힐링 경영 | 2026-12-01 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
+  "드림 가든: 추억의 힐링 경영 | 2026-12-04 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
   "호드 워:어벤저의 소환 | 2026-12-03 | 🍀 행운의 숫자를 맞혀라!(12/3-12/9)",
-  "호드 워:어벤저의 소환 | 2026-12-01 | 주간 이벤트-틀린 그림 찾아 주세요!(12/1-12/6)",
   "라스트 에코 | 2026-12-02 | ✅버전 업데이트 공지",
   "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-02 | [이벤트] 🍯코트 위의 베테랑: 고인물 팁 전수 이벤트",
-  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-01 | [이벤트]🌑Eclipse 카드 리뷰 이벤트!",
   "OMG: 여신키우기 | 2026-12-03 | [OMG: 여신키우기] 사전예약 오픈 안내",
   "OMG: 여신키우기 | 2026-12-03 | 사전예약 이벤트 제2탄: 가입 인사 남기고 선물 받자!",
   "OMG: 여신키우기 | 2026-12-03 | 사전예약 이벤트 제1탄: 사전예약 인증하고 선물 GET!",
-  "아케론: 종말의 서곡 | 2026-12-01 | [이벤트] ☀️ 굿모닝 챌린지 이벤트（12/1-12/10） ",
-  "전생했더니 검 한 자루 | 2026-12-01 | 매일 수련 진도 자랑 이벤트🎯",
-  "스카이 어비스: 혈맹의 서약 | 2026-12-01 | [라운지 이벤트]주간 퀴즈 이벤트",
-  "스카이 어비스: 혈맹의 서약 | 2026-12-01 | [12/1~12/7] 충전 센터 추연령&보석 특혜 패키지-3탄",
   "정령킹 키우기 | 2026-12-03 | [이벤트] 길드원과 함께! 길드 점령전 참여 인증 이벤트!",
-  "잔불의 기사 키우기: 방치형 RPG | 2026-12-01 | [업데이트] 🔥 12월 10일, 새 동료 «리아민» · «피도란스» 합류!",
-  "다크엔젤: 심연의 날개 | 2026-12-03 | [이벤트] 숫자 한 방 로또 도전 이벤트! (12.03~12.09)"
+  "Total Football - 25/26 시즌 | 2026-12-04 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (12/7 ~ 12/13)",
+  "판테온의 황혼 : 소환사 키우기 | 2026-12-04 | [판테온의 황혼] 정식 오픈 안내",
+  "다크엔젤: 심연의 날개 | 2026-12-03 | [이벤트] 숫자 한 방 로또 도전 이벤트! (12.03~12.09)",
+  "이 용병단 머지: 디펜스 | 2026-12-04 | [이벤트] 국왕님의 마음을 사로잡은 직업은? (12/04 ~ 정식 출시일)"
  ],
  "imageOnly": [
   {
@@ -69,13 +72,13 @@
    ]
   },
   {
-   "game": "후더덕 서바이벌",
-   "loungeId": "Duck_Survival",
-   "feedId": 8531262,
-   "date": "2026-12-01",
-   "title": "공식 라운지 15,000명 기념! 쿠폰 교환 안내",
+   "game": "건틀렛 : 방치형 액션 RPG",
+   "loungeId": "Gauntlet_AFKRPG",
+   "feedId": 8543758,
+   "date": "2026-12-04",
+   "title": "[공지사항](추가안내) iOS 접속 및 로그인, 쿠폰 오류 안내",
    "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDFfMTg3/MDAxNzk2MTEzNTYzNTEy.sQLT9hLOG-ccPXjxAQzhLQi1bZyj6dsVNtwOW6OLUegg.IpoaIvG3ZELdZpWSN5moCGgVMDc4-3vM4QbovQoB92sg.JPEG/800X600.jpg?type=w1678"
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMzkg/MDAxNzk2MzYwMzg0MDcx.3k3JGPkxpl2QDIeKGtOFxjpn5voM04smgajcA6SiLGog.fskL-U2h_CqB7nHOqKXxtsvjKgL4d06_HPVJVzCBgzcg.PNG/%EA%B1%B4%ED%8B%80%EB%A0%9B_%EB%9D%BC%EC%9A%B4%EC%A7%80_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_(1).png?type=w1678"
    ]
   },
   {
@@ -87,6 +90,17 @@
    "images": [
     "https://nng-phinf.pstatic.net/MjAyNTEyMDlfMTk2/MDAxNzY1Mjc0OTY0ODY2.Ylk5amd0xFNfIPa6_9I8SeTW6BIpHeIKaDIpBiJ6-hgg.bMnnm0jQf3lInpBs3Qj9OZ1h_EmopMec5r3FqbRe7Bwg.JPEG/%EC%BF%A0%ED%8F%B0_%EA%B5%90%ED%99%98_%EB%B0%B0%EB%84%88_800x250.jpg?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMDJfODMg/MDAxNzk2MjAyNDc1MzQ1.ylD2PIiIjYh3-pbgKhmEyiK0TJmg1t00ULeOIAEgH4Eg.1yNIFefN8t7jh6gknma1bQq_fE3cWIt6hWN_zAqqYKAg.PNG/FQ_B13_2026_1920x1080.png?type=w1678"
+   ]
+  },
+  {
+   "game": "삼국지 GO! : 방치형 키우기 RPG",
+   "loungeId": "Three_Kingdoms_Go",
+   "feedId": 8543759,
+   "date": "2026-12-04",
+   "title": "[안내] 쿠폰 서버 오류로 인한 쿠폰 사용 불가 안내",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfOTEg/MDAxNzk2MzYwMTU0OTIw.HPbzeBXeuiEfPzbgp8LfagVU6rv687nkKUNB5ibJQGcg.bwq4OfPhV3P03dJ8LJ4KqIpc4SgvQF6QSido_lFsaFgg.JPEG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_700x154.jpg?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjY0/MDAxNzk2MzYwNDM4ODU2.A-wyzMKo3AlgBt2Fm62wQMsiJHwRWBrGeiBHLM9eZhEg.Rp7dRhsjXcuV-VCEzZwVWQ3tSHehwQqoMBmRP4pna0Ag.JPEG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_100x100.jpg?type=w1678"
    ]
   }
  ]

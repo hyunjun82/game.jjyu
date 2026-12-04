@@ -2,21 +2,30 @@
   "slug": "lumimaster",
   "titleEn": "Lumimaster",
   "titleKo": "루미마스터",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTk3/MDAxNzk1NzE4MzM5NjQ1.7j2a9BG3zct_BThZlrFo0CdvRE6rcNEoZonzy3KSEN8g.rBxOCksKNdecSDRPKEGNndZ3aaTtRHUV9-6fu1Gn2Fkg.JPEG/16-9-%E9%9F%A9%E8%AF%AD.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTc5/MDAxNzk2MzY5MTI5Mjkx.LYAmHDFU9-mm02FQSw6i7of7WSdAVvGRulycMFkyGC0g.iDUX9ujly8JnZBpFhFRHXvEdSl3FtgAADY_7rvxfJIcg.JPEG/16-9-%E9%9F%A9%E8%AF%AD.jpg",
   "source": "naver-lounge",
   "loungeId": "lumimaster",
-  "sourceUrl": "https://game.naver.com/lounge/lumimaster/board/detail/8516113",
+  "sourceUrl": "https://game.naver.com/lounge/lumimaster/board/detail/8544364",
   "howTo": "",
   "postCount": null,
-  "updatedAt": "2026-12-03T13:44:56.274Z",
+  "updatedAt": "2026-12-04T08:25:54.671Z",
   "codes": [
+    {
+      "code": "LUMIFROST",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
     {
       "code": "S2LUMIGO",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "active"
     },
     {

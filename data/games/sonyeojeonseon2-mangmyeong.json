@@ -5,26 +5,96 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-03T13:58:36.314Z",
+  "updatedAt": "2026-12-04T08:18:30.073Z",
   "codes": [
     {
-      "code": "ZMQRQK7THD",
+      "code": "BKBJ7WXMD7",
       "reward": "",
-      "expiry": "2026-12-30",
-      "postedAt": "2026-11-18",
-      "sourceUrl": "https://blog.naver.com/jonges_/224481940060",
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-03",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "BBRSTP86ES",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "T8AKFT8KCY",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "3FW7K69JXR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "HM3TFENGXU",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "FRF4LVVSWV",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "KYKCS7QMXM",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
       "status": "active"
     },
     {
       "code": "3C5WWWNNQ3",
       "reward": "",
       "expiry": "2026-12-30",
-      "postedAt": "2026-11-18",
-      "sourceUrl": "https://blog.naver.com/jonges_/224481940060",
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "ZMQRQK7THD",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224503173778",
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-12-04",
       "status": "active"
     },
     {
@@ -34,7 +104,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -44,7 +114,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -54,7 +124,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -64,7 +134,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224476210069",
       "firstSeen": "2026-11-15",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     }
   ]

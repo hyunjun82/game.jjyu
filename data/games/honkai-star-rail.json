@@ -5,7 +5,7 @@
   "image": "https://media.pocketgamer.com/artwork/ra-94240-1683020037/an-image-of-honkai-star-rail-s-cover.jpg",
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-03T13:48:24.110Z",
+  "updatedAt": "2026-12-04T08:05:37.945Z",
   "codes": [
     {
       "code": "NS4DU8AAGXBP",
@@ -14,7 +14,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -44,7 +44,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -54,27 +54,27 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-11-13",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
       "code": "DSLSPNBREASP",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/hschoi82/224465553584",
+      "postedAt": "2026-11-13",
+      "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
-      "code": "PearlAppraise",
+      "code": "PEARLAPPRAISE",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/hschoi82/224465553584",
+      "postedAt": "2026-11-13",
+      "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -284,17 +284,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
-      "status": "expired"
-    },
-    {
-      "code": "FAREWELL",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-05",
-      "sourceUrl": "https://blog.naver.com/hschoi82/224465553584",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -304,7 +294,7 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -314,7 +304,7 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -324,7 +314,7 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -334,7 +324,17 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
+      "status": "expired"
+    },
+    {
+      "code": "FAREWELL",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-13",
+      "sourceUrl": "https://blog.naver.com/riwen/224475654011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -344,7 +344,7 @@
       "postedAt": "2026-11-13",
       "sourceUrl": "https://blog.naver.com/riwen/224475654011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
@@ -404,7 +404,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     }
   ]

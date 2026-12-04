@@ -2,22 +2,31 @@
   "slug": "stellasora",
   "titleEn": "stellasora",
   "titleKo": "스텔라 소라",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjEy/MDAxNzkzOTUwNjY3MzM1.J8Ii71NDLUkDZ3Wig6e7aPOmK8uzFVdUQ3D5pElLFEsg.cm9DuyXgLMxqEVQ9D5m18ECe1BMXTjPZ2cspY7NlG6Mg.PNG/1920-1080-KR.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDNfNTYg/MDAxNzk2MjkyMjQ1NDg5.6B0Ec8i5DYT1t9noiULuYCiVh62TbdL6B2CAiKd-Qv4g.gHSuB5m2sA18jc9ocGtY2G-_OM8SMUJ8-cQ9tGgn4KEg.PNG/%E8%96%873.png",
   "source": "naver-lounge",
   "loungeId": "stellasora",
-  "sourceUrl": "https://game.naver.com/lounge/stellasora/board/detail/8430332",
+  "sourceUrl": "https://game.naver.com/lounge/stellasora/board/detail/8543223",
   "howTo": "",
-  "postCount": 381,
-  "updatedAt": "2026-12-03T13:45:50.021Z",
+  "postCount": 382,
+  "updatedAt": "2026-12-04T08:26:54.864Z",
   "codes": [
+    {
+      "code": "KAEDE",
+      "reward": "",
+      "expiry": "2026-12-25",
+      "postedAt": "2026-12-04",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
     {
       "code": "Leafia",
       "reward": "",
       "expiry": "2026-12-03",
       "postedAt": "2026-11-08",
       "firstSeen": "2026-11-08",
-      "lastSeen": "2026-12-03",
-      "status": "active"
+      "lastSeen": "2026-12-04",
+      "status": "expired"
     },
     {
       "code": "1stAnniv",

@@ -8,25 +8,25 @@
   "sourceUrl": "https://game.naver.com/lounge/Survivorio/board/detail/8512810",
   "howTo": "2026thanksgiving ) 를 입력해 선물을 받으세요!",
   "postCount": 3,
-  "updatedAt": "2026-12-03T13:46:06.806Z",
+  "updatedAt": "2026-12-04T08:27:13.541Z",
   "codes": [
-    {
-      "code": "2026thanksgiving",
-      "reward": "",
-      "expiry": "2026-12-03",
-      "postedAt": "2026-11-26",
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-03",
-      "status": "active"
-    },
     {
       "code": "minorsnow26",
       "reward": "",
       "expiry": "2026-12-07",
       "postedAt": "2026-11-22",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "active"
+    },
+    {
+      "code": "2026thanksgiving",
+      "reward": "",
+      "expiry": "2026-12-03",
+      "postedAt": "2026-11-26",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-04",
+      "status": "expired"
     },
     {
       "code": "newseason26",
@@ -34,7 +34,7 @@
       "expiry": "2026-11-22",
       "postedAt": "2026-11-07",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {

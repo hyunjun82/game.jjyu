@@ -5,36 +5,56 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-03T13:55:02.423Z",
+  "updatedAt": "2026-12-04T08:13:38.356Z",
   "codes": [
+    {
+      "code": "ROWL2026F3",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
+    {
+      "code": "FEASTOFCOD",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-04",
+      "status": "active"
+    },
     {
       "code": "ROWL2026F2",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "active"
     },
     {
       "code": "ROWL2026F1",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "active"
     },
     {
       "code": "League2026",
       "reward": "",
       "expiry": "2026-12-06",
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "active"
     },
     {
@@ -44,7 +64,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/jonges_/224500549214",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-04",
       "status": "expired"
     },
     {
