@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T08:28:20.849Z",
+  "generatedAt": "2026-12-04T08:54:59.340Z",
   "today": "2026-12-04",
-  "todayNew": 67,
+  "todayNew": 35,
   "totals": {
-    "games": 480,
-    "codes": 6996,
-    "active": 1047,
-    "expired": 5949,
-    "withExpiry": 4000
+    "games": 472,
+    "codes": 6964,
+    "active": 1021,
+    "expired": 5943,
+    "withExpiry": 3991
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-04",
-      "count": 67
+      "count": 35
     }
   ],
   "expiringSoon": [
@@ -143,6 +143,12 @@
     {
       "slug": "kurobas-sr",
       "code": "1130WNRKSZNVHS",
+      "expiry": "2026-12-04",
+      "days": 0
+    },
+    {
+      "slug": "monsterhunteroutlanders",
+      "code": "mhogreathunt",
       "expiry": "2026-12-04",
       "days": 0
     },
@@ -361,12 +367,6 @@
       "code": "devthx14",
       "expiry": "2026-12-04",
       "days": 0
-    },
-    {
-      "slug": "soul-eater-idle",
-      "code": "iosopen",
-      "expiry": "2026-12-04",
-      "days": 0
     }
   ],
   "topGames": [
@@ -469,6 +469,11 @@
       "slug": "sabuk-ice-kingdom",
       "active": 11,
       "total": 18
+    },
+    {
+      "slug": "sword-frontier",
+      "active": 11,
+      "total": 29
     }
   ],
   "noImage": 119
