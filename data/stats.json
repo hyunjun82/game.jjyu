@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T17:45:17.109Z",
+  "generatedAt": "2026-12-05T20:57:14.539Z",
   "today": "2026-12-06",
-  "todayNew": 9,
+  "todayNew": 14,
   "totals": {
-    "games": 480,
-    "codes": 7054,
-    "active": 1005,
-    "expired": 6049,
-    "withExpiry": 4040
+    "games": 482,
+    "codes": 7059,
+    "active": 1002,
+    "expired": 6057,
+    "withExpiry": 4041
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 9
+      "count": 14
     }
   ],
   "expiringSoon": [
@@ -291,6 +291,12 @@
       "days": 2
     },
     {
+      "slug": "ilgop-gaeui-daejoe-origin",
+      "code": "gowtherrerun",
+      "expiry": "2026-12-08",
+      "days": 2
+    },
+    {
       "slug": "immortal-adventure",
       "code": "breeze1207",
       "expiry": "2026-12-08",
@@ -359,12 +365,6 @@
     {
       "slug": "the-warrior-returns-afk",
       "code": "WRWARRIORGET",
-      "expiry": "2026-12-09",
-      "days": 3
-    },
-    {
-      "slug": "wooparoo-odyssey",
-      "code": "DIAPLEASE",
       "expiry": "2026-12-09",
       "days": 3
     }
@@ -471,5 +471,5 @@
       "total": 29
     }
   ],
-  "noImage": 119
+  "noImage": 121
 }
