@@ -1,16 +1,30 @@
 {
- "generatedAt": "2026-12-04T20:41:22.465Z",
+ "generatedAt": "2026-12-05T07:27:16.418Z",
  "window": "20261203~20261205",
  "lounges": 2428,
- "posts": 633,
- "couponPosts": 42,
- "fixedTracked": [],
+ "posts": 700,
+ "couponPosts": 57,
+ "fixedTracked": [
+  "던전헌터 6 : 각성 | dz5kdgd | 12/5 주말 쿠폰",
+  "진 삼국무쌍 오버로드 | 8EzrVzMMd | 주말 선물 쿠폰",
+  "귀혼키우기 | GUILDWAR1207 | 🎟️문파대전 업데이트 기념 쿠폰이 도착했습니다!",
+  "미르의 전설2: 레볼루션 | weekmir99 | [주말 선물]🎁주말에도 미르와 함께! 용사님을 위한 주말 선물",
+  "천지겁 | HEROSKILL1205 | 패웅고척 | SSR 영웅 어둠 속성 철위병 등장! (깜짝 선물 포함🎁)",
+  "미니히어로즈: Reborn | O8554T | 📬주간 쿠폰 코드 도착! 122탄",
+  "넋나간 삼국지 | 228BLT | 주말 혜택 (12/05)",
+  "로그W: 리메인즈 오브 갓 | dvhf4wt | 12/5 주말 쿠폰",
+  "탑 히어로즈 | GB985F9B8C | 💌 공식 스토어 선물 도착! (유효 기간 2026.12.12일 까지)",
+  "탑 히어로즈 | GB69ADD069 | DAY 5| 🏴‍☠️ 1000서버 5일차 쿠폰 도착!",
+  "왔더벅: 미니 삼국 | FK26V3 | 주간 쿠폰 도착! ",
+  "응발로키우기 | YEP1ANDHALFANNI3 | [쿠폰] 1.5주년 기념 스킬 소환 지원 쿠폰"
+ ],
  "addedLounges": [],
  "labelOnly": [
   "이사만루26 | 2026-12-03 | [이벤트] 키워드 쿠폰 이벤트 안내",
   "애니멀 가든 | 2026-12-05 | [주말코드]🎁깜짝 선물 코드 안내🎁",
   "천상비M2 | 2026-12-03 | [이벤트] 강호 무기 비무대회 2회차 | 창 대 조",
   "다크엔젤:천사 강림 | 2026-12-03 | [이벤트] 숫자 한 방 로또 도전 이벤트! (12.03~12.09)",
+  "천마: 복수자들 | 2026-12-05 | 🎊사전예약 10만명 달성! 기념 이벤트 안내",
   "천마: 복수자들 | 2026-12-04 | 공식 카카오톡 채널 구독 이벤트 안내",
   "천마: 복수자들 | 2026-12-03 | 홍보 모델 티저 영상 감상평 이벤트 안내",
   "라스트 소녀 전사 | 2026-12-04 | 🐱 신서버 S6113 오픈 안내",
@@ -91,6 +105,16 @@
     "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTgz/MDAxNzk2Mzc1NzI0NTcz.Q5PUEESNeXmxl8nJOfNtDKtBa7y4pok-mAxEWahdLLsg.XiHrwphjTMEkT6bZBKm3yPky1mwXEWzVQe5hlOFy3Gsg.JPEG/800x200-%E7%89%88%E5%A4%B4_%E7%A4%BC%E5%8C%85.jpg?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTAz/MDAxNzk2Mzc1NzAwOTEy.rM533UoZtT5bjaEHQH-di0JKXkWM5oR1PFoaF6OV5Gkg.C2IHYpeSie2-X6o0enenQTc10KlC7fslfOOwm3W6Ilkg.JPEG/11-%E8%B7%A8%E6%9C%8D%E6%94%BB%E5%9F%8E%E6%88%98%E5%89%8D%E5%87%86%E5%A4%87%E7%A4%BC.jpg?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjU3/MDAxNzk2Mzc1NzMzNjM1.5bB5u89LLAzf61h9sUqxiKVE7m_j0pHEsH7Ifb-8QD0g.Mk3kgYeZjZrOYtD3xQhgLg1UthUUuUJyUtkcR3-XTu4g.JPEG/800x200-%E7%89%88%E5%B0%BE.jpg?type=w1678"
+   ]
+  },
+  {
+   "game": "LUNAR：에버소울",
+   "loungeId": "LUNAR_EverSoul",
+   "feedId": 8546872,
+   "date": "2026-12-05",
+   "title": "🔥[12월 한정 이벤트]🔥100% 캐시 쿠폰 페이백 추첨",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjA5MjlfMTMy/MDAxNzkwNjYyNjkzMTM5.at01AVHMOZXNMNuCyf1L3MBKWC87PafgvCqgCkP159Ag.uPhFdGp3SLmh9Llm2vD7-hS2ZyWG20UfY6yMQN3hD3wg.JPEG/%E9%99%90%E6%97%B6%E5%85%85%E5%80%BC%E6%B4%BB%E5%8A%A8%E5%9B%BE-850x170.jpg?type=w1678"
    ]
   },
   {

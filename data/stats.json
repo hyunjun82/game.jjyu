@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T00:39:19.918Z",
+  "generatedAt": "2026-12-05T08:10:42.240Z",
   "today": "2026-12-05",
-  "todayNew": 31,
+  "todayNew": 49,
   "totals": {
     "games": 480,
-    "codes": 7028,
-    "active": 1009,
-    "expired": 6019,
-    "withExpiry": 4022
+    "codes": 7046,
+    "active": 1022,
+    "expired": 6024,
+    "withExpiry": 4034
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 31
+      "count": 49
     }
   ],
   "expiringSoon": [
@@ -213,6 +213,12 @@
       "days": 1
     },
     {
+      "slug": "plantis-zombie-gangsters",
+      "code": "Z6GAGX",
+      "expiry": "2026-12-06",
+      "days": 1
+    },
+    {
       "slug": "raising-souls",
       "code": "YOUNG-LEVEL",
       "expiry": "2026-12-06",
@@ -227,6 +233,12 @@
     {
       "slug": "soul-strike",
       "code": "SS11F6QY",
+      "expiry": "2026-12-06",
+      "days": 1
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB69ADD069",
       "expiry": "2026-12-06",
       "days": 1
     },
@@ -355,25 +367,13 @@
       "code": "breeze1207",
       "expiry": "2026-12-08",
       "days": 3
-    },
-    {
-      "slug": "requiem-m",
-      "code": "DEC12PRESENT",
-      "expiry": "2026-12-08",
-      "days": 3
-    },
-    {
-      "slug": "samguk-origin",
-      "code": "1744-9d9d9a397-1",
-      "expiry": "2026-12-08",
-      "days": 3
     }
   ],
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 38,
-      "total": 38
+      "active": 39,
+      "total": 39
     },
     {
       "slug": "changsulsa-kiugix",

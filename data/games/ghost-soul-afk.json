@@ -2,14 +2,41 @@
   "slug": "ghost-soul-afk",
   "titleEn": "GhostSoulAFK",
   "titleKo": "귀혼키우기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjUx/MDAxNzk1NjUyODUzMDA0.RVDL8geX-FpodP8cPU8Q_qcAinuxS2d5nsFm68SfVlUg.-CLxDalpAj0Vxg0r9mw_2IdVEUwawVLuv_c_8aCjdtQg.PNG/IMG_event_GhostBuild.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDVfMjYx/MDAxNzk2NDQ2MTgzMjU4.Z_qGEbpIwrRZdhkwrg-uwKBuYhMx5pwUWZU72HWQA1kg.e57P-ityixw56Iey4mI2l6gx4KtAxJhXrruFeg-b98Qg.PNG/IMG_event_GhostBuild.png",
   "source": "naver-lounge",
   "loungeId": "GhostSoulAFK",
-  "sourceUrl": "https://game.naver.com/lounge/GhostSoulAFK/board/detail/8510411",
+  "sourceUrl": "https://game.naver.com/lounge/GhostSoulAFK/board/detail/8548434",
   "howTo": "(11월 24일 기준) 쿠폰 코드 사용기한 우편 내 보상 보관 기간 SUPPORT1124",
-  "postCount": 6,
-  "updatedAt": "2026-12-05T00:23:03.011Z",
+  "postCount": 7,
+  "updatedAt": "2026-12-05T08:10:29.005Z",
   "codes": [
+    {
+      "code": "GUILDWAR1207",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-05",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "status": "active"
+    },
+    {
+      "code": "YETTOPICK",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "status": "active"
+    },
+    {
+      "code": "YETTOBOOST",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-05",
+      "status": "active"
+    },
     {
       "code": "GHOSTOPEN1124",
       "reward": "",
