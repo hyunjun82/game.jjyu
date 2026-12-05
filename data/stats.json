@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T21:19:13.935Z",
+  "generatedAt": "2026-12-05T00:39:19.918Z",
   "today": "2026-12-05",
-  "todayNew": 29,
+  "todayNew": 31,
   "totals": {
     "games": 480,
-    "codes": 7026,
-    "active": 1000,
-    "expired": 6026,
-    "withExpiry": 4021
+    "codes": 7028,
+    "active": 1009,
+    "expired": 6019,
+    "withExpiry": 4022
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 29
+      "count": 31
     }
   ],
   "expiringSoon": [
@@ -303,6 +303,12 @@
       "days": 2
     },
     {
+      "slug": "mir4",
+      "code": "MIR4THANKYOU6TH",
+      "expiry": "2026-12-07",
+      "days": 2
+    },
+    {
       "slug": "murimsonyeokiugi-ribaibeu",
       "code": "E0261107",
       "expiry": "2026-12-07",
@@ -333,6 +339,12 @@
       "days": 2
     },
     {
+      "slug": "boneagain",
+      "code": "M9Y7TB",
+      "expiry": "2026-12-08",
+      "days": 3
+    },
+    {
       "slug": "everytown",
       "code": "SUMMERSALE2ND",
       "expiry": "2026-12-08",
@@ -355,18 +367,6 @@
       "code": "1744-9d9d9a397-1",
       "expiry": "2026-12-08",
       "days": 3
-    },
-    {
-      "slug": "samgukji-lords-war",
-      "code": "1744-9d9d9a397-1",
-      "expiry": "2026-12-08",
-      "days": 3
-    },
-    {
-      "slug": "dragon-traveler",
-      "code": "KurumiTokisaki",
-      "expiry": "2026-12-09",
-      "days": 4
     }
   ],
   "topGames": [

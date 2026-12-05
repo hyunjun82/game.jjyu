@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-04T21:11:36.368Z",
+  "updatedAt": "2026-12-05T00:37:53.404Z",
   "codes": [
     {
       "code": "CAFE3000",
@@ -161,8 +161,8 @@
       "code": "DAY3GIFT",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/webdeveloping/224493822601",
+      "postedAt": "2026-11-23",
+      "sourceUrl": "https://blog.naver.com/jinjioni/224488794517",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-05",
       "status": "active"
@@ -338,6 +338,16 @@
       "status": "active"
     },
     {
+      "code": "FIRSTSATDAY",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-11-23",
+      "sourceUrl": "https://blog.naver.com/jinjioni/224488794517",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-05",
+      "status": "active"
+    },
+    {
       "code": "GOOGLE1ST",
       "reward": "",
       "expiry": "2026-12-31",
@@ -349,16 +359,6 @@
     },
     {
       "code": "CAFE1500",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/webdeveloping/224493822601",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-05",
-      "status": "active"
-    },
-    {
-      "code": "FIRSTSATDAY",
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-11-26",
