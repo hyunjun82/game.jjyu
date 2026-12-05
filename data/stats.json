@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T08:10:42.240Z",
+  "generatedAt": "2026-12-05T08:45:03.441Z",
   "today": "2026-12-05",
-  "todayNew": 49,
+  "todayNew": 48,
   "totals": {
     "games": 480,
-    "codes": 7046,
-    "active": 1022,
+    "codes": 7045,
+    "active": 1021,
     "expired": 6024,
-    "withExpiry": 4034
+    "withExpiry": 4033
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-05",
-      "count": 49
+      "count": 48
     }
   ],
   "expiringSoon": [
@@ -365,6 +365,12 @@
     {
       "slug": "immortal-adventure",
       "code": "breeze1207",
+      "expiry": "2026-12-08",
+      "days": 3
+    },
+    {
+      "slug": "requiem-m",
+      "code": "DEC12PRESENT",
       "expiry": "2026-12-08",
       "days": 3
     }
