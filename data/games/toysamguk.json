@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/toysamguk/board/detail/8543221",
   "howTo": "스텝1) 왼쪽 위의 프로필 버튼 스텝2) 하단의 교환코드 버튼 스텝3) 쿠폰번호 입력 및 보상 수령",
   "postCount": 3,
-  "updatedAt": "2026-12-05T08:24:38.117Z",
+  "updatedAt": "2026-12-05T17:29:27.967Z",
   "codes": [
     {
       "code": "K7mQ2a",
@@ -16,7 +16,7 @@
       "expiry": "2027-01-10",
       "postedAt": "2026-12-04",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "expiry": "2026-12-10",
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
@@ -34,8 +34,8 @@
       "expiry": "2026-12-05",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-05",
-      "status": "active"
+      "lastSeen": "2026-12-06",
+      "status": "expired"
     },
     {
       "code": "T3hN8w",
@@ -44,7 +44,7 @@
       "postedAt": "2026-11-18",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-11-24",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "9vL4dQ",
@@ -53,7 +53,7 @@
       "postedAt": "2026-11-09",
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-19",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "k7P2mX",
@@ -62,7 +62,7 @@
       "postedAt": "2026-11-03",
       "firstSeen": "2026-11-03",
       "lastSeen": "2026-11-19",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "W3tF6p",

@@ -5,48 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-05T00:36:08.748Z",
+  "updatedAt": "2026-12-05T17:41:53.828Z",
   "codes": [
-    {
-      "code": "10000DOWN",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/jeonghoblog/224466659779",
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
-    {
-      "code": "THANK",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/jeonghoblog/224466659779",
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
-    {
-      "code": "STAMINA",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/jeonghoblog/224466659779",
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
-    {
-      "code": "STAMINA2",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/jeonghoblog/224466659779",
-      "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
     {
       "code": "LUCKYPIRATE",
       "reward": "",
@@ -54,7 +14,7 @@
       "postedAt": "2026-11-08",
       "sourceUrl": "https://blog.naver.com/dustpeodls/224468936968",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -63,6 +23,46 @@
       "expiry": null,
       "postedAt": "2026-11-08",
       "sourceUrl": "https://blog.naver.com/dustpeodls/224468936968",
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "STAMINA",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-08",
+      "sourceUrl": "https://blog.naver.com/dustpeodls/224468936968",
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "STAMINA2",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-08",
+      "sourceUrl": "https://blog.naver.com/dustpeodls/224468936968",
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "THANK",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-08",
+      "sourceUrl": "https://blog.naver.com/dustpeodls/224468936968",
+      "firstSeen": "2026-11-14",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "10000DOWN",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-06",
+      "sourceUrl": "https://blog.naver.com/jeonghoblog/224466659779",
       "firstSeen": "2026-11-14",
       "lastSeen": "2026-12-05",
       "status": "expired"

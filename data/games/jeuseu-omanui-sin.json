@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-05T00:31:52.700Z",
+  "updatedAt": "2026-12-05T17:37:49.792Z",
   "codes": [
+    {
+      "code": "ZEUSLIVEGIFT1117",
+      "reward": "",
+      "expiry": "2026-11-20",
+      "postedAt": "2026-11-17",
+      "sourceUrl": "https://blog.naver.com/haryungame/224480983443",
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
     {
       "code": "ZEUS17NOVLIVE",
       "reward": "",
@@ -14,17 +24,7 @@
       "postedAt": "2026-11-17",
       "sourceUrl": "https://blog.naver.com/tbfkalalwmxl/224481076236",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
-    {
-      "code": "ZEUSLIVEGIFT1117",
-      "reward": "",
-      "expiry": "2026-11-20",
-      "postedAt": "2026-11-17",
-      "sourceUrl": "https://blog.naver.com/tbfkalalwmxl/224481076236",
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {

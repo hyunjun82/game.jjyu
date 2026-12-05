@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-05T00:32:38.661Z",
+  "updatedAt": "2026-12-05T17:38:34.407Z",
   "codes": [
     {
       "code": "TURK15",
@@ -14,7 +14,7 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-11-12",
       "sourceUrl": "https://blog.naver.com/mastermyth/224474766362",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/dbs_jln/224499057393",
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -64,7 +64,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/kdj111111111/224482264791",
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -114,7 +114,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/dbs_jln/224499057393",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -124,7 +124,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/dbs_jln/224499057393",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -134,97 +134,97 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/dbs_jln/224499057393",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
-    {
-      "code": "ACEKR23",
-      "reward": "",
-      "expiry": "2026-11-13",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
-      "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
-    {
-      "code": "ACEKR10",
-      "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
-      "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
       "code": "KRGIFT00",
       "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
       "code": "KRGIFT66",
       "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
       "code": "KRGIFT88",
       "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "ACEKR10",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
+      "firstSeen": "2026-10-28",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "ACEKR23",
+      "reward": "",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
+      "firstSeen": "2026-10-28",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
       "code": "ACEJP000",
       "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
       "code": "ACEJP888",
       "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
       "code": "ACETW66",
       "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
       "code": "ACETW88",
       "reward": "",
-      "expiry": "2026-11-08",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224502612921",
+      "expiry": "2026-12-04",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224498707495",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {

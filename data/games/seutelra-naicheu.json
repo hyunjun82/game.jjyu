@@ -5,26 +5,36 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-05T00:39:15.009Z",
+  "updatedAt": "2026-12-05T17:45:11.108Z",
   "codes": [
+    {
+      "code": "STELLAGIFT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224505469815",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    },
     {
       "code": "STELLA261127",
       "reward": "",
       "expiry": "2026-12-07",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/reviewer69/224503292886",
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224505469815",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
       "code": "STELLAKROPEN",
       "reward": "",
-      "expiry": "2026-12-10",
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/reviewer69/224503292886",
+      "expiry": "2026-12-13",
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224505469815",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     }
   ]

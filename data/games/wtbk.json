@@ -3,12 +3,9 @@
   "titleEn": "wtbk",
   "titleKo": "왓더뼈킹",
   "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjNfNTcg/MDAxNzkyNzM3NTEwMTQw.bcWZAfLLNRj34kV_SmFiyqA7dpPyeQYYkEzY3iK1BDYg.5jTKO_elN2wCKtzHiiarC95MGOYxYm2fNlampgEH5ogg.PNG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-%EB%B0%B0%EB%84%88.png",
-  "source": "naver-lounge",
-  "loungeId": "wtbk",
-  "sourceUrl": "https://game.naver.com/lounge/wtbk/board/detail/8527034",
+  "source": "naver-search",
   "howTo": "",
-  "postCount": 4,
-  "updatedAt": "2026-12-05T08:24:09.259Z",
+  "updatedAt": "2026-12-05T17:35:41.703Z",
   "codes": [
     {
       "code": "WINTER12",
@@ -16,7 +13,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
@@ -25,7 +22,7 @@
       "expiry": "2027-01-31",
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
@@ -34,7 +31,7 @@
       "expiry": "2027-01-16",
       "postedAt": "2026-10-23",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
@@ -43,7 +40,7 @@
       "expiry": "2027-01-17",
       "postedAt": "2026-10-19",
       "firstSeen": "2026-10-19",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
@@ -110,7 +107,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/pkc9455/224483668484",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
@@ -159,7 +156,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/pkc9455/224483668484",
       "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     }
   ]
