@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-06T04:10:47.106Z",
+  "updatedAt": "2026-12-06T07:32:51.322Z",
   "codes": [
     {
       "code": "OVERCLOCKING",
@@ -58,17 +58,27 @@
       "status": "expired"
     },
     {
-      "code": "MONGILDISCORD",
+      "code": "LOVEMONGIL",
       "reward": "",
       "expiry": "2026-10-11",
-      "postedAt": "2026-10-03",
-      "sourceUrl": "https://blog.naver.com/jjsabu/224430656840",
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224506032943",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-02",
+      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {
-      "code": "LOVEMONGIL",
+      "code": "JOINMONGIL",
+      "reward": "",
+      "expiry": "2026-09-29",
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224506032943",
+      "firstSeen": "2026-10-03",
+      "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "MONGILDISCORD",
       "reward": "",
       "expiry": "2026-10-11",
       "postedAt": "2026-10-03",
@@ -99,16 +109,6 @@
     },
     {
       "code": "PLAYMONGIL",
-      "reward": "",
-      "expiry": "2026-09-29",
-      "postedAt": "2026-09-27",
-      "sourceUrl": "https://blog.naver.com/neopgame/224423672498",
-      "firstSeen": "2026-10-03",
-      "lastSeen": "2026-10-27",
-      "status": "expired"
-    },
-    {
-      "code": "JOINMONGIL",
       "reward": "",
       "expiry": "2026-09-29",
       "postedAt": "2026-09-27",

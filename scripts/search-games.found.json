@@ -571,6 +571,19 @@
       "titleKo": "일곱 개의 대죄 Origin",
       "titleEn": "ilgop-gaeui-daejoe-origin",
       "found": "2026-12-06"
+    },
+    {
+      "slug": "epiksebeun",
+      "titleKo": "에픽세븐",
+      "titleEn": "epiksebeun",
+      "found": "2026-12-06"
+    },
+    {
+      "slug": "legend-of-ymir",
+      "titleKo": "레전드 오브 이미르",
+      "titleEn": "Legend_of_Ymir",
+      "loungeId": "Legend_of_Ymir",
+      "found": "2026-12-06"
     }
   ],
   "rejected": [

@@ -1,0 +1,31 @@
+{
+  "slug": "epiksebeun",
+  "titleEn": "epiksebeun",
+  "titleKo": "에픽세븐",
+  "image": null,
+  "source": "naver-search",
+  "howTo": "",
+  "updatedAt": "2026-12-06T07:46:48.618Z",
+  "codes": [
+    {
+      "code": "PROVE_UR_EPIC7",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224500249825",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    },
+    {
+      "code": "E7_12PSYKE10",
+      "reward": "",
+      "expiry": "2027-02-11",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/gametory_kr/224505005860",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    }
+  ]
+}

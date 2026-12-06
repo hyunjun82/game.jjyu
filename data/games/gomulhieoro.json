@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-05T20:45:55.478Z",
+  "updatedAt": "2026-12-06T07:40:34.748Z",
   "codes": [
     {
       "code": "CLANUP",
@@ -14,6 +14,26 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
       "firstSeen": "2026-11-24",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    },
+    {
+      "code": "LEVELUP",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    },
+    {
+      "code": "THANKYOU1ST",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
+      "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-06",
       "status": "active"
     },
@@ -34,26 +54,6 @@
       "postedAt": "2026-11-10",
       "sourceUrl": "https://blog.naver.com/dustpeodls/224471851039",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-06",
-      "status": "expired"
-    },
-    {
-      "code": "THANKYOU1ST",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/blackwz/224467060563",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-06",
-      "status": "expired"
-    },
-    {
-      "code": "LEVELUP",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-06",
-      "sourceUrl": "https://blog.naver.com/blackwz/224467060563",
-      "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-06",
       "status": "expired"
     },
