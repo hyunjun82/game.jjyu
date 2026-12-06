@@ -1,25 +1,16 @@
 {
- "generatedAt": "2026-12-06T07:13:37.848Z",
- "window": "20261204~20261206",
+ "generatedAt": "2026-12-06T20:20:50.417Z",
+ "window": "20261205~20261207",
  "lounges": 2428,
- "posts": 433,
- "couponPosts": 46,
- "fixedTracked": [
-  "응발로키우기 | YEP1ANDHALFANNI4 | [쿠폰] 1.5주년 기념 강화 지원 쿠폰"
- ],
+ "posts": 206,
+ "couponPosts": 23,
+ "fixedTracked": [],
  "addedLounges": [],
  "labelOnly": [
   "애니멀 가든 | 2026-12-05 | [주말코드]🎁깜짝 선물 코드 안내🎁",
   "천마: 복수자들 | 2026-12-05 | 🎊사전예약 10만명 달성! 기념 이벤트 안내",
-  "천마: 복수자들 | 2026-12-04 | 공식 카카오톡 채널 구독 이벤트 안내",
-  "라스트 소녀 전사 | 2026-12-04 | 🐱 신서버 S6113 오픈 안내",
   "라스트 소녀 전사 | 2026-12-06 | 12월丨☃️7Days 누적 출석☃️ 이벤트",
-  "드래곤에어 : 침묵의 신 | 2026-12-04 | 【게임소식】 아덴시아 노래하는 자들의 기록 - 🌱 추천 크리에이터&영상! 14 (댓글 이",
-  "드림 가든: 추억의 힐링 경영 | 2026-12-04 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
-  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-04 | [이벤트] 원스토어 설치 인증하고 보상 받아가세요!",
-  "Total Football - 25/26 시즌 | 2026-12-04 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (12/7 ~ 12/13)",
-  "판테온의 황혼 : 소환사 키우기 | 2026-12-04 | [판테온의 황혼] 정식 오픈 안내",
-  "이 용병단 머지: 디펜스 | 2026-12-04 | [이벤트] 국왕님의 마음을 사로잡은 직업은? (12/04 ~ 정식 출시일)"
+  "스카이 어비스: 혈맹의 서약 | 2026-12-07 | ☀영보 선물GO!4탄:누적 충전 이벤트(12/7~12/13)"
  ],
  "imageOnly": [
   {
@@ -33,38 +24,6 @@
    ]
   },
   {
-   "game": "건틀렛 : 방치형 액션 RPG",
-   "loungeId": "Gauntlet_AFKRPG",
-   "feedId": 8544749,
-   "date": "2026-12-04",
-   "title": "[공지사항 ] iOS 로그인 및 쿠폰 등록 정상화 안내",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjc1/MDAxNzk2Mzc0ODkyMzUz.kg9TQ3XCuCU0UtNnz-w8nw3as9q3gJKZdmq_nZmgrH0g.1Xcq1qdBoY5oTdIPRYVzQ-JBVqIb2J0rxVLZrsjInrsg.PNG/%EA%B1%B4%ED%8B%80%EB%A0%9B_%EB%9D%BC%EC%9A%B4%EC%A7%80_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_(1).png?type=w1678"
-   ]
-  },
-  {
-   "game": "건틀렛 : 방치형 액션 RPG",
-   "loungeId": "Gauntlet_AFKRPG",
-   "feedId": 8543758,
-   "date": "2026-12-04",
-   "title": "[공지사항](추가안내) iOS 접속 및 로그인, 쿠폰 오류 안내",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMzkg/MDAxNzk2MzYwMzg0MDcx.3k3JGPkxpl2QDIeKGtOFxjpn5voM04smgajcA6SiLGog.fskL-U2h_CqB7nHOqKXxtsvjKgL4d06_HPVJVzCBgzcg.PNG/%EA%B1%B4%ED%8B%80%EB%A0%9B_%EB%9D%BC%EC%9A%B4%EC%A7%80_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_(1).png?type=w1678"
-   ]
-  },
-  {
-   "game": "미르의 전설2: 레볼루션",
-   "loungeId": "INFINITE_Awakening",
-   "feedId": 8544812,
-   "date": "2026-12-04",
-   "title": "[쿠폰]🎁주말 공성전 준비 선물!  ⚔️출전 준비는 든든하게! ",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTgz/MDAxNzk2Mzc1NzI0NTcz.Q5PUEESNeXmxl8nJOfNtDKtBa7y4pok-mAxEWahdLLsg.XiHrwphjTMEkT6bZBKm3yPky1mwXEWzVQe5hlOFy3Gsg.JPEG/800x200-%E7%89%88%E5%A4%B4_%E7%A4%BC%E5%8C%85.jpg?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTAz/MDAxNzk2Mzc1NzAwOTEy.rM533UoZtT5bjaEHQH-di0JKXkWM5oR1PFoaF6OV5Gkg.C2IHYpeSie2-X6o0enenQTc10KlC7fslfOOwm3W6Ilkg.JPEG/11-%E8%B7%A8%E6%9C%8D%E6%94%BB%E5%9F%8E%E6%88%98%E5%89%8D%E5%87%86%E5%A4%87%E7%A4%BC.jpg?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjU3/MDAxNzk2Mzc1NzMzNjM1.5bB5u89LLAzf61h9sUqxiKVE7m_j0pHEsH7Ifb-8QD0g.Mk3kgYeZjZrOYtD3xQhgLg1UthUUuUJyUtkcR3-XTu4g.JPEG/800x200-%E7%89%88%E5%B0%BE.jpg?type=w1678"
-   ]
-  },
-  {
    "game": "LUNAR：에버소울",
    "loungeId": "LUNAR_EverSoul",
    "feedId": 8546872,
@@ -72,17 +31,6 @@
    "title": "🔥[12월 한정 이벤트]🔥100% 캐시 쿠폰 페이백 추첨",
    "images": [
     "https://nng-phinf.pstatic.net/MjAyNjA5MjlfMTMy/MDAxNzkwNjYyNjkzMTM5.at01AVHMOZXNMNuCyf1L3MBKWC87PafgvCqgCkP159Ag.uPhFdGp3SLmh9Llm2vD7-hS2ZyWG20UfY6yMQN3hD3wg.JPEG/%E9%99%90%E6%97%B6%E5%85%85%E5%80%BC%E6%B4%BB%E5%8A%A8%E5%9B%BE-850x170.jpg?type=w1678"
-   ]
-  },
-  {
-   "game": "삼국지 GO! : 방치형 키우기 RPG",
-   "loungeId": "Three_Kingdoms_Go",
-   "feedId": 8543759,
-   "date": "2026-12-04",
-   "title": "[안내] 쿠폰 서버 오류로 인한 쿠폰 사용 정상화",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfOTEg/MDAxNzk2MzYwMTU0OTIw.HPbzeBXeuiEfPzbgp8LfagVU6rv687nkKUNB5ibJQGcg.bwq4OfPhV3P03dJ8LJ4KqIpc4SgvQF6QSido_lFsaFgg.JPEG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_700x154.jpg?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjY0/MDAxNzk2MzYwNDM4ODU2.A-wyzMKo3AlgBt2Fm62wQMsiJHwRWBrGeiBHLM9eZhEg.Rp7dRhsjXcuV-VCEzZwVWQ3tSHehwQqoMBmRP4pna0Ag.JPEG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_100x100.jpg?type=w1678"
    ]
   }
  ]

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-06T13:55:02.016Z",
+  "updatedAt": "2026-12-06T20:38:58.960Z",
   "codes": [
     {
       "code": "BadenWithThane",
@@ -14,37 +14,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/jonges_/224503396249",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-06",
-      "status": "active"
-    },
-    {
-      "code": "HQC0ZFSC6QYTX",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
-      "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-06",
-      "status": "active"
-    },
-    {
-      "code": "AFKJ2YRS2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
-      "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-06",
-      "status": "active"
-    },
-    {
-      "code": "AFKJ10",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "active"
     },
     {
@@ -54,7 +24,27 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/riwen/224500383405",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "expired"
+    },
+    {
+      "code": "HQC0ZFSC6QYTX",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-22",
+      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-07",
+      "status": "expired"
+    },
+    {
+      "code": "AFKJ2YRS2026",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-22",
+      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -114,7 +104,17 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/riwen/224500383405",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "expired"
+    },
+    {
+      "code": "AFKJ10",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-22",
+      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {

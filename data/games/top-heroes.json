@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Top_Heroes/board/detail/8551883",
   "howTo": "",
   "postCount": 41,
-  "updatedAt": "2026-12-06T13:48:33.497Z",
+  "updatedAt": "2026-12-06T20:53:47.007Z",
   "codes": [
     {
       "code": "GB99166AEAB1",
@@ -16,16 +16,7 @@
       "expiry": "2026-12-07",
       "postedAt": "2026-12-06",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
-      "status": "active"
-    },
-    {
-      "code": "GB69ADD069",
-      "reward": "",
-      "expiry": "2026-12-06",
-      "postedAt": "2026-12-05",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "active"
     },
     {
@@ -34,7 +25,7 @@
       "expiry": "2026-12-12",
       "postedAt": "2026-12-05",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "active"
     },
     {
@@ -43,7 +34,7 @@
       "expiry": "2026-12-15",
       "postedAt": "2026-12-01",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "active"
     },
     {
@@ -52,7 +43,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-04-21",
       "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "active"
     },
     {
@@ -70,8 +61,17 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-03-05",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "active"
+    },
+    {
+      "code": "GB69ADD069",
+      "reward": "",
+      "expiry": "2026-12-06",
+      "postedAt": "2026-12-05",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
+      "status": "expired"
     },
     {
       "code": "GBC786E1FC",
@@ -79,7 +79,7 @@
       "expiry": "2026-12-05",
       "postedAt": "2026-12-04",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -88,7 +88,7 @@
       "expiry": "2026-12-04",
       "postedAt": "2026-12-03",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -97,7 +97,7 @@
       "expiry": "2026-12-03",
       "postedAt": "2026-12-02",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -106,7 +106,7 @@
       "expiry": "2026-12-02",
       "postedAt": "2026-12-01",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -115,7 +115,7 @@
       "expiry": "2026-12-01",
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -124,7 +124,7 @@
       "expiry": "2026-11-30",
       "postedAt": "2026-11-29",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -133,7 +133,7 @@
       "expiry": "2026-12-05",
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -142,7 +142,7 @@
       "expiry": "2026-11-29",
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -151,7 +151,7 @@
       "expiry": "2026-11-27",
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -160,7 +160,7 @@
       "expiry": "2026-11-28",
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -169,7 +169,7 @@
       "expiry": "2026-11-27",
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -178,7 +178,7 @@
       "expiry": "2026-11-26",
       "postedAt": "2026-11-24",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -187,7 +187,7 @@
       "expiry": "2026-11-27",
       "postedAt": "2026-11-24",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -196,7 +196,7 @@
       "expiry": "2026-11-30",
       "postedAt": "2026-11-22",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -205,7 +205,7 @@
       "expiry": "2026-11-28",
       "postedAt": "2026-11-21",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -214,7 +214,7 @@
       "expiry": "2026-11-21",
       "postedAt": "2026-11-14",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -223,7 +223,7 @@
       "expiry": "2026-11-19",
       "postedAt": "2026-11-10",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -286,7 +286,7 @@
       "expiry": "2026-11-07",
       "postedAt": "2026-10-31",
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -295,7 +295,7 @@
       "expiry": "2026-11-10",
       "postedAt": "2026-10-29",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -466,7 +466,7 @@
       "expiry": "2026-10-31",
       "postedAt": "2026-10-24",
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -475,7 +475,7 @@
       "expiry": "2026-10-24",
       "postedAt": "2026-10-17",
       "firstSeen": "2026-10-17",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -484,7 +484,7 @@
       "expiry": "2026-10-17",
       "postedAt": "2026-10-09",
       "firstSeen": "2026-10-09",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -493,7 +493,7 @@
       "expiry": "2026-10-12",
       "postedAt": "2026-10-05",
       "firstSeen": "2026-10-05",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -502,7 +502,7 @@
       "expiry": "2026-10-10",
       "postedAt": "2026-10-03",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -538,7 +538,7 @@
       "expiry": "2026-10-01",
       "postedAt": "2026-09-26",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -547,7 +547,7 @@
       "expiry": "2026-10-02",
       "postedAt": "2026-09-26",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -736,7 +736,7 @@
       "expiry": "2026-07-31",
       "postedAt": "2026-07-20",
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -745,7 +745,7 @@
       "expiry": "2026-07-02",
       "postedAt": "2026-06-21",
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -754,7 +754,7 @@
       "expiry": "2025-04-30",
       "postedAt": "2026-04-20",
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -763,7 +763,7 @@
       "expiry": "2025-10-07",
       "postedAt": "2025-09-24",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -772,7 +772,7 @@
       "expiry": "2025-07-01",
       "postedAt": "2025-06-20",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -781,7 +781,7 @@
       "expiry": "2026-07-31",
       "postedAt": "2026-07-20",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -790,7 +790,7 @@
       "expiry": "2026-05-31",
       "postedAt": "2026-05-20",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -799,7 +799,7 @@
       "expiry": "2025-03-30",
       "postedAt": "2026-03-23",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -808,7 +808,7 @@
       "expiry": "2025-01-25",
       "postedAt": "2026-01-17",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     },
     {
@@ -817,7 +817,7 @@
       "expiry": "2025-12-06",
       "postedAt": "2025-11-24",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-06",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     }
   ]
