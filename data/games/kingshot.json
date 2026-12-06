@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-06T07:36:20.528Z",
+  "updatedAt": "2026-12-06T13:58:51.706Z",
   "codes": [
     {
       "code": "HUGITOUT",
@@ -32,18 +32,8 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-06",
-      "status": "active"
-    },
-    {
-      "code": "KS27TGS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
-      "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-06",
       "status": "active"
     },
@@ -51,19 +41,19 @@
       "code": "THANKS4WORK",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-06",
       "status": "active"
     },
     {
-      "code": "1T1G2D2",
+      "code": "KS27TGS",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
-      "firstSeen": "2026-11-22",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
+      "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-06",
       "status": "active"
     },
@@ -72,7 +62,17 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    },
+    {
+      "code": "1T1G2D2",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-01",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-06",
       "status": "active"
@@ -82,7 +82,7 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-12-06",
       "status": "active"

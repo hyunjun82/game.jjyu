@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T07:53:01.683Z",
+  "generatedAt": "2026-12-06T14:07:00.851Z",
   "today": "2026-12-06",
-  "todayNew": 32,
+  "todayNew": 34,
   "totals": {
     "games": 485,
-    "codes": 7077,
-    "active": 1020,
-    "expired": 6057,
-    "withExpiry": 4052
+    "codes": 7079,
+    "active": 1029,
+    "expired": 6050,
+    "withExpiry": 4053
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 32
+      "count": 34
     }
   ],
   "expiringSoon": [
@@ -178,7 +178,7 @@
     },
     {
       "slug": "genshin-impact",
-      "code": "AZHGG7H2ZQZS",
+      "code": "BDDXLL2RKD9S",
       "expiry": "2026-12-07",
       "days": 1
     },
@@ -190,7 +190,7 @@
     },
     {
       "slug": "genshin-impact",
-      "code": "BDDXLL2RKD9S",
+      "code": "AZHGG7H2ZQZS",
       "expiry": "2026-12-07",
       "days": 1
     },
@@ -251,6 +251,12 @@
     {
       "slug": "heroes-tales2",
       "code": "HJBHI1130",
+      "expiry": "2026-12-07",
+      "days": 1
+    },
+    {
+      "slug": "mir4",
+      "code": "MIR4THANKYOU6TH",
       "expiry": "2026-12-07",
       "days": 1
     },
@@ -359,12 +365,6 @@
     {
       "slug": "f4-u",
       "code": "F4UWINTERGIFTF4U",
-      "expiry": "2026-12-09",
-      "days": 3
-    },
-    {
-      "slug": "f4-u",
-      "code": "F4UAPPLEOPEN1117",
       "expiry": "2026-12-09",
       "days": 3
     }

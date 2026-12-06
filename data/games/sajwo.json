@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-04T21:09:20.919Z",
+  "updatedAt": "2026-12-06T14:03:11.991Z",
   "codes": [
+    {
+      "code": "JE16Q5",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-01",
+      "sourceUrl": "https://blog.naver.com/o12569/224499538283",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    },
     {
       "code": "WNKZQV",
       "reward": "",
@@ -15,7 +25,7 @@
       "sourceUrl": "https://blog.naver.com/kimgbgkr/224502804493",
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-05",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "JVZG5R",
