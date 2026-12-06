@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-05T23:52:49.299Z",
+  "generatedAt": "2026-12-06T04:23:06.437Z",
   "today": "2026-12-06",
-  "todayNew": 15,
+  "todayNew": 20,
   "totals": {
     "games": 482,
-    "codes": 7060,
-    "active": 1003,
-    "expired": 6057,
-    "withExpiry": 4041
+    "codes": 7065,
+    "active": 1020,
+    "expired": 6045,
+    "withExpiry": 4044
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-06",
-      "count": 15
+      "count": 20
     }
   ],
   "expiringSoon": [
@@ -178,6 +178,12 @@
     },
     {
       "slug": "genshin-impact",
+      "code": "AZHGG7H2ZQZS",
+      "expiry": "2026-12-07",
+      "days": 1
+    },
+    {
+      "slug": "genshin-impact",
       "code": "ANASTASYA",
       "expiry": "2026-12-07",
       "days": 1
@@ -279,6 +285,12 @@
       "days": 1
     },
     {
+      "slug": "top-heroes",
+      "code": "GB99166AEAB1",
+      "expiry": "2026-12-07",
+      "days": 1
+    },
+    {
       "slug": "boneagain",
       "code": "M9Y7TB",
       "expiry": "2026-12-08",
@@ -355,18 +367,6 @@
       "code": "F4UAPPLEOPEN1117",
       "expiry": "2026-12-09",
       "days": 3
-    },
-    {
-      "slug": "spirit-king",
-      "code": "HELLOSNOW",
-      "expiry": "2026-12-09",
-      "days": 3
-    },
-    {
-      "slug": "the-warrior-returns-afk",
-      "code": "WRWARRIORGET",
-      "expiry": "2026-12-09",
-      "days": 3
     }
   ],
   "topGames": [
@@ -391,24 +391,24 @@
       "total": 22
     },
     {
+      "slug": "randomgarden",
+      "active": 20,
+      "total": 20
+    },
+    {
       "slug": "ilgop-gaeui-daejoe-grand-cross",
       "active": 19,
       "total": 19
     },
     {
-      "slug": "randomgarden",
+      "slug": "raas",
       "active": 19,
-      "total": 19
+      "total": 21
     },
     {
       "slug": "apex-girls",
       "active": 18,
       "total": 74
-    },
-    {
-      "slug": "raas",
-      "active": 18,
-      "total": 20
     },
     {
       "slug": "idle-berserker",

@@ -6,10 +6,19 @@
   "source": "naver-lounge",
   "loungeId": "randomgarden",
   "sourceUrl": "https://game.naver.com/lounge/randomgarden/board/detail/8507259",
-  "howTo": "쿠폰 이름 쿠폰 내역 THANKS106 일반 소환권 20장 SORRY1117",
+  "howTo": "쿠폰 이름 쿠폰 내역 THANKSOBT 정령 소환권 100장, 100만 골드",
   "postCount": 2,
-  "updatedAt": "2026-12-05T23:32:12.278Z",
+  "updatedAt": "2026-12-06T04:07:54.432Z",
   "codes": [
+    {
+      "code": "THANKSOBT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-06",
+      "status": "active"
+    },
     {
       "code": "VCBT11V",
       "reward": "",
