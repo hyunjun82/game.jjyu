@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-06T20:46:13.174Z",
+  "updatedAt": "2026-12-07T03:20:00.612Z",
   "codes": [
     {
       "code": "MARS2025",
@@ -14,6 +14,16 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/i0367146/224506540774",
       "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "FJ45NZYSB1",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-07",
+      "sourceUrl": "https://blog.naver.com/at_fox_/224507002995",
+      "firstSeen": "2026-11-04",
       "lastSeen": "2026-12-07",
       "status": "active"
     },
@@ -215,16 +225,6 @@
       "sourceUrl": "https://blog.naver.com/sunflower-lab/224476432379",
       "firstSeen": "2026-11-05",
       "lastSeen": "2026-11-14",
-      "status": "expired"
-    },
-    {
-      "code": "FJ45NZYSB1",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/clarify829/224501416610",
-      "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-06",
       "status": "expired"
     },
     {

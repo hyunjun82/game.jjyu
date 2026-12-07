@@ -2,14 +2,32 @@
   "slug": "eternal-evolution",
   "titleEn": "Eternalevolution",
   "titleKo": "이터널 에볼루션",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDNfNzEg/MDAxNzk2MjY2MDY4NzM4.5a_Bj8dVeqF-nYjql1epB8KJ5XGdndAgIIdnVhgLaA4g.R0OPO9F-ScpSL3OW9OHyEECEPgWGOR3OfgnXpOTn0Vog.JPEG/_U2_KR_P_%E7%A4%BE%E7%BE%A4%E6%B3%95%E5%B0%94%E7%BB%B4%E5%A8%85_LSZ_800x150_SSY_PRE.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDdfNDcg/MDAxNzk2NjEwOTQ5NTUw._Tu3GI6yoRn1AGxYrGDEft9ZPMVjtZXCUl23fusYDyog.9s4_4v1HnJ-6P_z_6hfevQ4RFO8QLO-tNd7g6DNCwgkg.JPEG/_U2_KR_P_%E7%A4%BE%E7%BE%A4%E6%B3%95%E5%B0%94%E7%BB%B4%E5%A8%85_LSZ_800x150_SSY_PRE.jpg",
   "source": "naver-lounge",
   "loungeId": "eternalevolution",
-  "sourceUrl": "https://game.naver.com/lounge/eternalevolution/board/detail/8537953",
+  "sourceUrl": "https://game.naver.com/lounge/eternalevolution/board/detail/8555953",
   "howTo": "",
-  "postCount": 139,
-  "updatedAt": "2026-12-06T21:42:26.568Z",
+  "postCount": 140,
+  "updatedAt": "2026-12-07T03:06:37.510Z",
   "codes": [
+    {
+      "code": "EE1204FOIR",
+      "reward": "",
+      "expiry": "2026-12-25",
+      "postedAt": "2026-12-07",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "EE1207FAPS",
+      "reward": "",
+      "expiry": "2026-12-25",
+      "postedAt": "2026-12-07",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
     {
       "code": "EE1203YF9W",
       "reward": "",
@@ -272,15 +290,6 @@
       "status": "expired"
     },
     {
-      "code": "EE0923BJUW",
-      "reward": "",
-      "expiry": "2026-10-10",
-      "postedAt": "2026-09-23",
-      "firstSeen": "2026-09-23",
-      "lastSeen": "2026-12-07",
-      "status": "expired"
-    },
-    {
       "code": "EEGRADEOPEN",
       "reward": "",
       "expiry": "2026-01-29",
@@ -330,6 +339,15 @@
       "reward": "",
       "expiry": "2026-01-29",
       "postedAt": "2026-01-15",
+      "firstSeen": "2026-09-23",
+      "lastSeen": "2026-12-07",
+      "status": "expired"
+    },
+    {
+      "code": "EE0923BJUW",
+      "reward": "",
+      "expiry": "2026-10-10",
+      "postedAt": "2026-09-23",
       "firstSeen": "2026-09-23",
       "lastSeen": "2026-12-07",
       "status": "expired"

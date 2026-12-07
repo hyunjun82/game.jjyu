@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T22:06:20.339Z",
+  "generatedAt": "2026-12-07T03:25:51.595Z",
   "today": "2026-12-07",
-  "todayNew": 13,
+  "todayNew": 32,
   "totals": {
     "games": 486,
-    "codes": 7092,
-    "active": 1007,
-    "expired": 6085,
-    "withExpiry": 4064
+    "codes": 7111,
+    "active": 1038,
+    "expired": 6073,
+    "withExpiry": 4078
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 13
+      "count": 32
     }
   ],
   "expiringSoon": [
@@ -165,12 +165,6 @@
       "days": 0
     },
     {
-      "slug": "mir4",
-      "code": "MIR4THANKYOU6TH",
-      "expiry": "2026-12-07",
-      "days": 0
-    },
-    {
       "slug": "murimsonyeokiugi-ribaibeu",
       "code": "E0261107",
       "expiry": "2026-12-07",
@@ -245,6 +239,12 @@
     {
       "slug": "samgukji-lords-war",
       "code": "1744-9d9d9a397-1",
+      "expiry": "2026-12-08",
+      "days": 1
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB6D3ADA318",
       "expiry": "2026-12-08",
       "days": 1
     },
@@ -372,8 +372,8 @@
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 39,
-      "total": 39
+      "active": 40,
+      "total": 40
     },
     {
       "slug": "changsulsa-kiugix",
@@ -446,6 +446,11 @@
       "total": 83
     },
     {
+      "slug": "three-kingdoms-senkiban",
+      "active": 12,
+      "total": 12
+    },
+    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
@@ -461,14 +466,9 @@
       "total": 18
     },
     {
-      "slug": "sijak-jeon-pildok",
+      "slug": "samgukji-kingdom",
       "active": 11,
-      "total": 11
-    },
-    {
-      "slug": "sword-frontier",
-      "active": 11,
-      "total": 29
+      "total": 18
     }
   ],
   "noImage": 125

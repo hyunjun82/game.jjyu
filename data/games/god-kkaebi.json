@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNTA0MjFfODAg/MDAxNzQ1MjAyODA4MTk3.PK9ASaav5QoHYSxkOwWHyRzK4eMlKV4ehRRl_qLZVjIg.-MlihPv_tp_SV_x-5fYhpzevsrKBviwNXYF8cwTPIZgg.JPEG/%E5%85%AC%E5%91%8A.jpg",
   "source": "naver-lounge",
   "loungeId": "godkkaebi",
-  "sourceUrl": "https://game.naver.com/lounge/godkkaebi/board/detail/8529497",
-  "howTo": "💖GM갓깨비가 드리는 쿠폰 선물 - 쿠폰 번호 : yqeu626k *유효 기간 : 2026년 11월 30일부터 2026년 12월 7일까지 🎮갓깨비 키우기 쿠폰 입력 방법 안내",
-  "postCount": 91,
-  "updatedAt": "2026-12-06T21:40:47.509Z",
+  "sourceUrl": "https://game.naver.com/lounge/godkkaebi/board/detail/8555619",
+  "howTo": "💖GM갓깨비가 드리는 쿠폰 선물 - 쿠폰 번호 : w7f574sa *유효 기간 : 2026년 12월 7일부터 2026년 12월 14일까지 🎮갓깨비 키우기 쿠폰 입력 방법 안내",
+  "postCount": 92,
+  "updatedAt": "2026-12-07T03:05:00.646Z",
   "codes": [
+    {
+      "code": "w7f574sa",
+      "reward": "",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-07",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
     {
       "code": "ICEAGE",
       "reward": "",
@@ -326,15 +335,6 @@
       "status": "expired"
     },
     {
-      "code": "pfmx5diy",
-      "reward": "",
-      "expiry": "2026-05-18",
-      "postedAt": "2026-05-11",
-      "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-07",
-      "status": "expired"
-    },
-    {
       "code": "Gwangbok26",
       "reward": "",
       "expiry": "2026-10-01",
@@ -348,6 +348,15 @@
       "reward": "",
       "expiry": "2026-06-30",
       "postedAt": "2026-06-12",
+      "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-07",
+      "status": "expired"
+    },
+    {
+      "code": "pfmx5diy",
+      "reward": "",
+      "expiry": "2026-05-18",
+      "postedAt": "2026-05-11",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-07",
       "status": "expired"
