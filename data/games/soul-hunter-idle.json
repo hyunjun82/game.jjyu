@@ -8,14 +8,68 @@
   "sourceUrl": "https://game.naver.com/lounge/Soul_Hunter_Idle/board/detail/8546742",
   "howTo": "1. AOS의 경우,",
   "postCount": 45,
-  "updatedAt": "2026-12-07T03:05:14.460Z",
+  "updatedAt": "2026-12-07T08:30:02.564Z",
   "codes": [
     {
-      "code": "oneyear01",
+      "code": "oneyear02",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-03",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "GM0027",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "oneyear01",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
       "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "GM0026",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
+      "firstSeen": "2026-11-20",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "PP1111",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "GM0025",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "GM0024",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
+      "firstSeen": "2026-10-24",
       "lastSeen": "2026-12-07",
       "status": "active"
     },
@@ -50,7 +104,7 @@
       "code": "100DAYTHX",
       "reward": "",
       "expiry": "2026-12-30",
-      "postedAt": "2026-03-26",
+      "postedAt": "2026-02-06",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-07",
       "status": "active"
@@ -74,42 +128,6 @@
       "status": "active"
     },
     {
-      "code": "GM0027",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-02-06",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-07",
-      "status": "expired"
-    },
-    {
-      "code": "GM0026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-02-06",
-      "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-07",
-      "status": "expired"
-    },
-    {
-      "code": "PP1111",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-11",
-      "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-07",
-      "status": "expired"
-    },
-    {
-      "code": "GM0025",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-02-06",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-07",
-      "status": "expired"
-    },
-    {
       "code": "HW2026",
       "reward": "",
       "expiry": "2026-11-30",
@@ -119,19 +137,10 @@
       "status": "expired"
     },
     {
-      "code": "GM0024",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-02-06",
-      "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-07",
-      "status": "expired"
-    },
-    {
       "code": "GM0023",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-02-06",
+      "postedAt": "2026-10-12",
       "firstSeen": "2026-10-12",
       "lastSeen": "2026-12-07",
       "status": "expired"

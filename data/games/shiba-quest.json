@@ -2,14 +2,23 @@
   "slug": "shiba-quest",
   "titleEn": "Shiba Quest",
   "titleKo": "시바 모험단",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDFfMjkz/MDAxNzk2MTAzNjIyNTMz.iVhSr7Q45TsCEKoyv8G7hw-MgVvHP049XywOznYuiTMg.Mx0zCMsOhBLCyDjA74DFlS_M_U2BOzepfWbW-ataTSQg.PNG/event_ko.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDdfMjA4/MDAxNzk2NjIwMzMwMDc0.g7Z9nkQTtmjCs-N-bZ_iILus683BaqUXAp_W3WIE4xsg.f-i7LLPArS7fqCZnmVeDWX6FLE-31TYcfZdNTyMZcy8g.PNG/event_ko.png",
   "source": "naver-lounge",
   "loungeId": "Shiba_Quest",
-  "sourceUrl": "https://game.naver.com/lounge/Shiba_Quest/board/detail/8530589",
+  "sourceUrl": "https://game.naver.com/lounge/Shiba_Quest/board/detail/8556388",
   "howTo": "■ 쿠폰 링크 : ※ 링크로 등록하실 경우 CS코드를 직접 입력해야 합니다. 게임 내에서 쿠폰 교환소에 접속하면 CS코드가 자동으로 입력됩니다.",
-  "postCount": 14,
-  "updatedAt": "2026-12-07T03:06:50.577Z",
+  "postCount": 15,
+  "updatedAt": "2026-12-07T08:31:30.819Z",
   "codes": [
+    {
+      "code": "w6k1207e",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-07",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
     {
       "code": "w6k1201e",
       "reward": "",

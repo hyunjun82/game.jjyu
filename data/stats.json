@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T03:25:51.595Z",
+  "generatedAt": "2026-12-07T08:34:54.872Z",
   "today": "2026-12-07",
-  "todayNew": 32,
+  "todayNew": 48,
   "totals": {
     "games": 486,
-    "codes": 7111,
-    "active": 1038,
-    "expired": 6073,
-    "withExpiry": 4078
+    "codes": 7127,
+    "active": 1034,
+    "expired": 6093,
+    "withExpiry": 4092
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 32
+      "count": 48
     }
   ],
   "expiringSoon": [
@@ -391,9 +391,9 @@
       "total": 22
     },
     {
-      "slug": "randomgarden",
-      "active": 20,
-      "total": 20
+      "slug": "apex-girls",
+      "active": 21,
+      "total": 77
     },
     {
       "slug": "ilgop-gaeui-daejoe-grand-cross",
@@ -404,11 +404,6 @@
       "slug": "raas",
       "active": 19,
       "total": 21
-    },
-    {
-      "slug": "apex-girls",
-      "active": 18,
-      "total": 74
     },
     {
       "slug": "idle-berserker",
@@ -446,6 +441,11 @@
       "total": 83
     },
     {
+      "slug": "soul-hunter-idle",
+      "active": 13,
+      "total": 45
+    },
+    {
       "slug": "three-kingdoms-senkiban",
       "active": 12,
       "total": 12
@@ -466,9 +466,9 @@
       "total": 18
     },
     {
-      "slug": "samgukji-kingdom",
+      "slug": "sijak-jeon-pildok",
       "active": 11,
-      "total": 18
+      "total": 11
     }
   ],
   "noImage": 125

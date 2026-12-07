@@ -6,10 +6,19 @@
   "source": "naver-lounge",
   "loungeId": "randomgarden",
   "sourceUrl": "https://game.naver.com/lounge/randomgarden/board/detail/8507259",
-  "howTo": "쿠폰 이름 쿠폰 내역 THANKSOBT 정령 소환권 100장, 100만 골드",
+  "howTo": "쿠폰 이름 쿠폰 내역 THANKSOBT11 (12/14 오전10시까지) 정령 소환권 50장,정령 초대권 50장, 100만 골드",
   "postCount": 2,
-  "updatedAt": "2026-12-06T07:52:49.204Z",
+  "updatedAt": "2026-12-07T08:34:40.820Z",
   "codes": [
+    {
+      "code": "THANKSOBT11",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
     {
       "code": "THANKSOBT",
       "reward": "",
@@ -17,7 +26,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "VCBT11V",
@@ -26,7 +35,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "CBTUP777",
@@ -35,7 +44,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "MONEY",
@@ -44,7 +53,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-26",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "THANKS106",
@@ -53,7 +62,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "SORRY1117",
@@ -62,7 +71,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "1000G",
@@ -71,7 +80,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "VUPSV",
@@ -80,7 +89,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "V116V",
@@ -89,7 +98,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "V115V",
@@ -98,7 +107,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "V109V",
@@ -107,7 +116,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "V108V",
@@ -116,7 +125,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "V107V",
@@ -125,7 +134,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "VIPCTB",
@@ -134,7 +143,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "VIPCTB2",
@@ -143,7 +152,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "VIPCTB3",
@@ -152,7 +161,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "CBTUP",
@@ -161,7 +170,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "WINTER",
@@ -170,7 +179,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "JUMAL",
@@ -179,7 +188,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "ZEROFILM",
@@ -188,7 +197,7 @@
       "postedAt": "2026-11-25",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-06",
-      "status": "active"
+      "status": "expired"
     }
   ]
 }
