@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-07T08:34:54.872Z",
+  "generatedAt": "2026-12-07T14:08:10.855Z",
   "today": "2026-12-07",
-  "todayNew": 48,
+  "todayNew": 71,
   "totals": {
-    "games": 486,
-    "codes": 7127,
-    "active": 1034,
-    "expired": 6093,
-    "withExpiry": 4092
+    "games": 487,
+    "codes": 7150,
+    "active": 1065,
+    "expired": 6085,
+    "withExpiry": 4109
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-07",
-      "count": 48
+      "count": 71
     }
   ],
   "expiringSoon": [
@@ -184,7 +184,19 @@
     },
     {
       "slug": "seutelra-naicheu",
+      "code": "STELLAGIFT",
+      "expiry": "2026-12-07",
+      "days": 0
+    },
+    {
+      "slug": "seutelra-naicheu",
       "code": "STELLA261127",
+      "expiry": "2026-12-07",
+      "days": 0
+    },
+    {
+      "slug": "seutelra-naicheu",
+      "code": "STELLAKROPEN",
       "expiry": "2026-12-07",
       "days": 0
     },
@@ -285,6 +297,12 @@
       "days": 2
     },
     {
+      "slug": "raising-souls",
+      "code": "YOUNG-BONUS",
+      "expiry": "2026-12-09",
+      "days": 2
+    },
+    {
       "slug": "spirit-king",
       "code": "HELLOSNOW",
       "expiry": "2026-12-09",
@@ -349,24 +367,6 @@
       "code": "UP1204",
       "expiry": "2026-12-10",
       "days": 3
-    },
-    {
-      "slug": "watcher-of-realms",
-      "code": "Melisara1Gift",
-      "expiry": "2026-12-10",
-      "days": 3
-    },
-    {
-      "slug": "32-heroes",
-      "code": "SWEET1111",
-      "expiry": "2026-12-11",
-      "days": 4
-    },
-    {
-      "slug": "bunggoe3rd",
-      "code": "ZBL0W0QI8T",
-      "expiry": "2026-12-11",
-      "days": 4
     }
   ],
   "topGames": [
@@ -446,6 +446,11 @@
       "total": 45
     },
     {
+      "slug": "sonyeojeonseon2-mangmyeong",
+      "active": 12,
+      "total": 16
+    },
+    {
       "slug": "three-kingdoms-senkiban",
       "active": 12,
       "total": 12
@@ -464,11 +469,6 @@
       "slug": "sabuk-ice-kingdom",
       "active": 11,
       "total": 18
-    },
-    {
-      "slug": "sijak-jeon-pildok",
-      "active": 11,
-      "total": 11
     }
   ],
   "noImage": 125

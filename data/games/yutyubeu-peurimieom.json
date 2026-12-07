@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-07T03:25:16.686Z",
+  "updatedAt": "2026-12-07T14:07:32.415Z",
   "codes": [
     {
       "code": "HQJNV",
@@ -13,6 +13,16 @@
       "expiry": null,
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/playmyworld/224500307570",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "status": "active"
+    },
+    {
+      "code": "TUFNJ",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-07",
+      "sourceUrl": "https://blog.naver.com/hyeju1226/224507158884",
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-07",
       "status": "active"
