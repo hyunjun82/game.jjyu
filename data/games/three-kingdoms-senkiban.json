@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-07T13:57:21.628Z",
+  "updatedAt": "2026-12-08T03:34:50.006Z",
   "codes": [
+    {
+      "code": "sgs39",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-03",
+      "sourceUrl": "https://blog.naver.com/seoshlego/224501948198",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
+    {
+      "code": "SGJ1201",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/kdj111111111/224502330441",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
     {
       "code": "NMHSENMA",
       "reward": "",
@@ -15,7 +35,7 @@
       "sourceUrl": "https://blog.naver.com/shinyeji0411/224506460490",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sangoku1",
@@ -25,7 +45,7 @@
       "sourceUrl": "https://blog.naver.com/shinyeji0411/224506460490",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "gold100",
@@ -35,7 +55,7 @@
       "sourceUrl": "https://blog.naver.com/shinyeji0411/224506460490",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "NMHSWHDY",
@@ -45,7 +65,7 @@
       "sourceUrl": "https://blog.naver.com/shinyeji0411/224506460490",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "NAMAHOUSOU",
@@ -55,7 +75,7 @@
       "sourceUrl": "https://blog.naver.com/shinyeji0411/224506460490",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sgs123",
@@ -65,7 +85,7 @@
       "sourceUrl": "https://blog.naver.com/heizin/224504628502",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "NMHSZNRW",
@@ -75,7 +95,7 @@
       "sourceUrl": "https://blog.naver.com/heizin/224504628502",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "TACHIBANA",
@@ -85,7 +105,7 @@
       "sourceUrl": "https://blog.naver.com/heizin/224504628502",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sgs4649",
@@ -95,7 +115,7 @@
       "sourceUrl": "https://blog.naver.com/heizin/224504628502",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sgs777",
@@ -105,27 +125,7 @@
       "sourceUrl": "https://blog.naver.com/heizin/224504628502",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "code": "sgs39",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224501948198",
-      "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "code": "SGJ1201",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/seoshlego/224501948198",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-07",
-      "status": "active"
+      "status": "expired"
     }
   ]
 }

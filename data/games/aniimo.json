@@ -2,11 +2,23 @@
   "slug": "aniimo",
   "titleEn": "Aniimo",
   "titleKo": "애니모",
-  "image": null,
-  "source": "naver-search",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjQ1/MDAxNzk2Njk1MzUwNTQw.Tmt1pHv23ZX2FM4l6VnUARJyI-PwiBpkjD6S1IE0d6Ag.2df1koFGSRMmMLevy__985FGfx_qJ5YWSfdQzD-DO20g.JPEG/%E5%AE%98%E6%96%B9%E5%85%AC%E5%91%8A(%E6%AD%A3%E5%B8%B8%E5%85%AC%E5%91%8A%E7%94%A8)-1600x300.jpg",
+  "source": "naver-lounge",
+  "loungeId": "Aniimo",
+  "sourceUrl": "https://game.naver.com/lounge/Aniimo/board/detail/8559342",
   "howTo": "",
-  "updatedAt": "2026-11-20T08:51:23.413Z",
+  "postCount": 1,
+  "updatedAt": "2026-12-08T03:30:57.673Z",
   "codes": [
+    {
+      "code": "aniimoseason2",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
     {
       "code": "aniimowelcome",
       "reward": "",

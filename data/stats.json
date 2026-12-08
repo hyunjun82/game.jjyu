@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T02:32:13.809Z",
+  "generatedAt": "2026-12-08T03:46:59.736Z",
   "today": "2026-12-08",
-  "todayNew": 2,
+  "todayNew": 11,
   "totals": {
-    "games": 487,
-    "codes": 7152,
-    "active": 1027,
-    "expired": 6125,
-    "withExpiry": 4110
+    "games": 488,
+    "codes": 7161,
+    "active": 1015,
+    "expired": 6146,
+    "withExpiry": 4117
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-08",
-      "count": 2
+      "count": 11
     }
   ],
   "expiringSoon": [
@@ -376,11 +376,6 @@
       "total": 40
     },
     {
-      "slug": "changsulsa-kiugix",
-      "active": 36,
-      "total": 36
-    },
-    {
       "slug": "echocalypse-scarlet-covenant",
       "active": 33,
       "total": 33
@@ -396,6 +391,11 @@
       "total": 77
     },
     {
+      "slug": "changsulsa-kiugix",
+      "active": 19,
+      "total": 36
+    },
+    {
       "slug": "ilgop-gaeui-daejoe-grand-cross",
       "active": 19,
       "total": 19
@@ -406,14 +406,14 @@
       "total": 21
     },
     {
+      "slug": "aniimo",
+      "active": 16,
+      "total": 20
+    },
+    {
       "slug": "idle-berserker",
       "active": 16,
       "total": 62
-    },
-    {
-      "slug": "aniimo",
-      "active": 15,
-      "total": 19
     },
     {
       "slug": "aseudal-yeondaegi-se-gaeui-seryeok",
@@ -451,11 +451,6 @@
       "total": 16
     },
     {
-      "slug": "three-kingdoms-senkiban",
-      "active": 12,
-      "total": 12
-    },
-    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
@@ -467,6 +462,11 @@
     },
     {
       "slug": "sabuk-ice-kingdom",
+      "active": 11,
+      "total": 18
+    },
+    {
+      "slug": "samgukji-kingdom",
       "active": 11,
       "total": 18
     }

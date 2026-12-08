@@ -1,0 +1,61 @@
+{
+  "slug": "res",
+  "titleEn": "Res",
+  "titleKo": "레조넌스",
+  "image": null,
+  "source": "naver-search",
+  "howTo": "",
+  "updatedAt": "2026-12-08T03:36:15.612Z",
+  "codes": [
+    {
+      "code": "ESCAPE",
+      "reward": "",
+      "expiry": "2026-12-13",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/riwen/224498551968",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
+    {
+      "code": "RUNAWAY",
+      "reward": "",
+      "expiry": "2026-12-24",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/riwen/224498551968",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
+    {
+      "code": "COLLABHYPE",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/riwen/224498551968",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
+    {
+      "code": "RESOREDDIT",
+      "reward": "",
+      "expiry": "2026-12-13",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/riwen/224498551968",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
+    {
+      "code": "NEWLOOK",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/riwen/224498551968",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "expired"
+    }
+  ]
+}
