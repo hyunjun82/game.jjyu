@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-08T03:41:23.737Z",
+  "updatedAt": "2026-12-08T18:31:19.414Z",
   "codes": [
     {
       "code": "CLANUP",
@@ -14,28 +14,8 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-08",
-      "status": "active"
-    },
-    {
-      "code": "LEVELUP",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-08",
-      "status": "active"
-    },
-    {
-      "code": "THANKYOU1ST",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-08",
-      "status": "active"
+      "lastSeen": "2026-12-09",
+      "status": "expired"
     },
     {
       "code": "GOMUL777",
@@ -44,7 +24,7 @@
       "postedAt": "2026-11-10",
       "sourceUrl": "https://blog.naver.com/dustpeodls/224471851039",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
       "status": "expired"
     },
     {
@@ -54,7 +34,27 @@
       "postedAt": "2026-11-10",
       "sourceUrl": "https://blog.naver.com/dustpeodls/224471851039",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
+    },
+    {
+      "code": "LEVELUP",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
+    },
+    {
+      "code": "THANKYOU1ST",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/jeonghoblog/224490153783",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-09",
       "status": "expired"
     },
     {
@@ -64,7 +64,7 @@
       "postedAt": "2026-11-10",
       "sourceUrl": "https://blog.naver.com/dustpeodls/224471851039",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
       "status": "expired"
     }
   ]

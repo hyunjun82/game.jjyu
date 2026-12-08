@@ -5,18 +5,27 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMTAz/MDAxNzk1Njg3NTY2NzUw.2j2bsUuKwi2IDYYeBhof4Omxz8BLIM1MMX_OLixfZTwg.eHfx44HJqRGbAbNVUAnUkdVFKDvCiGdv5B7aZqxHkXAg.JPEG/%E9%9C%80%E6%B1%82361-KR.jpg",
   "source": "naver-lounge",
   "loungeId": "Age_of_Empires_Mobile",
-  "sourceUrl": "https://game.naver.com/lounge/Age_of_Empires_Mobile/board/detail/8513311",
+  "sourceUrl": "https://game.naver.com/lounge/Age_of_Empires_Mobile/board/detail/8561689",
   "howTo": "",
-  "postCount": 2,
-  "updatedAt": "2026-12-08T14:46:24.357Z",
+  "postCount": 3,
+  "updatedAt": "2026-12-08T18:43:05.674Z",
   "codes": [
+    {
+      "code": "500CELEBRATION",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-08",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "status": "active"
+    },
     {
       "code": "THANKSGIVING26",
       "reward": "",
       "expiry": "2026-12-03",
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
       "status": "expired"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-11-06",
       "postedAt": "2026-10-31",
       "firstSeen": "2026-11-01",
-      "lastSeen": "2026-12-08",
+      "lastSeen": "2026-12-09",
       "status": "expired"
     }
   ]

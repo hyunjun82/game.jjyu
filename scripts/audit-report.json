@@ -1,24 +1,79 @@
 {
- "generatedAt": "2026-12-08T01:49:46.152Z",
- "window": "20261206~20261208",
- "lounges": 2429,
- "posts": 357,
- "couponPosts": 38,
- "fixedTracked": [],
- "addedLounges": [],
+ "generatedAt": "2026-12-08T18:05:45.504Z",
+ "window": "20261207~20261209",
+ "lounges": 2431,
+ "posts": 554,
+ "couponPosts": 49,
+ "fixedTracked": [
+  "에이지 오브 엠파이어 모바일 | 500CELEBRATION | <에오엠 모바일>500번째 제국 오픈을 축하합니다",
+  "잡템키우기 RPG | PATCH1208 | [업데이트] 주간 공동 보스 추가, 결투장 개편, 1차 승급 레벨 조정 "
+ ],
+ "addedLounges": [
+  "드래곤W: 금기의 마법 (DragonW) → /dragon-w/ | K7S9G2O"
+ ],
  "labelOnly": [
+  "천상비M2 | 2026-12-08 | [안내] 천상비M2 홈페이지 사전예약 쿠폰 발송 및 사용 방법",
   "천상비M2 | 2026-12-07 | [이벤트] 강호 무기 비무대회 3회차 | 결승",
-  "라스트 소녀 전사 | 2026-12-06 | 12월丨☃️7Days 누적 출석☃️ 이벤트",
+  "천마: 복수자들 | 2026-12-08 | 🎊사전예약 30만명 달성! 기념 이벤트 안내",
   "드래곤에어 : 침묵의 신 | 2026-12-07 | 【이벤트】 🍺 선술집 게시판 - 긴 배의 정박 ⛵",
+  "드래곤W: 금기의 마법 | 2026-12-08 | '드래곤W: 금기의 마법' 그랜드 오픈 [2026.12.8]",
+  "드림 가든: 추억의 힐링 경영 | 2026-12-08 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
   "궁신 : 방치형 RPG | 2026-12-07 | [주간 혜택] 대설 기념, 따뜻한 보급품이 도착했습니다",
   "호드 워:어벤저의 소환 | 2026-12-07 | 주간 이벤트-나를 맞혀보세요!(12/7-12/12)",
+  "네버엔딩 가디언 | 2026-12-08 | 📢 [사전예약] 1월 초 정식 출시! 공식 홈페이지 사전예약 진행 중!",
   "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-07 | [이벤트] WEEKLY BEST 카드 & 팀 리뷰 이벤트 ",
   "랜덤가든 | 2026-12-07 | [업데이트 완료] 랜덤가든 1.1.16 업데이트 완료 [OBT 시작]",
-  "스카이 어비스: 혈맹의 서약 | 2026-12-08 | ☀암금석/혼원 수련GO!공식 충전 센터 패키지(12/8~12/14)",
+  "스카이 어비스: 혈맹의 서약 | 2026-12-08 | [라운지 이벤트]주간 퀴즈 이벤트",
+  "스카이 어비스: 혈맹의 서약 | 2026-12-08 | ☀암금석/혼원 수련.인기 패키지의 귀환!(12/8~12/14)",
   "스카이 어비스: 혈맹의 서약 | 2026-12-07 | ☀영보 선물GO!4탄:누적 충전 이벤트(12/7~12/13)",
   "슬라임 군단 | 2026-12-08 | [이벤트] 어딘가 다른 슬라임을 찾아라!",
   "소드 앤 프론티아 | 2026-12-07 | 주간 미니 이벤트✨틀린 그림 찾기🔍",
   "이 용병단 머지: 디펜스 | 2026-12-07 | [이벤트] 12월 12일 정식 출시! 응원 댓글 이벤트 안내 (12/07~12/12)"
  ],
- "imageOnly": []
+ "imageOnly": [
+  {
+   "game": "천상비M2",
+   "loungeId": "cheonsangbim2",
+   "feedId": 8561579,
+   "date": "2026-12-08",
+   "title": "[안내] 사전예약 쿠폰 문자 미수신 안내",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMTI5/MDAxNzk2NzMyNjY2NDY2.4jvVmRvcwzX_wo4ftMjH8Ue4Or7RGoC1eEwObGt2fV8g.CUIOZUszLuFg9ojl2Kwbg35X7iGI6jfHtlET-NTvsv8g.PNG/01_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%EC%8A%A4%ED%8A%B8%EB%A6%BD_%EB%AC%B4%ED%85%8D%EC%8A%A4%ED%8A%B8.png?type=w1678"
+   ]
+  },
+  {
+   "game": "천상비M2",
+   "loungeId": "cheonsangbim2",
+   "feedId": 8561352,
+   "date": "2026-12-08",
+   "title": "[안내] 홈페이지 사전예약 쿠폰 보상 누락 안내",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjEg/MDAxNzk2NzI5Mzk3NDk0.9PLPr-EgD4NIfOZSe5-QbhIxILWFWe8a05d6Hrir_qAg.ydhlq5v6GBr9sSqaJUQBIyFi7be2I_q28LS8i8OkE1Qg.PNG/01_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%EC%8A%A4%ED%8A%B8%EB%A6%BD_%EB%AC%B4%ED%85%8D%EC%8A%A4%ED%8A%B8.png?type=w1678"
+   ]
+  },
+  {
+   "game": "천상비M2",
+   "loungeId": "cheonsangbim2",
+   "feedId": 8560573,
+   "date": "2026-12-08",
+   "title": "[안내] 천상비M2 홈페이지 사전예약 쿠폰 발송 및 사용 방법",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjExMTRfMjkw/MDAxNzk0NjQxOTM1NTk0.Nk3bGtUCB6iozsfBlEsU0cmgh2y3YRfRSTSML5mgoNsg.vIB8jLSd3xbosq7MLxzn785tC32G5HiPQeSj6nSSkvUg.PNG/01_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_%ED%95%B4%EB%8D%94.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfOTgg/MDAxNzk2NzA5OTEyNjMy.KOjnzyp4HnWndqVBdfE75hFZqNMWMxoNgQTyOSGVqlkg.1GiQ0_mohZsTH2SQTR20craTxf2qh-sI7ntFq7QGkskg.PNG/%EC%BF%A0%ED%8F%B0_1_%EB%B2%84%ED%8A%BC%EA%B0%95%EC%A1%B0.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjI3/MDAxNzk2NzA5OTM4NzI0.cH3EQAUSHa7MoZtR6DgloCAtOJxHtaIDv2-GUQDvrMsg.jAAcHxxwjkPPaPLBXtyrp4W6gQQkwn-Q9YhlpdGoaNAg.PNG/%EC%BF%A0%ED%8F%B0_2_%EB%B2%84%ED%8A%BC%EA%B0%95%EC%A1%B0.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMTA4/MDAxNzk2NzA5OTQ3MzAx.iuhLU5pPP2CqCu24muwGkidS2h1Aw0Ag9XKmIWEgxXUg.Vl6qjTF5bcczQR9VCwYFPYOcnztCMHUIwVQarJVrafgg.PNG/%EC%BF%A0%ED%8F%B0_3_%EB%B2%84%ED%8A%BC%EA%B0%95%EC%A1%B0.png?type=w1678"
+   ]
+  },
+  {
+   "game": "삼국지: 킹덤",
+   "loungeId": "Samgukji_Kingdom",
+   "feedId": 8559324,
+   "date": "2026-12-08",
+   "title": "[이벤트] ⚔️ 주공님을 위한 캐시 쿠폰 페이백 & 랭킹전 이벤트!",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjI0/MDAxNzk2Njk0ODU3MDA2.UXGD8jrYRcbBhdIvPdiGNu1sDk42OMakpww0z9tLo50g._Aa91ojHa2Lnfi2zizVL1oOxqYqakmwfRg1uzRZqGKIg.JPEG/%E6%B4%BB%E5%8A%A8-850x170.jpg?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjM5/MDAxNzk2Njk1MDE3NDY2.w3LoL7I-LCOhhGFGuMLDqiqprFHFYg99UqR84Ay78d8g.Mnj5MTgbt0Rln8BDEVkxG2reOxR4DwIW-A9Xfz6-epAg.PNG/image.png?type=w1678"
+   ]
+  }
+ ]
 }
