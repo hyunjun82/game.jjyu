@@ -2,14 +2,23 @@
   "slug": "ballistic-hero",
   "titleEn": "Ballistic_Hero",
   "titleKo": "각도와 바람의 전쟁",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfNzgg/MDAxNzk2Mzc0MDcxNDc0.FHGxuvuj_TeMMnk8AIAc6SfDLrZptx1LuQHwGZjGcWUg.J0AoeJPGnE223g_cfUg0dHfHUo_olt4ePP2MGCMc-psg.PNG/fee26c44-a49e-4b44-9f95-5601a9444138.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjYg/MDAxNzk2Mzc0MTQ1ODg3.ZprgJwhlsELjAVo2oBaDuDbuza9WejzL03D5kUJBgOwg.dQPoCNNvvhbX1d-knhjzgKG3-lsN8eVSzb4_nkxXufcg.PNG/4e456de0-98ee-4409-bf9b-332bdaeaa97f.png",
   "source": "naver-lounge",
   "loungeId": "Ballistic_Hero",
-  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8549341",
+  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8560712",
   "howTo": "",
-  "postCount": 10,
-  "updatedAt": "2026-12-08T03:30:17.423Z",
+  "postCount": 11,
+  "updatedAt": "2026-12-08T14:46:08.269Z",
   "codes": [
+    {
+      "code": "WINTERBH",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
     {
       "code": "HAPPYDEC",
       "reward": "",

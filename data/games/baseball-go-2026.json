@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMDlfMTg2/MDAxNzk0MjA0NTUzMDE5.3e9LOn-QWkex-rqrpbQmMYotO7EkVAA90zx5CJ-aIcQg.goX0rU1ufH2nVIoKpN9Xxzx4eBoAj74A6GlRUTX6vD4g.JPEG/KBO_SeasonCoupon_04_Kr.jpg",
   "source": "naver-lounge",
   "loungeId": "2026baseballgo",
-  "sourceUrl": "https://game.naver.com/lounge/2026baseballgo/board/detail/8435336",
+  "sourceUrl": "https://game.naver.com/lounge/2026baseballgo/board/detail/8560110",
   "howTo": "- Android : 메뉴 > 설정 > [쿠폰] 버튼 선택 > 쿠폰 번호 입력 - iOS : 메뉴 > 설정 > 공지사항 > 좌측 상단 [쿠폰 입력하기] 버튼 선택 > 쿠폰 번호 입력 ※ 쿠폰 사용 후 보상은 우편함으로 지급됩니다.",
-  "postCount": 10,
-  "updatedAt": "2026-12-08T03:26:01.007Z",
+  "postCount": 11,
+  "updatedAt": "2026-12-08T14:41:42.297Z",
   "codes": [
+    {
+      "code": "MINJIGO",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-08",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "status": "active"
+    },
     {
       "code": "LIONSV92026",
       "reward": "",
