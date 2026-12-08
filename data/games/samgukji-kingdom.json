@@ -3,9 +3,12 @@
   "titleEn": "Samgukji_Kingdom",
   "titleKo": "삼국지: 킹덤",
   "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjBfMTEg/MDAxNzkyNDYzMjI5Nzg3.jfT565R8S7s3QIV6LxuVPhVJNb92t6EKyUBD74ZuAoog.5RFofZqQ2-IgU5I79TIH3ZhHm--tlxPzJugXKoA3Oggg.JPEG/%E7%A4%BC%E5%8C%85%E7%A0%81-700x154.jpg",
-  "source": "naver-search",
+  "source": "naver-lounge",
+  "loungeId": "Samgukji_Kingdom",
+  "sourceUrl": "https://game.naver.com/lounge/Samgukji_Kingdom/board/detail/8555306",
   "howTo": "① 게임 접속 후, 좌측 상단의 [프로필 아이콘]을 눌러 기본 정보 화면으로 이동합니다. ② [선물 교환]을 누릅니다. ③ [선물 코드]를 입력한 후 [확인]을 누르면 보상을 받을 수 있습니다.",
-  "updatedAt": "2026-12-07T13:58:26.770Z",
+  "postCount": 375,
+  "updatedAt": "2026-12-08T02:30:51.441Z",
   "codes": [
     {
       "code": "3rqA0anM",
@@ -13,7 +16,7 @@
       "expiry": null,
       "postedAt": "2026-12-07",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-08",
       "status": "active"
     },
     {
@@ -22,98 +25,44 @@
       "expiry": null,
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-08",
       "status": "active"
     },
     {
       "code": "T5DFSPkn",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
+      "postedAt": "2026-11-23",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-07",
-      "status": "active"
+      "lastSeen": "2026-12-08",
+      "status": "expired"
     },
     {
       "code": "month333",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
+      "postedAt": "2026-11-21",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-07",
-      "status": "active"
+      "lastSeen": "2026-12-08",
+      "status": "expired"
     },
     {
       "code": "97HUJWzA",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
+      "postedAt": "2026-11-16",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-07",
-      "status": "active"
+      "lastSeen": "2026-12-08",
+      "status": "expired"
     },
     {
       "code": "Nmr8jEoy",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
+      "postedAt": "2026-11-09",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "code": "42EqwsBh",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
-      "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "code": "week999",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
-      "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "code": "D5vPTfC8",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
-      "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "code": "king777",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
-      "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-07",
-      "status": "active"
-    },
-    {
-      "code": "landmark20",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
-      "firstSeen": "2026-10-15",
-      "lastSeen": "2026-12-07",
-      "status": "active"
+      "lastSeen": "2026-12-08",
+      "status": "expired"
     },
     {
       "code": "winter777",
@@ -121,7 +70,16 @@
       "expiry": null,
       "postedAt": "2026-11-07",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-07",
+      "lastSeen": "2026-12-08",
+      "status": "expired"
+    },
+    {
+      "code": "42EqwsBh",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-02",
+      "firstSeen": "2026-11-02",
+      "lastSeen": "2026-12-08",
       "status": "expired"
     },
     {
@@ -155,6 +113,33 @@
       "status": "expired"
     },
     {
+      "code": "week999",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-10-28",
+      "firstSeen": "2026-10-28",
+      "lastSeen": "2026-12-08",
+      "status": "expired"
+    },
+    {
+      "code": "D5vPTfC8",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-10-26",
+      "firstSeen": "2026-10-26",
+      "lastSeen": "2026-12-08",
+      "status": "expired"
+    },
+    {
+      "code": "king777",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-10-22",
+      "firstSeen": "2026-10-22",
+      "lastSeen": "2026-12-08",
+      "status": "expired"
+    },
+    {
       "code": "landmark100",
       "reward": "",
       "expiry": null,
@@ -182,6 +167,16 @@
       "sourceUrl": "https://blog.naver.com/songoku021/224464045740",
       "firstSeen": "2026-10-16",
       "lastSeen": "2026-12-03",
+      "status": "expired"
+    },
+    {
+      "code": "landmark20",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-25",
+      "sourceUrl": "https://blog.naver.com/songoku021/224491745412",
+      "firstSeen": "2026-10-15",
+      "lastSeen": "2026-12-07",
       "status": "expired"
     }
   ]
