@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMThfMjg4/MDAxNzk0OTY3MDM4MTI4.tuUV3i94exdS-IAnxuxW_ymJnMbFnPWLlrzKE6Kmqs0g.kd_31qYQFXsr0TKXoBnCh8nTxe6S4jHF4kfXc0K3wVEg.PNG/2.png",
   "source": "naver-lounge",
   "loungeId": "Kkoma_Dokkaebi",
-  "sourceUrl": "https://game.naver.com/lounge/Kkoma_Dokkaebi/board/detail/8555513",
-  "howTo": "게임 실행 → [설정] → [쿠폰 입력] → 쿠폰 번호 입력 → 우편함에서 보상 받기 ​ ■ 사전등록·사전예약 하신 분 - 구글 플레이 사전등록: 게임 접속 시 우편으로 자동 지급 - 원스토어·네이버 사전예약: 알림으로 받은 쿠폰 번호를 같은 방법으로 입력해 주세요",
-  "postCount": 2,
-  "updatedAt": "2026-12-09T04:14:25.577Z",
+  "sourceUrl": "https://game.naver.com/lounge/Kkoma_Dokkaebi/board/detail/8564110",
+  "howTo": "게임 안 [설정] → [쿠폰 입력] → 코드 입력 → 우편함에서 받기 ━━━━━━━━━━━━━━━ 🔨 오늘(3일차) 새로 열린 것 ━━━━━━━━━━━━━━━ · 방망이 최대 레벨 Lv.50 열림 (새벽 5시)",
+  "postCount": 3,
+  "updatedAt": "2026-12-09T13:08:59.912Z",
   "codes": [
+    {
+      "code": "DOKKAEBIFRIEND",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "status": "active"
+    },
     {
       "code": "ONESTORE1207",
       "reward": "",
