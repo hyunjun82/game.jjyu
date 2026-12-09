@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-09T01:36:39.244Z",
+  "generatedAt": "2026-12-09T04:14:47.412Z",
   "today": "2026-12-09",
-  "todayNew": 7,
+  "todayNew": 22,
   "totals": {
-    "games": 490,
-    "codes": 7175,
-    "active": 997,
-    "expired": 6178,
-    "withExpiry": 4128
+    "games": 492,
+    "codes": 7190,
+    "active": 1023,
+    "expired": 6167,
+    "withExpiry": 4135
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-09",
-      "count": 7
+      "count": 22
     }
   ],
   "expiringSoon": [
@@ -173,6 +173,12 @@
     {
       "slug": "star-savior",
       "code": "TOGETHER1STANNIV",
+      "expiry": "2026-12-10",
+      "days": 1
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB592AACA33",
       "expiry": "2026-12-10",
       "days": 1
     },
@@ -291,24 +297,6 @@
       "days": 4
     },
     {
-      "slug": "chaos-zero-nightmare",
-      "code": "CZNNEWPDGIFT3RD",
-      "expiry": "2026-12-13",
-      "days": 4
-    },
-    {
-      "slug": "chaos-zero-nightmare",
-      "code": "CZNNEWPDGIFT1ST",
-      "expiry": "2026-12-13",
-      "days": 4
-    },
-    {
-      "slug": "chaos-zero-nightmare",
-      "code": "CZNNEWPDGIFT2ND",
-      "expiry": "2026-12-13",
-      "days": 4
-    },
-    {
       "slug": "daksa-rpg",
       "code": "HappyDaksa66",
       "expiry": "2026-12-13",
@@ -365,6 +353,18 @@
     {
       "slug": "seutelra-naicheu",
       "code": "STELLAGIFT",
+      "expiry": "2026-12-13",
+      "days": 4
+    },
+    {
+      "slug": "seutelra-naicheu",
+      "code": "STELLAKROPEN",
+      "expiry": "2026-12-13",
+      "days": 4
+    },
+    {
+      "slug": "soul-strike",
+      "code": "SS12B7QN",
       "expiry": "2026-12-13",
       "days": 4
     }
@@ -446,9 +446,19 @@
       "total": 16
     },
     {
+      "slug": "three-kingdoms-senkiban",
+      "active": 12,
+      "total": 12
+    },
+    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
+    },
+    {
+      "slug": "kingshot",
+      "active": 11,
+      "total": 22
     },
     {
       "slug": "sabuk-ice-kingdom",
@@ -459,17 +469,7 @@
       "slug": "sijak-jeon-pildok",
       "active": 11,
       "total": 11
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "active": 11,
-      "total": 19
-    },
-    {
-      "slug": "sword-frontier",
-      "active": 11,
-      "total": 29
     }
   ],
-  "noImage": 125
+  "noImage": 126
 }

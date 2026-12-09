@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-08T18:27:51.204Z",
+  "updatedAt": "2026-12-09T04:00:22.085Z",
   "codes": [
     {
       "code": "CZNNOVEMBERGIFT2",
@@ -14,36 +14,6 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/bb6888/224501770494",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-09",
-      "status": "active"
-    },
-    {
-      "code": "CZNNEWPDGIFT3RD",
-      "reward": "",
-      "expiry": "2026-12-13",
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-09",
-      "status": "active"
-    },
-    {
-      "code": "CZNNEWPDGIFT1ST",
-      "reward": "",
-      "expiry": "2026-12-13",
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-12-09",
-      "status": "active"
-    },
-    {
-      "code": "CZNNEWPDGIFT2ND",
-      "reward": "",
-      "expiry": "2026-12-13",
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/gigimungu/224496928494",
-      "firstSeen": "2026-10-13",
       "lastSeen": "2026-12-09",
       "status": "active"
     },
@@ -111,9 +81,39 @@
       "code": "10211STANNIVERSARY",
       "reward": "",
       "expiry": "2026-11-19",
-      "postedAt": "2026-11-18",
-      "sourceUrl": "https://blog.naver.com/sunrokie/224481180102",
+      "postedAt": "2026-11-19",
+      "sourceUrl": "https://blog.naver.com/jonges_/224483453096",
       "firstSeen": "2026-10-23",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
+    },
+    {
+      "code": "CZNNEWPDGIFT1ST",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-19",
+      "sourceUrl": "https://blog.naver.com/jonges_/224483453096",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
+    },
+    {
+      "code": "CZNNEWPDGIFT3RD",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-19",
+      "sourceUrl": "https://blog.naver.com/jonges_/224483453096",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
+    },
+    {
+      "code": "CZNNEWPDGIFT2ND",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-19",
+      "sourceUrl": "https://blog.naver.com/jonges_/224483453096",
+      "firstSeen": "2026-10-13",
       "lastSeen": "2026-12-09",
       "status": "expired"
     },
