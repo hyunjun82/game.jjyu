@@ -2,14 +2,23 @@
   "slug": "todays-flower",
   "titleEn": "Today's Flower",
   "titleKo": "오늘의 꽃",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMTg1/MDAxNzkzOTU3NTM3MDYw.CUZ6TSdQkFJ766uP6lKmtWBp-tlj1mEy3JEasFAjeW0g.b5_ZvfHbuprcxte7oVha4_brRf5LMUchjNeTaaLLWuEg.PNG/%EC%B4%88%EB%A1%9D%ED%98%9C%EB%9E%80122.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjExMDZfMjM4/MDAxNzkzOTU3NjIxNDQ0.faOSeUhYZ4xDwnuz0OW6CIvTUZZeMm148ulKrvHQ-K8g.TDaZEoEDTuZN6SGRlaSOrJWtvd9fpMPaT7em94M0j_og.PNG/%EB%B3%B4%EB%9D%BC%EC%BD%94%EC%8A%A4%EB%AA%A8%EC%8A%A4129.png",
   "source": "naver-lounge",
   "loungeId": "Todays_Flower",
-  "sourceUrl": "https://game.naver.com/lounge/Todays_Flower/board/detail/8533801",
+  "sourceUrl": "https://game.naver.com/lounge/Todays_Flower/board/detail/8562953",
   "howTo": "- 게임 내 [설정] - [교환 코드] 버튼을 클릭 - 쿠폰 입력창에 쿠폰 코드 입력",
   "postCount": 20,
-  "updatedAt": "2026-12-03T13:42:45.902Z",
+  "updatedAt": "2026-12-09T01:11:15.177Z",
   "codes": [
+    {
+      "code": "보라코스모스129",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "status": "active"
+    },
     {
       "code": "초록혜란122",
       "reward": "",
@@ -17,7 +26,7 @@
       "postedAt": "2026-12-02",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-03",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "분홍납매1125",
