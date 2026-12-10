@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Ensemble_Stars/board/detail/8544342",
   "howTo": "※UID 1개당 1회씩만 사용하실 수 있어요!",
   "postCount": null,
-  "updatedAt": "2026-12-10T14:57:49.161Z",
+  "updatedAt": "2026-12-10T20:01:40.772Z",
   "codes": [
     {
       "code": "F24EYKJZZDAOFT62",
@@ -16,16 +16,7 @@
       "expiry": null,
       "postedAt": "2026-12-04",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-10",
-      "status": "active"
-    },
-    {
-      "code": "8UAGN8MANAKU5WEI",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-27",
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -37,6 +28,15 @@
       "firstSeen": "2026-09-14",
       "lastSeen": "2026-10-02",
       "status": "active"
+    },
+    {
+      "code": "8UAGN8MANAKU5WEI",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-27",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-12-10",
+      "status": "expired"
     },
     {
       "code": "TGVLZIZQALQ8NS2H",
