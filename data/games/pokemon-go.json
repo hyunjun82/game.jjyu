@@ -2,14 +2,34 @@
   "slug": "pokemon-go",
   "titleEn": "Pokemon Go",
   "titleKo": "포켓몬 GO",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMTJfMTU4/MDAxNzk0NDgxMDk2MTMw.Fj6Ep20a8SO22sr6QgY4eIH04YMEDHvY9bRKXRedlqsg.mBb9RUqUhhhBfaQ_AyD2UgsmEZSkNAPUh9X5aA55hCAg.PNG/%EC%8B%A4%EB%A3%A8%EC%97%A3_%ED%80%B4%EC%A6%88_58.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTBfNDcg/MDAxNzk2OTA3MjUzNjM0.9VXo2TxrscH_7OvOCXOCTEw9ST5dmcpuhKAlmV98ee0g.q3EnhF-DJaaOgF_bko0kMD3Mg0BJmOcL9taPX5NnESwg.PNG/%EC%8B%A4%EB%A3%A8%EC%97%A3_%ED%80%B4%EC%A6%88_66.png",
   "source": "naver-lounge",
   "loungeId": "Pokemon_GO",
-  "sourceUrl": "https://game.naver.com/lounge/Pokemon_GO/board/detail/8453296",
+  "sourceUrl": "https://game.naver.com/lounge/Pokemon_GO/board/detail/8570306",
   "howTo": "",
   "postCount": 1,
-  "updatedAt": "2026-11-18T12:33:11.214Z",
+  "updatedAt": "2026-12-10T15:01:56.134Z",
   "codes": [
+    {
+      "code": "LCW3824",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "expiryFrom": "event",
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "savehara",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "expiryFrom": "event",
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
     {
       "code": "sangha",
       "reward": "",

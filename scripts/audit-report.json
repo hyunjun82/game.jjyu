@@ -1,41 +1,55 @@
 {
- "generatedAt": "2026-12-09T03:38:44.513Z",
- "window": "20261207~20261209",
- "lounges": 2432,
- "posts": 647,
- "couponPosts": 56,
+ "generatedAt": "2026-12-10T14:16:15.248Z",
+ "window": "20261208~20261210",
+ "lounges": 2430,
+ "posts": 1003,
+ "couponPosts": 51,
  "fixedTracked": [
-  "그놈은 드래곤 | SpiritTree | DAL Ⅴ 콜라보 특별 만화 [영목관 특별 프로그램] (교환 코드 포함!",
-  "드래곤W: 금기의 마법 | R4T6M8O | 정식 오픈 축하(12.9)",
-  "이터널 에볼루션 | EE120932CD | 주간 선물 코드",
-  "삼국지 오리진 | 1751-fc1b20a23-1 | 주간 이벤트 372탄",
-  "삼국지: 제후의 전쟁 | 1751-fc1b20a23-1 | [제후의 전쟁] 주간 이벤트 14탄",
-  "탑 히어로즈 | GB592AACA33 | DAY 9| 🎉 1000 서버 축제 9일차 선물 도착!"
+  "애니멀 가든 | garden77 | [공지] 실물 경품 이벤트 조기 종료 및 보상 안내",
+  "천상비M2 | 1003bm2openthank | [안내] 천상비M2 오픈 3일차 감사 쿠폰",
+  "미르의 전설2: 레볼루션 | SNOWYGIFT |  출시 30일 기념 이벤트 오픈 임박🎉 총 30억 다이아 나눔 & 빙설",
+  "포켓몬 GO | LCW3824, savehara | [EVENT] 이번주 포켓몬은 뭘까요? (Vol. 35)",
+  "영혼 키우기 : 두 얼굴의 소녀들 | SOUL-FIRE | [이벤트] 12월 10일 (목) ◈ 데일리 쿠폰!",
+  "시바 모험단 | ch77mx32 | [이벤트] '시바 모험단' 크리스마스 쿠폰",
+  "정령킹 키우기 | AWCEPOKRU | [공지사항] 12월 10일(목) 정기 점검 조기 종료 안내",
+  "정령킹 키우기 | SNOWGIFT | [이벤트] 눈꽃 축제 이벤트 기념 3주차 쿠폰 선물!",
+  "잔불의 기사 키우기: 방치형 RPG | EMBERNEW1 | [12/11(금)예정]🔥1.0.128업데이트 예고 (새 동료 리아민 ·",
+  "삼국지 GO! : 방치형 키우기 RPG | GUILDUPDATE01 | [안내] 군단원 모집 게시판 오픈 기념 선물 안내",
+  "바르디안 | UP1210 | 업데이트 기념 쿠폰 선물"
  ],
  "addedLounges": [
-  "천상비M2 (cheonsangbim2) → /cheonsangbim2/ | markettop1003bm2"
+  "아르케인 온라인 (Arcaine) → /arcaine/ | GAEBALJA1210",
+  "다크에덴R (DARKEDEN_R) → /darkeden-r/ | DRMARKETPRE, S2DRDS2",
+  "언데드 워: 쫄병팡팡 (Undead_War_Minion_Pop) → /undead-war-minion-pop/ | FUNGAME"
  ],
  "labelOnly": [
+  "이사만루26 | 2026-12-10 | [이벤트] 키워드 쿠폰 이벤트 안내",
   "천상비M2 | 2026-12-08 | [안내] 천상비M2 홈페이지 사전예약 쿠폰 발송 및 사용 방법",
-  "천상비M2 | 2026-12-07 | [이벤트] 강호 무기 비무대회 3회차 | 결승",
+  "다크에덴R | 2026-12-10 | [안내] 사전예약 쿠폰 지급 방식 변경 안내",
+  "다크에덴R | 2026-12-10 | [안내] 사전예약 쿠폰 문자 미수령 고객센터 문의 접수 방법 (추가)",
   "천마: 복수자들 | 2026-12-08 | 🎊사전예약 30만명 달성! 기념 이벤트 안내",
-  "드래곤에어 : 침묵의 신 | 2026-12-07 | 【이벤트】 🍺 선술집 게시판 - 긴 배의 정박 ⛵",
   "드래곤W: 금기의 마법 | 2026-12-08 | '드래곤W: 금기의 마법' 그랜드 오픈 [2026.12.8]",
   "드림 가든: 추억의 힐링 경영 | 2026-12-08 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
-  "궁신 : 방치형 RPG | 2026-12-07 | [주간 혜택] 대설 기념, 따뜻한 보급품이 도착했습니다",
-  "호드 워:어벤저의 소환 | 2026-12-07 | 주간 이벤트-나를 맞혀보세요!(12/7-12/12)",
+  "판타지포유 | 2026-12-09 | [이벤트] 판타지포유 라운지 티켓 교환소 OPEN!",
   "네버엔딩 가디언 | 2026-12-08 | 📢 [사전예약] 1월 초 정식 출시! 공식 홈페이지 사전예약 진행 중!",
-  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-07 | [이벤트] WEEKLY BEST 카드 & 팀 리뷰 이벤트 ",
-  "랜덤가든 | 2026-12-07 | [업데이트 완료] 랜덤가든 1.1.16 업데이트 완료 [OBT 시작]",
+  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-09 | [이벤트] 🏆탑플레이 상위 티어 클리어 인증 이벤트",
+  "OMG: 여신키우기 | 2026-12-10 | 숨은 차이를 찾아라! 제1탄(12/10-12/15)",
   "삼국지: 킹덤 | 2026-12-09 | [이벤트] 🤫 삼국지: 킹덤 캐릭터 실루엣 퀴즈3!",
   "스카이 어비스: 혈맹의 서약 | 2026-12-08 | [라운지 이벤트]주간 퀴즈 이벤트",
   "스카이 어비스: 혈맹의 서약 | 2026-12-08 | ☀암금석/혼원 수련.인기 패키지의 귀환!(12/8~12/14)",
-  "스카이 어비스: 혈맹의 서약 | 2026-12-07 | ☀영보 선물GO!4탄:누적 충전 이벤트(12/7~12/13)",
-  "슬라임 군단 | 2026-12-08 | [이벤트] 어딘가 다른 슬라임을 찾아라!",
-  "소드 앤 프론티아 | 2026-12-07 | 주간 미니 이벤트✨틀린 그림 찾기🔍",
-  "이 용병단 머지: 디펜스 | 2026-12-07 | [이벤트] 12월 12일 정식 출시! 응원 댓글 이벤트 안내 (12/07~12/12)"
+  "슬라임 군단 | 2026-12-08 | [이벤트] 어딘가 다른 슬라임을 찾아라!"
  ],
  "imageOnly": [
+  {
+   "game": "이사만루26",
+   "loungeId": "24manru3",
+   "feedId": 8567158,
+   "date": "2026-12-10",
+   "title": "[이벤트] 키워드 쿠폰 이벤트 안내",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjA0MzBfMjI0/MDAxNzc3NTM0NzcwNDY2.CSm8ZFCd0wT-k47m3MPt5FNZr1grZXpOpen5EUIt-vgg.WxHgEMfl930Wrauk3_KW7UgQKR3SQR3AQrTQq7CzEUIg.JPEG/event.jpg?type=w1678"
+   ]
+  },
   {
    "game": "천상비M2",
    "loungeId": "cheonsangbim2",
@@ -67,6 +81,54 @@
     "https://nng-phinf.pstatic.net/MjAyNjEyMDhfOTgg/MDAxNzk2NzA5OTEyNjMy.KOjnzyp4HnWndqVBdfE75hFZqNMWMxoNgQTyOSGVqlkg.1GiQ0_mohZsTH2SQTR20craTxf2qh-sI7ntFq7QGkskg.PNG/%EC%BF%A0%ED%8F%B0_1_%EB%B2%84%ED%8A%BC%EA%B0%95%EC%A1%B0.png?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjI3/MDAxNzk2NzA5OTM4NzI0.cH3EQAUSHa7MoZtR6DgloCAtOJxHtaIDv2-GUQDvrMsg.jAAcHxxwjkPPaPLBXtyrp4W6gQQkwn-Q9YhlpdGoaNAg.PNG/%EC%BF%A0%ED%8F%B0_2_%EB%B2%84%ED%8A%BC%EA%B0%95%EC%A1%B0.png?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMTA4/MDAxNzk2NzA5OTQ3MzAx.iuhLU5pPP2CqCu24muwGkidS2h1Aw0Ag9XKmIWEgxXUg.Vl6qjTF5bcczQR9VCwYFPYOcnztCMHUIwVQarJVrafgg.PNG/%EC%BF%A0%ED%8F%B0_3_%EB%B2%84%ED%8A%BC%EA%B0%95%EC%A1%B0.png?type=w1678"
+   ]
+  },
+  {
+   "game": "다크에덴R",
+   "loungeId": "DARKEDEN_R",
+   "feedId": 8570392,
+   "date": "2026-12-10",
+   "title": "[안내] 사전예약 쿠폰 지급 방식 변경 안내",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjExMDVfMjY3/MDAxNzkzODU4MTg5NzEw.6cvp8VDxdaNZhC99xCYbI6t9jUVHTszhnXcwbKG9IjAg.WDy7MgCT2jjiH8mUwx16OVvlxtZMzvSZBTeKO46g90Yg.PNG/840-150_1.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjExMDVfMTAz/MDAxNzkzODU4MDc5ODgy.cWlyRUvRLsO4inVuKBsoyxzckLYy4L-U_-98-Z7kbHEg.ivwcQpm9ApQcaoVt5MWLEMUXS11XIQWFNlslRAhmwJgg.PNG/800-100.png?type=w1678"
+   ]
+  },
+  {
+   "game": "다크에덴R",
+   "loungeId": "DARKEDEN_R",
+   "feedId": 8569198,
+   "date": "2026-12-10",
+   "title": "[안내] 사전예약 쿠폰 문자 미수령 고객센터 문의 접수 방법 (추가)",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjExMDVfMjY3/MDAxNzkzODU4MTg5NzEw.6cvp8VDxdaNZhC99xCYbI6t9jUVHTszhnXcwbKG9IjAg.WDy7MgCT2jjiH8mUwx16OVvlxtZMzvSZBTeKO46g90Yg.PNG/840-150_1.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjExMDVfMTAz/MDAxNzkzODU4MDc5ODgy.cWlyRUvRLsO4inVuKBsoyxzckLYy4L-U_-98-Z7kbHEg.ivwcQpm9ApQcaoVt5MWLEMUXS11XIQWFNlslRAhmwJgg.PNG/800-100.png?type=w1678"
+   ]
+  },
+  {
+   "game": "데블2M",
+   "loungeId": "Devil_2M",
+   "feedId": 8565363,
+   "date": "2026-12-09",
+   "title": "【공식 충전 센터】15% 페이백 + 최대 50% 쿠폰 뽑기 + 평생 누적 보상까지!",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMTU4/MDAxNzk2NzMxNjUxMjk3.mECHWI0RM1GKVEPaKTq-KUWOG4jSuFrKPjBpZegMQ2og.lWnQX3MSHF-GZTRyRN1GbZbJ2m7R-2sEyolI2czGhxAg.PNG/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_17933544124997.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjYy/MDAxNzk2NzMyMTY3NzUz.0RniaA2NIQ4IojJH_oqaHBZKXoa8PaK2crczQDhb2f8g.jeMySpskI7X7Xg5CC6rdf7lShcl6PU1X8HH2h4lOkGEg.PNG/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_17967190923853.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjA2/MDAxNzk2NzMyMzEzNDcw.MY13LTct6hI8UxUwhRQHLSPpppEk3AaztlRL3OeNxEMg.uYBwKNosMrQ9EW2Knx7B1w6POniI4P9j6eJpDyBfVPwg.PNG/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E6%88%AA%E5%9B%BE_17967194183880.png?type=w1678"
+   ]
+  },
+  {
+   "game": "레알팜 크래프트",
+   "loungeId": "REALFARM_CRAFT",
+   "feedId": 8568550,
+   "date": "2026-12-10",
+   "title": "🎁[레알쿠폰 10차 특별 이벤트 사전 안내] (12/23 ~ 01/05)🎁",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMTBfMTYy/MDAxNzk2ODcyOTY1ODU1.kIhXnZlEzeG6NwhvtmtMxlJSJ07MF3cfYmVBmVGeccAg.soLymri7RZWOMP8MZ4V-N3QLZmszn8IurMPJsKkbbBsg.JPEG/0.jpg?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMTBfOTQg/MDAxNzk2ODcyOTg3ODU3.USCvdNGotw_-kTOGD6igDkJdvNFy-jM4kaWKtOaopKIg.3XeoNPGnw7lf90o1w0QUKvzEsVoJdr11co4a9lEJnwog.PNG/%EA%B7%B8%EB%A6%BC1.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMTBfMTc1/MDAxNzk2ODczMDE5NzU4.u201ZIY72hRaoRAqvnHAIzQW_x5Fdkyb_GZDyyQwz4Ig.rn_oF0nVFe7kNcX8TqY_DsM_H4gLi51X1F7GX8swj7gg.JPEG/%EA%B7%B8%EB%A6%BC2.jpg?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMTBfMjkx/MDAxNzk2ODczMDQxMzU0.572woxeMz6gJ2ojJzL6atGiU67RTchmQv6HDE0UPOFog.Szp4D9sBkPgK6a2IDUb6HlRuxdVMjARTuySN00uZCFUg.PNG/%EA%B7%B8%EB%A6%BC3.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMTBfMjk5/MDAxNzk2ODczMDY3NzYy.lTqN9XwHr-BpUWlYffZ1V5OkQ19vudCm1OJThGgnkkYg.A-I3r9Oh01E9IgKeAYaJW16YrGCWjOGvoDho06YVBdsg.PNG/%EA%B7%B8%EB%A6%BC4.png?type=w1678"
    ]
   },
   {

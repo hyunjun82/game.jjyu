@@ -1,0 +1,34 @@
+{
+  "slug": "darkeden-r",
+  "titleEn": "DARKEDEN_R",
+  "titleKo": "다크에덴R",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjExMDVfMjY3/MDAxNzkzODU4MTg5NzEw.6cvp8VDxdaNZhC99xCYbI6t9jUVHTszhnXcwbKG9IjAg.WDy7MgCT2jjiH8mUwx16OVvlxtZMzvSZBTeKO46g90Yg.PNG/840-150_1.png",
+  "source": "naver-lounge",
+  "loungeId": "DARKEDEN_R",
+  "sourceUrl": "https://game.naver.com/lounge/DARKEDEN_R/board/detail/8568081",
+  "howTo": "쿠폰의 경우 환경설정 > 쿠폰 입력을 통해 사용이 가능합니다.",
+  "postCount": 627,
+  "updatedAt": "2026-12-10T15:02:11.939Z",
+  "codes": [
+    {
+      "code": "DRMARKETPRE",
+      "reward": "",
+      "expiry": null,
+      "tag": "사전예약",
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "S2DRDS2",
+      "reward": "",
+      "expiry": null,
+      "tag": "사전예약",
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    }
+  ]
+}

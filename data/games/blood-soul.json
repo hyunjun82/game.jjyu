@@ -8,24 +8,15 @@
   "sourceUrl": "https://game.naver.com/lounge/BloodSoul/board/detail/8510471",
   "howTo": "",
   "postCount": null,
-  "updatedAt": "2026-12-10T04:35:19.166Z",
+  "updatedAt": "2026-12-10T15:01:26.100Z",
   "codes": [
-    {
-      "code": "Thanku2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-26",
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-10",
-      "status": "active"
-    },
     {
       "code": "GIFT999",
       "reward": "",
       "expiry": "2027-06-30",
       "postedAt": "2026-11-19",
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -63,6 +54,15 @@
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-11-03",
       "status": "active"
+    },
+    {
+      "code": "Thanku2026",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-26",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-11",
+      "status": "expired"
     }
   ]
 }

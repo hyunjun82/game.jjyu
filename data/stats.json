@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-10T04:57:23.777Z",
-  "today": "2026-12-10",
-  "todayNew": 7,
+  "generatedAt": "2026-12-10T15:02:23.622Z",
+  "today": "2026-12-11",
+  "todayNew": 12,
   "totals": {
-    "games": 492,
-    "codes": 7205,
-    "active": 1016,
-    "expired": 6189,
-    "withExpiry": 4148
+    "games": 495,
+    "codes": 7223,
+    "active": 1011,
+    "expired": 6212,
+    "withExpiry": 4158
   },
   "newByDate": [
-    {
-      "date": "2026-11-27",
-      "count": 58
-    },
     {
       "date": "2026-11-28",
       "count": 57
@@ -64,308 +60,312 @@
     },
     {
       "date": "2026-12-10",
-      "count": 7
+      "count": 13
+    },
+    {
+      "date": "2026-12-11",
+      "count": 12
     }
   ],
   "expiringSoon": [
     {
-      "slug": "adventureofheroes",
-      "code": "WEEKEND8QWDJ",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "dokkaebiuisegye",
-      "code": "MAGICHALFYR",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "f-class-hero",
-      "code": "EndSep11",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "opmkr",
-      "code": "THANKU2026",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "raising-souls",
-      "code": "YOUNG-FREE",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "samgukji-origin2",
-      "code": "7160-0672fb3aa-1",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "star-savior",
-      "code": "TOGETHER1STANNIV",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "top-heroes",
-      "code": "GB592AACA33",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "toysamguk",
-      "code": "aB8kM2",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "vardian",
-      "code": "UP1204",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
-      "slug": "watcher-of-realms",
-      "code": "Melisara1Gift",
-      "expiry": "2026-12-10",
-      "days": 0
-    },
-    {
       "slug": "32-heroes",
       "code": "SWEET1111",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "bunggoe3rd",
       "code": "ZBL0W0QI8T",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "dragon-traveler",
       "code": "Thanksgiving",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "heros-land-m",
       "code": "DcD8hEsV",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "huashan-raise",
       "code": "SWEET1111",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "monster-hunter-idle-rpg",
       "code": "SWEET1111",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "nostalgic-corner-store",
       "code": "GIFT2rXehW",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "nuksam",
       "code": "228BLT",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "raising-souls",
       "code": "YOUNG-THANKS",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "tales-of-angels",
       "code": "Z3P9LK",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "top-heroes",
       "code": "GBD2D05C4C",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "trash-king",
       "code": "SWEET1111",
       "expiry": "2026-12-11",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "dragon-traveler",
       "code": "HelaOnsen",
       "expiry": "2026-12-12",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "heart-of-valor",
       "code": "happyweekend13",
       "expiry": "2026-12-12",
-      "days": 2
+      "days": 1
+    },
+    {
+      "slug": "raising-souls",
+      "code": "SOUL-FIRE",
+      "expiry": "2026-12-12",
+      "days": 1
     },
     {
       "slug": "top-heroes",
       "code": "GB985F9B8C",
       "expiry": "2026-12-12",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "astro-defenders",
       "code": "REALLYSORRY",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "beast-lord-the-new-land",
       "code": "BLY65QVHL",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "chaos-zero-nightmare",
       "code": "CZNNOVEMBERGIFT2",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "daksa-rpg",
       "code": "HappyDaksa66",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "fortress-saga",
       "code": "SNOWFS2026",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "ghostvengers",
       "code": "5MXH27JG",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "kingdom-go",
       "code": "NewSeason1",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "kurobas-sr",
       "code": "1207WNRKSZNVHS",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "merge-seasons",
       "code": "chiclooks",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "potatozombie",
       "code": "5M5ANKDMAFN2D1",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "res",
       "code": "ESCAPE",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "res",
       "code": "RESOREDDIT",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "seutelra-naicheu",
       "code": "STELLAGIFT",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "seutelra-naicheu",
       "code": "STELLAKROPEN",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "soul-strike",
       "code": "SS12B7QN",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "vardian",
       "code": "HAPPYHALF",
       "expiry": "2026-12-13",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "x-clash",
       "code": "KINDNESS",
       "expiry": "2026-12-13",
+      "days": 2
+    },
+    {
+      "slug": "arcaine",
+      "code": "GAEBALJA1210",
+      "expiry": "2026-12-14",
       "days": 3
     },
     {
       "slug": "archero-2",
       "code": "staywarm2026",
       "expiry": "2026-12-14",
-      "days": 4
+      "days": 3
     },
     {
       "slug": "devil-2m",
       "code": "dabjk1207",
       "expiry": "2026-12-14",
-      "days": 4
+      "days": 3
     },
     {
       "slug": "doomsday-last-survivors-kr",
       "code": "2026THANKSGIVING",
       "expiry": "2026-12-14",
-      "days": 4
+      "days": 3
     },
     {
       "slug": "dream-samguk",
       "code": "E2G7R5V",
       "expiry": "2026-12-14",
-      "days": 4
+      "days": 3
     },
     {
       "slug": "god-kkaebi",
       "code": "w7f574sa",
       "expiry": "2026-12-14",
-      "days": 4
+      "days": 3
     },
     {
       "slug": "heroes-tales2",
       "code": "HJHIJ1207",
       "expiry": "2026-12-14",
-      "days": 4
+      "days": 3
     },
     {
       "slug": "squirrel-sheriff",
       "code": "LEGEND1116",
       "expiry": "2026-12-14",
+      "days": 3
+    },
+    {
+      "slug": "the-grand-mafia",
+      "code": "9JDRA7MWFE",
+      "expiry": "2026-12-14",
+      "days": 3
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB0F3FE858F",
+      "expiry": "2026-12-14",
+      "days": 3
+    },
+    {
+      "slug": "waste-gunstar-idle-rpg",
+      "code": "ERFL4854",
+      "expiry": "2026-12-14",
+      "days": 3
+    },
+    {
+      "slug": "yulgang-hwaryong",
+      "code": "R2D6VX",
+      "expiry": "2026-12-14",
+      "days": 3
+    },
+    {
+      "slug": "age-of-empires-mobile",
+      "code": "500CELEBRATION",
+      "expiry": "2026-12-15",
+      "days": 4
+    },
+    {
+      "slug": "dokkaebiuisegye",
+      "code": "도깨비의마음",
+      "expiry": "2026-12-15",
+      "days": 4
+    },
+    {
+      "slug": "dragon-traveler",
+      "code": "SQKSJNJSHW",
+      "expiry": "2026-12-15",
+      "days": 4
+    },
+    {
+      "slug": "everytown",
+      "code": "SUMMERSALE2ND",
+      "expiry": "2026-12-15",
+      "days": 4
+    },
+    {
+      "slug": "ilraensia",
+      "code": "ELOPEN1201",
+      "expiry": "2026-12-15",
       "days": 4
     }
   ],
@@ -402,7 +402,7 @@
     },
     {
       "slug": "raas",
-      "active": 19,
+      "active": 18,
       "total": 21
     },
     {

@@ -2,21 +2,30 @@
   "slug": "the-ember-knight",
   "titleEn": "The_Ember_Knight",
   "titleKo": "잔불의 기사 키우기: 방치형 RPG",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDFfMTEg/MDAxNzk2MTEyMTk5NDEz.IXXOG0bwoabfv6Mnl6y2EAZTw87nGb1Xc3cgCuQ-NCog.sKCyRggdYdNyCsrcwHT_xHwQ_qRbbBwo_oLlRtQKlp8g.PNG/%EB%A8%B8%EB%A6%AC_5_%EC%BF%A0%ED%8F%B0.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTBfMjE5/MDAxNzk2ODg2MDA0ODgw.LYWpD7eG7T7MXFfSmOnK5HJg2bhlKU0G5n66LAlG80Ag.It3s2MWuxgOHCigTiO4mHMDHYMP6-RmCMe3r-5FgA1wg.PNG/_%EB%8F%84%EA%B9%A8%EB%B9%84_%EA%B0%90%EC%82%AC_%ED%88%AC%EB%AA%85_4%EB%B6%84%EC%9D%981.png",
   "source": "naver-lounge",
   "loungeId": "The_Ember_Knight",
-  "sourceUrl": "https://game.naver.com/lounge/The_Ember_Knight/board/detail/8536320",
+  "sourceUrl": "https://game.naver.com/lounge/The_Ember_Knight/board/detail/8568395",
   "howTo": "",
-  "postCount": 6,
-  "updatedAt": "2026-12-10T04:36:04.452Z",
+  "postCount": 7,
+  "updatedAt": "2026-12-10T15:02:04.417Z",
   "codes": [
+    {
+      "code": "EMBERNEW1",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
     {
       "code": "EMBERWEEK",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-01",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-02",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-01",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-12-01",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-10",
+      "lastSeen": "2026-12-11",
       "status": "active"
     }
   ]

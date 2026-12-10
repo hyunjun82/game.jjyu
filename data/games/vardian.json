@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjA0MDZfMjM2/MDAxNzc1NDY4NjI4MzA2.h2udp9mHCSJtGlxCeYBfwRcBEtz4t3yo7yr9u-KUCLkg.aYU-zLrwdNhS3r_tPbBPDXQ9cS_a__paQcU0BmsPKwcg.PNG/2.png",
   "source": "naver-lounge",
   "loungeId": "Vardian",
-  "sourceUrl": "https://game.naver.com/lounge/Vardian/board/detail/8544426",
+  "sourceUrl": "https://game.naver.com/lounge/Vardian/board/detail/8568338",
   "howTo": "",
-  "postCount": 36,
-  "updatedAt": "2026-12-10T04:31:01.331Z",
+  "postCount": 37,
+  "updatedAt": "2026-12-10T14:57:41.967Z",
   "codes": [
+    {
+      "code": "UP1210",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "status": "active"
+    },
     {
       "code": "UP1204",
       "reward": "",
@@ -17,7 +26,7 @@
       "postedAt": "2026-12-04",
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-10",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "HAPPYHALF",

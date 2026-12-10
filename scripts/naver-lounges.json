@@ -2602,6 +2602,30 @@
       "titleEn": "cheonsangbim2",
       "auto": "2026-12-09",
       "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "arcaine",
+      "loungeId": "Arcaine",
+      "titleKo": "아르케인 온라인",
+      "titleEn": "Arcaine",
+      "auto": "2026-12-10",
+      "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "darkeden-r",
+      "loungeId": "DARKEDEN_R",
+      "titleKo": "다크에덴R",
+      "titleEn": "DARKEDEN_R",
+      "auto": "2026-12-10",
+      "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "undead-war-minion-pop",
+      "loungeId": "Undead_War_Minion_Pop",
+      "titleKo": "언데드 워: 쫄병팡팡",
+      "titleEn": "Undead_War_Minion_Pop",
+      "auto": "2026-12-10",
+      "note": "자가 점검(audit-naver)에서 발견"
     }
   ],
   "_출처": "네이버 게임 라운지 1,195곳 전수 조사. 전용 쿠폰 게시판뿐 아니라 공지·이벤트 게시판의 쿠폰 글까지 확인해, 실제로 코드가 나오는 곳만 넣었다. 2026-09-18 실측."
