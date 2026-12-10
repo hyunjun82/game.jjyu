@@ -2,21 +2,30 @@
   "slug": "hiki",
   "titleEn": "Hiki",
   "titleKo": "히어로즈 키우기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEwMzBfMjcx/MDAxNzkzMzU4MDMyMzYx.idUdcf6y-aQWOeCbv28-Wa4d5WWXQTbWo_6ur3IGb-Yg.yj23LaDjSGU5yBJkGGQ__3BGJJoybtXbsqk9clyumyMg.PNG/11-21_%EC%95%84%EC%9D%BC%EB%9D%BC.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDJfNzQg/MDAxNzk2MTk1MTU5NjIx.QRXk32YuAnTMwU-JRwKKytFrJhMJykWlhamWqyQDbhcg.yf03dfobWIS9RDy8hcG2oSJy0ZyqBdK3vt82mgwyiawg.PNG/12-10_%ED%97%A4%EB%A5%B4%EB%A7%88.png",
   "source": "naver-lounge",
   "loungeId": "hiki",
-  "sourceUrl": "https://game.naver.com/lounge/hiki/board/detail/8491844",
+  "sourceUrl": "https://game.naver.com/lounge/hiki/board/detail/8566119",
   "howTo": "메인 화면 좌측 상단의 [프로필] - [교환코드]에서 보유하신 쿠폰 코드를 입력 하실 수 있습니다.",
   "postCount": null,
-  "updatedAt": "2026-12-09T13:08:42.827Z",
+  "updatedAt": "2026-12-10T04:35:34.979Z",
   "codes": [
+    {
+      "code": "HM261210",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "status": "active"
+    },
     {
       "code": "AL261121",
       "reward": "",
       "expiry": "2026-11-27",
       "postedAt": "2026-11-21",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "status": "expired"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-11-16",
       "postedAt": "2026-11-10",
       "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-11-15",
       "postedAt": "2026-11-09",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": "2026-11-12",
       "postedAt": "2026-11-06",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "status": "expired"
     },
     {

@@ -7,8 +7,8 @@
   "loungeId": "F4U",
   "sourceUrl": "https://game.naver.com/lounge/F4U/board/detail/8565137",
   "howTo": "",
-  "postCount": 4,
-  "updatedAt": "2026-12-09T13:08:58.279Z",
+  "postCount": 2,
+  "updatedAt": "2026-12-10T04:35:53.151Z",
   "codes": [
     {
       "code": "F4UBATTLESUPPLY1",
@@ -16,7 +16,7 @@
       "expiry": "2026-12-23",
       "postedAt": "2026-12-09",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "expiry": "2026-12-16",
       "postedAt": "2026-12-03",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-10",
       "status": "active"
     },
     {
@@ -35,7 +35,7 @@
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-09",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "F4UAPPLEOPEN1117",
@@ -44,7 +44,7 @@
       "postedAt": "2026-11-17",
       "firstSeen": "2026-11-17",
       "lastSeen": "2026-12-09",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "F4UTUBECOUTY1113",
