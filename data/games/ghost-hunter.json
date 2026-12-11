@@ -5,11 +5,29 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNTA4MjBfMTA5/MDAxNzU1NjYzNzI3ODMz.ichpLe3bwT6Ky6RRk-RHuuboYktzAjlqiT5XLuFWxgIg.lp70tvlUXxwmdmNEexL5knqOHJRxGvaNQCX1hO0Y4Jcg.PNG/icon150.png",
   "source": "naver-lounge",
   "loungeId": "Ghost_Hunter",
-  "sourceUrl": "https://game.naver.com/lounge/Ghost_Hunter/board/detail/8543199",
+  "sourceUrl": "https://game.naver.com/lounge/Ghost_Hunter/board/detail/8572988",
   "howTo": "",
-  "postCount": 472,
-  "updatedAt": "2026-12-10T20:02:46.012Z",
+  "postCount": 473,
+  "updatedAt": "2026-12-11T09:40:11.121Z",
   "codes": [
+    {
+      "code": "1212vnm",
+      "reward": "",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "1213jsd",
+      "reward": "",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
     {
       "code": "1205xma",
       "reward": "",
@@ -560,24 +578,6 @@
       "status": "expired"
     },
     {
-      "code": "516wbf",
-      "reward": "",
-      "expiry": "2026-05-18",
-      "postedAt": "2026-05-16",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-11",
-      "status": "expired"
-    },
-    {
-      "code": "517wvh",
-      "reward": "",
-      "expiry": "2026-05-18",
-      "postedAt": "2026-05-16",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-11",
-      "status": "expired"
-    },
-    {
       "code": "1114bfre",
       "reward": "",
       "expiry": "2025-11-17",
@@ -609,6 +609,24 @@
       "reward": "",
       "expiry": "2025-12-01",
       "postedAt": "2025-11-28",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-11",
+      "status": "expired"
+    },
+    {
+      "code": "516wbf",
+      "reward": "",
+      "expiry": "2026-05-18",
+      "postedAt": "2026-05-16",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-11",
+      "status": "expired"
+    },
+    {
+      "code": "517wvh",
+      "reward": "",
+      "expiry": "2026-05-18",
+      "postedAt": "2026-05-16",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-11",
       "status": "expired"

@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMThfMjg4/MDAxNzk0OTY3MDM4MTI4.tuUV3i94exdS-IAnxuxW_ymJnMbFnPWLlrzKE6Kmqs0g.kd_31qYQFXsr0TKXoBnCh8nTxe6S4jHF4kfXc0K3wVEg.PNG/2.png",
   "source": "naver-lounge",
   "loungeId": "Kkoma_Dokkaebi",
-  "sourceUrl": "https://game.naver.com/lounge/Kkoma_Dokkaebi/board/detail/8564110",
-  "howTo": "게임 안 [설정] → [쿠폰 입력] → 코드 입력 → 우편함에서 받기 ━━━━━━━━━━━━━━━ 🔨 오늘(3일차) 새로 열린 것 ━━━━━━━━━━━━━━━ · 방망이 최대 레벨 Lv.50 열림 (새벽 5시)",
-  "postCount": 3,
-  "updatedAt": "2026-12-10T20:06:13.041Z",
+  "sourceUrl": "https://game.naver.com/lounge/Kkoma_Dokkaebi/board/detail/8571817",
+  "howTo": "게임 안 [설정] → [쿠폰 입력] → 코드 입력 → 우편함에서 받기 ━━━━━━━━━━━━━━━ ⚔️ 오늘(5일차) 새로 열린 것 ━━━━━━━━━━━━━━━ · 요괴 토벌 (패거리 가입 시)",
+  "postCount": 4,
+  "updatedAt": "2026-12-11T09:43:20.866Z",
   "codes": [
+    {
+      "code": "GOLDENCLOUD",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
     {
       "code": "DOKKAEBIFRIEND",
       "reward": "",

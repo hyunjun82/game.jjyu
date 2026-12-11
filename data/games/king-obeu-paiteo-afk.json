@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-09T04:06:00.939Z",
+  "updatedAt": "2026-12-11T09:34:52.014Z",
   "codes": [
     {
       "code": "COLD1123",
@@ -15,7 +15,7 @@
       "sourceUrl": "https://blog.naver.com/marbleblog/224493903515",
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-09",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "1KOFDEV1",
@@ -24,7 +24,7 @@
       "postedAt": "2026-11-18",
       "sourceUrl": "https://blog.naver.com/jonges_/224481925280",
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {

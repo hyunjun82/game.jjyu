@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-09T04:08:26.774Z",
+  "updatedAt": "2026-12-11T09:37:15.690Z",
   "codes": [
+    {
+      "code": "STEAM",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/rlaals1510/224512367383",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
     {
       "code": "PROVE_UR_EPIC7",
       "reward": "",
@@ -14,7 +24,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224500249825",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -24,7 +34,7 @@
       "postedAt": "2026-12-05",
       "sourceUrl": "https://blog.naver.com/gametory_kr/224505005860",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "active"
     }
   ]

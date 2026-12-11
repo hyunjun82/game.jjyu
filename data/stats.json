@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T20:27:05.143Z",
+  "generatedAt": "2026-12-11T09:43:55.697Z",
   "today": "2026-12-11",
-  "todayNew": 13,
+  "todayNew": 59,
   "totals": {
-    "games": 495,
-    "codes": 7224,
-    "active": 1008,
-    "expired": 6216,
-    "withExpiry": 4159
+    "games": 497,
+    "codes": 7270,
+    "active": 1023,
+    "expired": 6247,
+    "withExpiry": 4191
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-11",
-      "count": 13
+      "count": 59
     }
   ],
   "expiringSoon": [
@@ -201,6 +201,12 @@
       "days": 2
     },
     {
+      "slug": "horde-war-avengers-summon",
+      "code": "3fgvswv8",
+      "expiry": "2026-12-13",
+      "days": 2
+    },
+    {
       "slug": "kingdom-go",
       "code": "NewSeason1",
       "expiry": "2026-12-13",
@@ -225,6 +231,12 @@
       "days": 2
     },
     {
+      "slug": "raising-souls",
+      "code": "SOUL-WAVE",
+      "expiry": "2026-12-13",
+      "days": 2
+    },
+    {
       "slug": "res",
       "code": "ESCAPE",
       "expiry": "2026-12-13",
@@ -233,6 +245,12 @@
     {
       "slug": "res",
       "code": "RESOREDDIT",
+      "expiry": "2026-12-13",
+      "days": 2
+    },
+    {
+      "slug": "seutelra-naicheu",
+      "code": "ILIIILI",
       "expiry": "2026-12-13",
       "days": 2
     },
@@ -297,6 +315,18 @@
       "days": 3
     },
     {
+      "slug": "ghost-hunter",
+      "code": "1212vnm",
+      "expiry": "2026-12-14",
+      "days": 3
+    },
+    {
+      "slug": "ghost-hunter",
+      "code": "1213jsd",
+      "expiry": "2026-12-14",
+      "days": 3
+    },
+    {
       "slug": "god-kkaebi",
       "code": "w7f574sa",
       "expiry": "2026-12-14",
@@ -337,36 +367,6 @@
       "code": "R2D6VX",
       "expiry": "2026-12-14",
       "days": 3
-    },
-    {
-      "slug": "age-of-empires-mobile",
-      "code": "500CELEBRATION",
-      "expiry": "2026-12-15",
-      "days": 4
-    },
-    {
-      "slug": "dokkaebiuisegye",
-      "code": "도깨비의마음",
-      "expiry": "2026-12-15",
-      "days": 4
-    },
-    {
-      "slug": "dragon-traveler",
-      "code": "SQKSJNJSHW",
-      "expiry": "2026-12-15",
-      "days": 4
-    },
-    {
-      "slug": "everytown",
-      "code": "SUMMERSALE2ND",
-      "expiry": "2026-12-15",
-      "days": 4
-    },
-    {
-      "slug": "ilraensia",
-      "code": "ELOPEN1201",
-      "expiry": "2026-12-15",
-      "days": 4
     }
   ],
   "topGames": [
@@ -381,19 +381,9 @@
       "total": 33
     },
     {
-      "slug": "sodeu-obeu-konbalraria",
-      "active": 22,
-      "total": 22
-    },
-    {
       "slug": "apex-girls",
       "active": 20,
       "total": 77
-    },
-    {
-      "slug": "changsulsa-kiugix",
-      "active": 19,
-      "total": 36
     },
     {
       "slug": "ilgop-gaeui-daejoe-grand-cross",
@@ -401,19 +391,24 @@
       "total": 19
     },
     {
+      "slug": "aniimo",
+      "active": 18,
+      "total": 20
+    },
+    {
       "slug": "raas",
       "active": 18,
       "total": 21
     },
     {
-      "slug": "aniimo",
-      "active": 16,
-      "total": 20
+      "slug": "changsulsa-kiugix",
+      "active": 17,
+      "total": 36
     },
     {
       "slug": "idle-berserker",
-      "active": 16,
-      "total": 62
+      "active": 17,
+      "total": 63
     },
     {
       "slug": "aseudal-yeondaegi-se-gaeui-seryeok",
@@ -446,19 +441,9 @@
       "total": 16
     },
     {
-      "slug": "three-kingdoms-senkiban",
-      "active": 12,
-      "total": 12
-    },
-    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
-    },
-    {
-      "slug": "kingshot",
-      "active": 11,
-      "total": 22
     },
     {
       "slug": "sabuk-ice-kingdom",
@@ -469,7 +454,22 @@
       "slug": "sijak-jeon-pildok",
       "active": 11,
       "total": 11
+    },
+    {
+      "slug": "temppalyongsa",
+      "active": 11,
+      "total": 11
+    },
+    {
+      "slug": "busy-savior",
+      "active": 10,
+      "total": 44
+    },
+    {
+      "slug": "eternal-chronicle",
+      "active": 10,
+      "total": 10
     }
   ],
-  "noImage": 126
+  "noImage": 128
 }

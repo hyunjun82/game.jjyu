@@ -8,125 +8,145 @@
   "sourceUrl": "https://game.naver.com/lounge/Aniimo/board/detail/8559342",
   "howTo": "",
   "postCount": 1,
-  "updatedAt": "2026-12-10T20:06:30.253Z",
+  "updatedAt": "2026-12-11T09:43:37.579Z",
   "codes": [
     {
       "code": "aniimoseason2",
       "reward": "",
-      "expiry": null,
+      "expiry": "2027-01-22",
       "postedAt": "2026-12-08",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
+      "code": "aniimazingfroyo",
+      "reward": "",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "firstSeen": "2026-10-21",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
       "code": "aniimowelcome",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
       "code": "aniimoopenworld",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
-      "status": "active"
-    },
-    {
-      "code": "anyoneaniimo",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
-      "status": "active"
-    },
-    {
-      "code": "aniimobonus",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
-      "status": "active"
-    },
-    {
-      "code": "twinewithaniimo",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
-      "status": "active"
-    },
-    {
-      "code": "aniimoidyll",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
       "code": "aniimotogether",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "aniimoparty",
+      "reward": "",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "aniimobonus",
+      "reward": "",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "aniimoidyll",
+      "reward": "",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
       "code": "aniimofreetoplay",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
-      "code": "aniimonow",
+      "code": "twinewithaniimo",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "anyoneaniimo",
+      "reward": "",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
       "code": "anythinganiimo",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
       "code": "anywhereaniimo",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
       "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "aniimonow",
+      "reward": "",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "firstSeen": "2026-10-13",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -137,6 +157,16 @@
       "sourceUrl": "https://blog.naver.com/thtate/224429765916",
       "firstSeen": "2026-10-08",
       "lastSeen": "2026-10-08",
+      "status": "active"
+    },
+    {
+      "code": "aniimolaunch2026",
+      "reward": "",
+      "expiry": "2027-01-22",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "firstSeen": "2026-10-03",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -160,26 +190,6 @@
       "status": "active"
     },
     {
-      "code": "aniimolaunch2026",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
-      "firstSeen": "2026-10-03",
-      "lastSeen": "2026-11-20",
-      "status": "active"
-    },
-    {
-      "code": "aniimazingfroyo",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
-      "firstSeen": "2026-10-21",
-      "lastSeen": "2026-11-20",
-      "status": "expired"
-    },
-    {
       "code": "ANIMO",
       "reward": "",
       "expiry": null,
@@ -197,16 +207,6 @@
       "sourceUrl": "https://blog.naver.com/meln_/224418663415",
       "firstSeen": "2026-10-14",
       "lastSeen": "2026-10-21",
-      "status": "expired"
-    },
-    {
-      "code": "aniimoparty",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-10-21",
-      "sourceUrl": "https://blog.naver.com/naakey/224449153534",
-      "firstSeen": "2026-10-13",
-      "lastSeen": "2026-11-20",
       "status": "expired"
     }
   ]

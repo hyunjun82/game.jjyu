@@ -5,8 +5,18 @@
   "image": "https://media.pocketgamer.com/artwork/na-34179-1710751368/zenless-zone-zero-ios-android-amplifying-cover.jpg",
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-09T03:54:22.708Z",
+  "updatedAt": "2026-12-11T09:22:35.715Z",
   "codes": [
+    {
+      "code": "3BRINGER1202",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-10",
+      "sourceUrl": "https://blog.naver.com/seungzin/224510945323",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
     {
       "code": "GJFN37PG2K",
       "reward": "",
@@ -14,7 +24,7 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -24,7 +34,7 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -34,7 +44,7 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -44,17 +54,37 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "SUNBRINGER",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-10",
+      "sourceUrl": "https://blog.naver.com/seungzin/224510945323",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
       "code": "HOLLOWRUN34",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-03",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224502081014",
+      "postedAt": "2026-12-10",
+      "sourceUrl": "https://blog.naver.com/seungzin/224510945323",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
+    {
+      "code": "HOLLOWRUN33",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-10",
+      "sourceUrl": "https://blog.naver.com/seungzin/224510945323",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-12-11",
       "status": "active"
     },
     {
@@ -64,18 +94,8 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
       "firstSeen": "2026-08-31",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "active"
-    },
-    {
-      "code": "SUNBRINGER",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/riwen/224491377917",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
     },
     {
       "code": "폴리크롬",
@@ -84,7 +104,7 @@
       "postedAt": "2026-11-25",
       "sourceUrl": "https://blog.naver.com/riwen/224491377917",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -94,7 +114,7 @@
       "postedAt": "2026-11-20",
       "sourceUrl": "https://blog.naver.com/noorimer/224485333987",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -104,7 +124,7 @@
       "postedAt": "2026-11-21",
       "sourceUrl": "https://blog.naver.com/leejt6614/224485496608",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -124,7 +144,7 @@
       "postedAt": "2026-11-18",
       "sourceUrl": "https://blog.naver.com/benefitq/224479948294",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -134,7 +154,7 @@
       "postedAt": "2026-11-18",
       "sourceUrl": "https://blog.naver.com/benefitq/224479948294",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -158,23 +178,13 @@
       "status": "expired"
     },
     {
-      "code": "HOLLOWRUN33",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-18",
-      "sourceUrl": "https://blog.naver.com/benefitq/224479948294",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-09",
-      "status": "expired"
-    },
-    {
       "code": "JRNY2SKY",
       "reward": "",
       "expiry": "2026-10-11",
       "postedAt": "2026-11-25",
       "sourceUrl": "https://blog.naver.com/riwen/224491377917",
       "firstSeen": "2026-10-10",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -224,7 +234,7 @@
       "postedAt": "2026-11-18",
       "sourceUrl": "https://blog.naver.com/benefitq/224479948294",
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -234,7 +244,7 @@
       "postedAt": "2026-11-25",
       "sourceUrl": "https://blog.naver.com/riwen/224491377917",
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -244,17 +254,7 @@
       "postedAt": "2026-11-25",
       "sourceUrl": "https://blog.naver.com/riwen/224491377917",
       "firstSeen": "2026-09-22",
-      "lastSeen": "2026-12-05",
-      "status": "expired"
-    },
-    {
-      "code": "ZZZ2YEAR",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-25",
-      "sourceUrl": "https://blog.naver.com/riwen/224491377917",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
@@ -264,7 +264,17 @@
       "postedAt": "2026-11-25",
       "sourceUrl": "https://blog.naver.com/riwen/224491377917",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-11",
+      "status": "expired"
+    },
+    {
+      "code": "ZZZ2YEAR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-25",
+      "sourceUrl": "https://blog.naver.com/riwen/224491377917",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-11",
       "status": "expired"
     },
     {
