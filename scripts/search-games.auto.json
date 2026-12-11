@@ -1,18 +1,18 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-10T20:00:21.220Z",
+  "generatedAt": "2026-12-11T10:02:29.539Z",
   "games": [
+    {
+      "slug": "king-challenge",
+      "loungeId": "KingChallenge",
+      "titleKo": "킹챌린지",
+      "titleEn": "King Challenge"
+    },
     {
       "slug": "gundeulji-maso",
       "loungeId": "GundeuljiMaso",
       "titleKo": "건들지 마소",
       "titleEn": "Gundeulji Maso"
-    },
-    {
-      "slug": "ice-run",
-      "loungeId": "Ice_Run",
-      "titleKo": "다함께 돔황챠",
-      "titleEn": "Ice Run"
     },
     {
       "slug": "cheonma",
@@ -57,10 +57,16 @@
       "titleEn": "Tales Runner Rpg"
     },
     {
-      "slug": "stylight",
-      "loungeId": "stylight",
-      "titleKo": "스타일라잇",
-      "titleEn": "Stylight"
+      "slug": "bang-bang",
+      "loungeId": "BangBang",
+      "titleKo": "빵야빵야",
+      "titleEn": "Bang Bang"
+    },
+    {
+      "slug": "shinchan",
+      "loungeId": "shinchan",
+      "titleKo": "짱구는 못말려:GO",
+      "titleEn": "Shinchan"
     },
     {
       "slug": "oops-tomb-raid",
@@ -99,22 +105,28 @@
       "titleEn": "Echocalypse Scarlet Covenant"
     },
     {
-      "slug": "lucifer-idle",
-      "loungeId": "Lucifer_Idle",
-      "titleKo": "루시퍼 키우기",
-      "titleEn": "Lucifer Idle"
-    },
-    {
       "slug": "idle-king",
       "loungeId": "IdleKing",
       "titleKo": "킹방치: 빵지의 제왕",
       "titleEn": "Idle King"
     },
     {
-      "slug": "immortal-rising2",
-      "loungeId": "Immortal_Rising2",
-      "titleKo": "임모탈 키우기 2",
-      "titleEn": "Immortal Rising2"
+      "slug": "jingyeok",
+      "loungeId": "Jingyeok",
+      "titleKo": "군주의 전쟁: 진격",
+      "titleEn": "Jingyeok"
+    },
+    {
+      "slug": "j-jalltoon-rumble-with-animalfriends",
+      "loungeId": "JJalltoonRumble_with_animalfriends",
+      "titleKo": "짤툰대난투 with. 짐승친구들",
+      "titleEn": "J Jalltoon Rumble With Animalfriends"
+    },
+    {
+      "slug": "k-zombie-saga-idle-game",
+      "loungeId": "K_Zombie_Saga_Idle_Game",
+      "titleKo": "조선 좀비전",
+      "titleEn": "K Zombie Saga Idle Game"
     },
     {
       "slug": "kungfuchaos",
@@ -123,28 +135,16 @@
       "titleEn": "Kungfuchaos"
     },
     {
-      "slug": "ordinaryday",
-      "loungeId": "ordinaryday",
-      "titleKo": "평범한날 : 청하구 편",
-      "titleEn": "Ordinaryday"
+      "slug": "langrisser-sea-of-sword",
+      "loungeId": "Langrisser_Sea_of_Sword",
+      "titleKo": "랑그릿사: 검의 바다",
+      "titleEn": "Langrisser Sea Of Sword"
     },
     {
-      "slug": "immortal-soul",
-      "loungeId": "Immortal_Soul",
-      "titleKo": "이모탈 소울",
-      "titleEn": "Immortal Soul"
-    },
-    {
-      "slug": "passion-rpg",
-      "loungeId": "PassionRPG",
-      "titleKo": "열정RPG",
-      "titleEn": "Passion Rpg"
-    },
-    {
-      "slug": "path-of-rising",
-      "loungeId": "Path_Of_Rising",
-      "titleKo": "패스 오브 라이징",
-      "titleEn": "Path Of Rising"
+      "slug": "last-cloudia",
+      "loungeId": "Last_Cloudia",
+      "titleKo": "라스트 클라우디아",
+      "titleEn": "Last Cloudia"
     },
     {
       "slug": "play-together",
@@ -157,12 +157,6 @@
       "loungeId": "Pmang_new_matgo",
       "titleKo": "피망 뉴맞고",
       "titleEn": "Pmang New Matgo"
-    },
-    {
-      "slug": "promisekr",
-      "loungeId": "promisekr",
-      "titleKo": "궁과 약속",
-      "titleEn": "Promisekr"
     },
     {
       "slug": "redmythnezha",
@@ -195,6 +189,48 @@
       "titleEn": "Samgukji_Kingdom"
     },
     {
+      "slug": "san-hae-kyeong-sinsu-ui-jeonseol",
+      "loungeId": "SanHaeKyeong_Sinsu_ui_Jeonseol",
+      "titleKo": "신수의 전설",
+      "titleEn": "San Hae Kyeong Sinsu Ui Jeonseol"
+    },
+    {
+      "slug": "seollaesamguk",
+      "loungeId": "seollaesamguk",
+      "titleKo": "설레 삼국:미인계",
+      "titleEn": "Seollaesamguk"
+    },
+    {
+      "slug": "seondo-m",
+      "loungeId": "Seondo_M",
+      "titleKo": "선도M : 선마결전",
+      "titleEn": "Seondo M"
+    },
+    {
+      "slug": "seraphim-saga",
+      "loungeId": "Seraphim_Saga",
+      "titleKo": "세라핌 사가: 날개소녀 키우기",
+      "titleEn": "Seraphim Saga"
+    },
+    {
+      "slug": "shoot-shoot",
+      "loungeId": "ShootShoot",
+      "titleKo": "마녀 슈슈슉 - 1000 뽑기 증정",
+      "titleEn": "Shoot Shoot"
+    },
+    {
+      "slug": "silver-and-blood",
+      "loungeId": "Silver_And_Blood",
+      "titleKo": "실버 앤 블러드",
+      "titleEn": "Silver And Blood"
+    },
+    {
+      "slug": "skull-defense",
+      "loungeId": "Skull_Defense",
+      "titleKo": "스컬디펜스",
+      "titleEn": "Skull Defense"
+    },
+    {
       "slug": "star-of-the-overlord",
       "loungeId": "Star_of_the_Overlord",
       "titleKo": "패왕의별M",
@@ -205,12 +241,6 @@
       "loungeId": "StoneThreeKingdoms",
       "titleKo": "석기삼국: 타임리프 삼국지",
       "titleEn": "Stone Three Kingdoms"
-    },
-    {
-      "slug": "undergroundz",
-      "loungeId": "undergroundz",
-      "titleKo": "이번역은 좀비입니다",
-      "titleEn": "Undergroundz"
     },
     {
       "slug": "wtbk",

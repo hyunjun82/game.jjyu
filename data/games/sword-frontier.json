@@ -2,14 +2,23 @@
   "slug": "sword-frontier",
   "titleEn": "Sword & Frontier",
   "titleKo": "소드 앤 프론티아",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMjVfMTMx/MDAxNzk1NjA2NTEzNDg3.E5f2PNeS6wQpJUrCS8vtJ1eHjkz6PiY1fBiFbTz-xvwg.9KD8Fa3CbXmKqi8XTJceT6JnaeGN5keKUWWEezzSC5og.PNG/V5_thank.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTFfMTE3/MDAxNzk2OTgyNTk5ODAz.a6zjUCWmqjWY7AljcRlF-nTFhyoez-XfWjMEI43xLjkg.VcyL1ty--Cuop7BceeFZeqTOkmswQqYgmUKpS43BpEog.JPEG/100days.jpg",
   "source": "naver-lounge",
   "loungeId": "Sword_Frontier",
-  "sourceUrl": "https://game.naver.com/lounge/Sword_Frontier/board/detail/8510470",
+  "sourceUrl": "https://game.naver.com/lounge/Sword_Frontier/board/detail/8573786",
   "howTo": "",
-  "postCount": 2340,
-  "updatedAt": "2026-12-11T09:38:38.871Z",
+  "postCount": 2341,
+  "updatedAt": "2026-12-11T10:03:06.332Z",
   "codes": [
+    {
+      "code": "SF100DAYS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "status": "active"
+    },
     {
       "code": "Halloween26",
       "reward": "",
