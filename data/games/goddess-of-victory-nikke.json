@@ -5,8 +5,48 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-11T09:22:17.343Z",
+  "updatedAt": "2026-12-12T03:44:40.395Z",
   "codes": [
+    {
+      "code": "COMMANDERLOVETRIAL",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
+    {
+      "code": "PROTECTARKSTAR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
+    {
+      "code": "CHEERFORANIS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
+    {
+      "code": "ENCOUNTERONCEMORE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
     {
       "code": "TOMONICHIJOUE",
       "reward": "",
@@ -44,7 +84,7 @@
       "postedAt": "2026-11-20",
       "sourceUrl": "https://blog.naver.com/gigimungu/224485009031",
       "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -145,46 +185,6 @@
       "sourceUrl": "https://blog.naver.com/nwogbuksgjdgpc/224433669765",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-10-07",
-      "status": "expired"
-    },
-    {
-      "code": "COMMANDERLOVETRIAL",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-08-31",
-      "sourceUrl": "https://blog.naver.com/view_game/224396282221",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-09-30",
-      "status": "expired"
-    },
-    {
-      "code": "PROTECTARKSTAR",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-08-31",
-      "sourceUrl": "https://blog.naver.com/view_game/224396282221",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-09-30",
-      "status": "expired"
-    },
-    {
-      "code": "CHEERFORANIS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-08-31",
-      "sourceUrl": "https://blog.naver.com/view_game/224396282221",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-09-30",
-      "status": "expired"
-    },
-    {
-      "code": "ENCOUNTERONCEMORE",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-08-31",
-      "sourceUrl": "https://blog.naver.com/view_game/224396282221",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-09-30",
       "status": "expired"
     },
     {

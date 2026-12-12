@@ -2,21 +2,30 @@
   "slug": "wildgirls-rebirth",
   "titleEn": "wildgirls_rebirth",
   "titleKo": "야생소녀: 리버스",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTBfMjA3/MDAxNzk2ODc2NDk4OTQ1.NjSn5fLJvb0zkGfRjIjm-hoNQ9mvJi5NKV2UyBHDfZIg.UAQdn4Qw1tVvhqmJxDWMdZWFEmekVt7rpfeHdM9uCtUg.PNG/%EC%9D%B4%EB%B2%A4%ED%8A%B8_%EC%8D%B8%EB%84%A4%EC%9D%BC.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTFfMTc0/MDAxNzk2OTcyMTc4MDU2.qMvemsjMzKF1BEeT22HgfN8V20x1a-bPtSrlIn5CwmMg.oNA22k5jhgufjAHp2e45VyBgTqQsPLzRtjgOq-T94l0g.PNG/%EC%9D%B4%EB%B2%A4%ED%8A%B8_%EC%8D%B8%EB%84%A4%EC%9D%BC.png",
   "source": "naver-lounge",
   "loungeId": "wildgirls_rebirth",
-  "sourceUrl": "https://game.naver.com/lounge/wildgirls_rebirth/board/detail/8567644",
-  "howTo": "- 쿠폰 등록 방법 : ㄴ [메뉴 > 설정 > 계정정보 > 쿠폰] 메뉴에서 쿠폰번호를 입력 ㄴ 게임 내 채팅창에 '/coupon 쿠폰번호' 입력 - 쿠폰 사용 기한 : 2026년 12월 23일(수) 23:59까지 ※ 쿠폰을 등록하시면 우편함으로 보상이 도착해요.",
-  "postCount": 6,
-  "updatedAt": "2026-12-11T10:06:53.766Z",
+  "sourceUrl": "https://game.naver.com/lounge/wildgirls_rebirth/board/detail/8576004",
+  "howTo": "- 쿠폰 등록 방법 : ㄴ [메뉴 > 설정 > 계정정보 > 쿠폰] 메뉴에서 쿠폰번호를 입력 ㄴ 게임 내 채팅창에 '/coupon 쿠폰번호' 입력 - 쿠폰 사용 기한 : 2026년 12월 19일(토) 23:59까지 ※ 쿠폰을 등록하시면 우편함으로 보상이 도착해요.",
+  "postCount": 7,
+  "updatedAt": "2026-12-12T03:42:19.632Z",
   "codes": [
+    {
+      "code": "SURPRISE1212",
+      "reward": "",
+      "expiry": "2026-12-19",
+      "postedAt": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
     {
       "code": "WG1MONTH",
       "reward": "",
       "expiry": "2026-12-23",
       "postedAt": "2026-12-10",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-12-16",
       "postedAt": "2026-11-18",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-11-26",
       "postedAt": "2026-11-19",
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": "2026-11-18",
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": "2026-11-18",
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-10-24",
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     }
   ]

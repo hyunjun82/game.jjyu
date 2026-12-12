@@ -2,21 +2,30 @@
   "slug": "great-sword-idle",
   "titleEn": "GreatSwordIdle",
   "titleKo": "대검키우기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEwMTZfMTQ5/MDAxNzkyMTI2MTg5NDUx.csFfXXg8yH3xLpA7xiElFbJk9c3ogWlZssFHjjOhukYg.fRclAcdLLGtvWM3ztvrs_nSM8bA1-qXqx4DlnK0cODsg.JPEG/%EB%9D%BC%EC%9A%B4%EC%A7%80_%ED%97%A4%EB%8D%94%28%EC%BF%A0%ED%8F%B0%EC%BD%94%EB%93%9C%29.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTFfMjA1/MDAxNzk2OTY2NDY1NDIz.SNQ48XX628GvfmYJnxuvJd2o66BvXqHto66BJ9pLXDIg.s4bzIaDxscAZbVYAMYZOULeRrapS33bJF9nGaK9MSSYg.JPEG/Playstore_GS_IMG_Screenshot_V6_1920x1080_KR.jpg",
   "source": "naver-lounge",
   "loungeId": "GreatSwordIdle",
-  "sourceUrl": "https://game.naver.com/lounge/GreatSwordIdle/board/detail/8354937",
-  "howTo": "화면 하단 채팅창 클릭 쿠폰명 입력 띄어쓰기 없이 대문자 입력",
-  "postCount": 3,
-  "updatedAt": "2026-12-11T10:06:44.300Z",
+  "sourceUrl": "https://game.naver.com/lounge/GreatSwordIdle/board/detail/8576189",
+  "howTo": "구글 플레이 (Google Play) 인게임 우측 상단 설정(톱니바퀴) 클릭 계정 > 우편ID > 쿠폰 사용하기 띄어쓰기 없이 대문자 입력 앱스토어 (App Store)",
+  "postCount": 4,
+  "updatedAt": "2026-12-12T03:42:09.905Z",
   "codes": [
+    {
+      "code": "GREATSWORD100",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
     {
       "code": "ONESTORESWORD",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-10-23",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-10-23",
       "firstSeen": "2026-10-23",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-10-16",
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-10-16",
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-10-16",
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "expired"
     }
   ]

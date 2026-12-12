@@ -2,21 +2,39 @@
   "slug": "dragon-w",
   "titleEn": "DragonW",
   "titleKo": "드래곤W: 금기의 마법",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDdfNjQg/MDAxNzk2NjU1MTM2MjI3.yPsQS-0uCxaFPKc1n_tbS1z1PrdUPkPIh7JsPeYQi4Qg.RzTC-Nk1DTenpmKXWtthjkJhoWX5hSMCrzUSVeF5HB0g.JPEG/%EC%BF%A0%ED%8F%B0%EC%BD%94%EB%93%9C_(800_X_150).jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTFfMjA4/MDAxNzk2OTg0NzQwNzc3.sUoU5PBJ3Yefw7aTGyRNKfBkIYl7ojiTBQln_NhyndEg.P10i4qsT1Ya8HmD86Co-55-njb_ffbn87DkrZQE5Ccwg.JPEG/%EC%BF%A0%ED%8F%B0%EC%BD%94%EB%93%9C_(800_X_150).jpg",
   "source": "naver-lounge",
   "loungeId": "DragonW",
-  "sourceUrl": "https://game.naver.com/lounge/DragonW/board/detail/8567133",
+  "sourceUrl": "https://game.naver.com/lounge/DragonW/board/detail/8576360",
   "howTo": "- 메인 화면 좌측 상단 [혜택] - [교환코드] - [쿠폰 입력] - 쿠폰은 13레벨 이후에 사용 가능하며, 사용 후 게임 내 우편으로 지급됩니다. (캐릭터당 1회 사용 가능)",
-  "postCount": 3,
-  "updatedAt": "2026-12-11T10:08:03.199Z",
+  "postCount": 5,
+  "updatedAt": "2026-12-12T03:43:29.712Z",
   "codes": [
+    {
+      "code": "R5W3N8M",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-12",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
+    {
+      "code": "K7S2G9P",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-11",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
     {
       "code": "B5N3V7O",
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-10",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
@@ -25,7 +43,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-09",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
@@ -34,7 +52,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-08",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     }
   ]

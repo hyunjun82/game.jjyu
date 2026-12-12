@@ -5,36 +5,36 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-11T09:37:40.497Z",
+  "updatedAt": "2026-12-12T03:59:06.914Z",
   "codes": [
-    {
-      "code": "2612SKDKEHED",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/game-changgo/224512155573",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
-      "status": "active"
-    },
     {
       "code": "OEDSAW1208QDE",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/game-changgo/224512155573",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/gamerworld/224512431489",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
+    {
+      "code": "2612SKDKEHED",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/gamerworld/224512431489",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
       "code": "TH261205WFDED",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-11",
+      "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/skdud9360/224512666286",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
@@ -44,7 +44,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
     }
   ]
