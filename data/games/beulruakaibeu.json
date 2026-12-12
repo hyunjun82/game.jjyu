@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-12T06:13:13.842Z",
+  "updatedAt": "2026-12-12T22:10:46.143Z",
   "codes": [
     {
       "code": "KTOWN4U",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-12",
+      "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224513441108",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "active"
     },
     {
@@ -51,30 +51,30 @@
       "code": "5YEARSWITHSENSEI",
       "reward": "",
       "expiry": "2026-11-17",
-      "postedAt": "2026-12-12",
+      "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224513441108",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
       "code": "HANAWOTADOTTE",
       "reward": "",
       "expiry": "2026-11-24",
-      "postedAt": "2026-12-12",
+      "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224513441108",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
       "code": "MAGICALPUMPKIN",
       "reward": "",
       "expiry": "2026-11-15",
-      "postedAt": "2026-12-12",
+      "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224513441108",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -84,7 +84,7 @@
       "postedAt": "2026-11-17",
       "sourceUrl": "https://blog.naver.com/gamedawoom/224479263778",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-11-18",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     }
   ]

@@ -1,0 +1,41 @@
+{
+  "slug": "myeongjo-4-0",
+  "titleEn": "myeongjo-4-0",
+  "titleKo": "명조 4.0",
+  "image": null,
+  "source": "naver-search",
+  "howTo": "",
+  "updatedAt": "2026-12-12T22:17:45.696Z",
+  "codes": [
+    {
+      "code": "NEWFEDERATION",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "status": "active"
+    },
+    {
+      "code": "CHAPTEROFTHEYEAR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "status": "active"
+    },
+    {
+      "code": "MECHREADY",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "status": "active"
+    }
+  ]
+}
