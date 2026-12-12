@@ -2,21 +2,30 @@
   "slug": "ballistic-hero",
   "titleEn": "Ballistic_Hero",
   "titleKo": "각도와 바람의 전쟁",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjYg/MDAxNzk2Mzc0MTQ1ODg3.ZprgJwhlsELjAVo2oBaDuDbuza9WejzL03D5kUJBgOwg.dQPoCNNvvhbX1d-knhjzgKG3-lsN8eVSzb4_nkxXufcg.PNG/4e456de0-98ee-4409-bf9b-332bdaeaa97f.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTQw/MDAxNzk2Mzc0MjAzMjQ4.5ujLIcna2VR2ImPeVh1NVbsfPHIuaP70h12rjOb_3Egg.tXv_6-JZVBRlj1Y884do-KW7rC6ahJngISg4C85cjh0g.PNG/78094dcb-36df-4be2-ae6c-ef327372e1d9.png",
   "source": "naver-lounge",
   "loungeId": "Ballistic_Hero",
-  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8560712",
+  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8577367",
   "howTo": "",
-  "postCount": 11,
-  "updatedAt": "2026-12-12T06:26:49.764Z",
+  "postCount": 12,
+  "updatedAt": "2026-12-12T19:13:16.276Z",
   "codes": [
+    {
+      "code": "ENDYEAR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "status": "active"
+    },
     {
       "code": "WINTERBH",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-08",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-05",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "active"
     },
     {
@@ -34,8 +43,8 @@
       "expiry": null,
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-12",
-      "status": "active"
+      "lastSeen": "2026-12-13",
+      "status": "expired"
     },
     {
       "code": "BLACKFRIDAY11",
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-11-06",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -79,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -88,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -97,7 +106,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -106,7 +115,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {
@@ -115,7 +124,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-12",
+      "lastSeen": "2026-12-13",
       "status": "expired"
     }
   ]
