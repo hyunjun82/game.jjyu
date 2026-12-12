@@ -609,6 +609,19 @@
       "titleKo": "리니지2 레볼루션",
       "titleEn": "riniji2-rebolrusyeon",
       "found": "2026-12-11"
+    },
+    {
+      "slug": "myeongjo-4-0",
+      "titleKo": "명조 4.0",
+      "titleEn": "myeongjo-4-0",
+      "found": "2026-12-12"
+    },
+    {
+      "slug": "sword-king-idle",
+      "titleKo": "왕검키우기",
+      "titleEn": "Sword_King_Idle",
+      "loungeId": "Sword_King_Idle",
+      "found": "2026-12-12"
     }
   ],
   "rejected": [

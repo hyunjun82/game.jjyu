@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-12T03:57:18.445Z",
+  "updatedAt": "2026-12-12T06:18:52.921Z",
   "codes": [
+    {
+      "code": "ROKTHX2026",
+      "reward": "",
+      "expiry": "2026-12-27",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224513437689",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-12-12",
+      "status": "active"
+    },
     {
       "code": "ROKHALLOW1",
       "reward": "",
@@ -15,16 +25,6 @@
       "sourceUrl": "https://blog.naver.com/jinjioni/224480617410",
       "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-12",
-      "status": "expired"
-    },
-    {
-      "code": "ROKTHX2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-27",
-      "sourceUrl": "https://blog.naver.com/laakaaa/224494606002",
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-05",
       "status": "expired"
     }
   ]

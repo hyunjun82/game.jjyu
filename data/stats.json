@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T03:59:23.131Z",
+  "generatedAt": "2026-12-12T06:27:55.695Z",
   "today": "2026-12-12",
-  "todayNew": 30,
+  "todayNew": 40,
   "totals": {
     "games": 497,
-    "codes": 7303,
-    "active": 1038,
-    "expired": 6265,
-    "withExpiry": 4212
+    "codes": 7313,
+    "active": 1049,
+    "expired": 6264,
+    "withExpiry": 4216
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-12",
-      "count": 30
+      "count": 40
     }
   ],
   "expiringSoon": [
@@ -231,6 +231,12 @@
       "days": 1
     },
     {
+      "slug": "yutyubeu-peurimieom",
+      "code": "WKS2E",
+      "expiry": "2026-12-13",
+      "days": 1
+    },
+    {
       "slug": "arcaine",
       "code": "GAEBALJA1210",
       "expiry": "2026-12-14",
@@ -359,12 +365,6 @@
     {
       "slug": "immortal-adventure",
       "code": "orchid1214",
-      "expiry": "2026-12-15",
-      "days": 3
-    },
-    {
-      "slug": "maple-idle",
-      "code": "2026AWARD",
       "expiry": "2026-12-15",
       "days": 3
     }

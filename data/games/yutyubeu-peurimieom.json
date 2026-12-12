@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-11T09:37:01.587Z",
+  "updatedAt": "2026-12-12T06:20:09.902Z",
   "codes": [
     {
-      "code": "HQJNV",
+      "code": "WKS2E",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/playmyworld/224500307570",
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-11",
+      "expiry": "2026-12-13",
+      "postedAt": "2026-12-09",
+      "sourceUrl": "https://blog.naver.com/travel_quokka/224510510145",
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-12",
       "status": "active"
     },
     {
@@ -24,8 +24,18 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/hyeju1226/224507158884",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-11",
+      "lastSeen": "2026-12-12",
       "status": "active"
+    },
+    {
+      "code": "HQJNV",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-01",
+      "sourceUrl": "https://blog.naver.com/playmyworld/224500307570",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-11",
+      "status": "expired"
     },
     {
       "code": "LM8PY",
