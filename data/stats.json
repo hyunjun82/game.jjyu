@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T22:24:38.021Z",
+  "generatedAt": "2026-12-13T08:37:10.262Z",
   "today": "2026-12-13",
-  "todayNew": 11,
+  "todayNew": 19,
   "totals": {
     "games": 500,
-    "codes": 7324,
-    "active": 1011,
+    "codes": 7332,
+    "active": 1019,
     "expired": 6313,
-    "withExpiry": 4217
+    "withExpiry": 4219
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-13",
-      "count": 11
+      "count": 19
     }
   ],
   "expiringSoon": [
@@ -274,6 +274,12 @@
     },
     {
       "slug": "top-heroes",
+      "code": "GB9431E91DB",
+      "expiry": "2026-12-14",
+      "days": 1
+    },
+    {
+      "slug": "top-heroes",
       "code": "GB0F3FE858F",
       "expiry": "2026-12-14",
       "days": 1
@@ -359,12 +365,6 @@
     {
       "slug": "top-heroes",
       "code": "GB8A376E536",
-      "expiry": "2026-12-15",
-      "days": 2
-    },
-    {
-      "slug": "what-the-bug",
-      "code": "RG59F2",
       "expiry": "2026-12-15",
       "days": 2
     }
@@ -461,14 +461,14 @@
       "total": 11
     },
     {
+      "slug": "busy-savior",
+      "active": 10,
+      "total": 45
+    },
+    {
       "slug": "dungeon-hunter6-awakening",
       "active": 10,
       "total": 53
-    },
-    {
-      "slug": "eternal-chronicle",
-      "active": 10,
-      "total": 10
     }
   ],
   "noImage": 131

@@ -5,11 +5,29 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMThfMjg4/MDAxNzk0OTY3MDM4MTI4.tuUV3i94exdS-IAnxuxW_ymJnMbFnPWLlrzKE6Kmqs0g.kd_31qYQFXsr0TKXoBnCh8nTxe6S4jHF4kfXc0K3wVEg.PNG/2.png",
   "source": "naver-lounge",
   "loungeId": "Kkoma_Dokkaebi",
-  "sourceUrl": "https://game.naver.com/lounge/Kkoma_Dokkaebi/board/detail/8571817",
-  "howTo": "게임 안 [설정] → [쿠폰 입력] → 코드 입력 → 우편함에서 받기 ━━━━━━━━━━━━━━━ ⚔️ 오늘(5일차) 새로 열린 것 ━━━━━━━━━━━━━━━ · 요괴 토벌 (패거리 가입 시)",
-  "postCount": 4,
-  "updatedAt": "2026-12-12T22:24:04.677Z",
+  "sourceUrl": "https://game.naver.com/lounge/Kkoma_Dokkaebi/board/detail/8579007",
+  "howTo": "━━━━━━━━━━━━━━━ 게임 안 [설정] → [쿠폰 입력] → 코드 입력 → 보상은 우편함으로 와요! · 계정당 1번씩 쓸 수 있어요. · 모든 서버에서 쓸 수 있어요. · 대문자·소문자를 정확히 입력해 주세요.",
+  "postCount": 5,
+  "updatedAt": "2026-12-13T08:15:10.978Z",
   "codes": [
+    {
+      "code": "HAPPYKKOMA",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "status": "active"
+    },
+    {
+      "code": "LUCKY1214",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-13",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-13",
+      "status": "active"
+    },
     {
       "code": "GOLDENCLOUD",
       "reward": "",
