@@ -5,14 +5,74 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-14T00:21:29.698Z",
+  "updatedAt": "2026-12-14T08:00:18.643Z",
   "codes": [
     {
-      "code": "SILVERPALACE1214",
+      "code": "SP1214",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/da-mo-a-/224515755127",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "SP777",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/da-mo-a-/224515755127",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "SP888",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/da-mo-a-/224515755127",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "JPOOH",
       "reward": "",
       "expiry": "2026-12-21",
       "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/irumi-/224515161883",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "SILVERPALACESPB",
+      "reward": "",
+      "expiry": "2026-12-21",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "SILVERGIFT",
+      "reward": "",
+      "expiry": "2026-12-21",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "SILVERPALACE1214",
+      "reward": "",
+      "expiry": "2027-01-04",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/kjg3635/224515518272",
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-14",
       "status": "active"

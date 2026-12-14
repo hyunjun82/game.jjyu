@@ -8,13 +8,22 @@
   "sourceUrl": "https://game.naver.com/lounge/Soul_Hunter_Idle/board/detail/8546742",
   "howTo": "1. AOS의 경우,",
   "postCount": 45,
-  "updatedAt": "2026-12-14T00:10:05.942Z",
+  "updatedAt": "2026-12-14T08:13:40.702Z",
   "codes": [
+    {
+      "code": "oneyear03",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
     {
       "code": "oneyear02",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-03",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-02-06",
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-14",
       "status": "active"

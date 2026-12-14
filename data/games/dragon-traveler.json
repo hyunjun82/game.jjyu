@@ -2,13 +2,13 @@
   "slug": "dragon-traveler",
   "titleEn": "Dragon Traveler",
   "titleKo": "그놈은 드래곤",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjA2MTJfMTg1/MDAxNzgxMjM0MjcxODUz.4dbOlDOC-f9nVnTRHuyNyDssYyaZ5IwqVnugx4kIm_gg.P1PG42OeL64P0Gsgar4vElDuXIjcaUNNYlLbafM-mkIg.PNG/2_%EB%8C%80%ED%91%9C_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfOCAg/MDAxNzk2Njk0OTYxNjY4.dEWqOOzDfAtR5Jw_as0lyVVbgoCPZGw0NMunagdCBdcg.6N1n6tEQpGH6pc1b2AxNWLWYcED0RD1fF7SW6pRA7HEg.PNG/2_%EB%8C%80%ED%91%9C_%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8_%EC%95%88%EB%82%B4.png",
   "source": "naver-lounge",
   "loungeId": "Dragon_Traveler",
   "sourceUrl": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8576525",
   "howTo": "",
   "postCount": 72,
-  "updatedAt": "2026-12-14T00:13:48.447Z",
+  "updatedAt": "2026-12-14T08:16:39.840Z",
   "codes": [
     {
       "code": "Tohka",
@@ -812,6 +812,24 @@
       "status": "expired"
     },
     {
+      "code": "888GIFT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-01-18",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "status": "expired"
+    },
+    {
+      "code": "666GIFT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-01-18",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2026-12-14",
+      "status": "expired"
+    },
+    {
       "code": "DHZSPLMXS",
       "reward": "",
       "expiry": "2026-10-06",
@@ -830,24 +848,6 @@
       "status": "expired"
     },
     {
-      "code": "888GIFT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-01-18",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
-      "code": "666GIFT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-01-18",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-11-30",
-      "status": "expired"
-    },
-    {
       "code": "Gabriele111",
       "reward": "",
       "expiry": null,
@@ -863,15 +863,6 @@
       "postedAt": "2026-07-13",
       "firstSeen": "2026-09-28",
       "lastSeen": "2026-10-21",
-      "status": "expired"
-    },
-    {
-      "code": "GOGOAL2026",
-      "reward": "",
-      "expiry": "2026-08-01",
-      "postedAt": "2026-06-12",
-      "firstSeen": "2026-09-27",
-      "lastSeen": "2026-12-14",
       "status": "expired"
     },
     {
@@ -897,6 +888,15 @@
       "reward": "",
       "expiry": "2026-05-07",
       "postedAt": "2026-05-01",
+      "firstSeen": "2026-09-27",
+      "lastSeen": "2026-12-14",
+      "status": "expired"
+    },
+    {
+      "code": "GOGOAL2026",
+      "reward": "",
+      "expiry": "2026-08-01",
+      "postedAt": "2026-06-12",
       "firstSeen": "2026-09-27",
       "lastSeen": "2026-12-14",
       "status": "expired"

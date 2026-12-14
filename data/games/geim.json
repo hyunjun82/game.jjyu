@@ -5,26 +5,26 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-09T04:04:17.315Z",
+  "updatedAt": "2026-12-14T08:07:08.759Z",
   "codes": [
     {
-      "code": "DRAGONGIRL",
+      "code": "2026_YEAR3ND",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-06",
-      "sourceUrl": "https://blog.naver.com/rjdlrose/224505882920",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-09",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
-      "code": "NTENENE",
+      "code": "2026길드대항전1031",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-06",
-      "sourceUrl": "https://blog.naver.com/rjdlrose/224505882920",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-09",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
@@ -66,6 +66,26 @@
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-14",
       "status": "active"
+    },
+    {
+      "code": "DRAGONGIRL",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/rjdlrose/224505882920",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
+    },
+    {
+      "code": "NTENENE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/rjdlrose/224505882920",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
     },
     {
       "code": "LUCKYFIGHTER",

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-14T00:36:36.871Z",
+  "generatedAt": "2026-12-14T08:19:07.401Z",
   "today": "2026-12-14",
-  "todayNew": 5,
+  "todayNew": 77,
   "totals": {
-    "games": 500,
-    "codes": 7337,
-    "active": 995,
-    "expired": 6342,
-    "withExpiry": 4224
+    "games": 505,
+    "codes": 7409,
+    "active": 1065,
+    "expired": 6344,
+    "withExpiry": 4272
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-14",
-      "count": 5
+      "count": 77
     }
   ],
   "expiringSoon": [
@@ -195,6 +195,12 @@
       "days": 1
     },
     {
+      "slug": "geim",
+      "code": "2026길드대항전1031",
+      "expiry": "2026-12-15",
+      "days": 1
+    },
+    {
       "slug": "ilraensia",
       "code": "ELOPEN1201",
       "expiry": "2026-12-15",
@@ -256,6 +262,12 @@
     },
     {
       "slug": "top-heroes",
+      "code": "GB8769526C",
+      "expiry": "2026-12-15",
+      "days": 1
+    },
+    {
+      "slug": "top-heroes",
       "code": "GB8A376E536",
       "expiry": "2026-12-15",
       "days": 1
@@ -287,6 +299,12 @@
     {
       "slug": "f4-u",
       "code": "THANKS123F4UGIFT",
+      "expiry": "2026-12-16",
+      "days": 2
+    },
+    {
+      "slug": "geim",
+      "code": "2026_YEAR3ND",
       "expiry": "2026-12-16",
       "days": 2
     },
@@ -349,36 +367,18 @@
       "code": "2NDANNIVERSARYD7",
       "expiry": "2026-12-16",
       "days": 2
-    },
-    {
-      "slug": "max-level-idle",
-      "code": "2NDANNIVERSARYWITH2",
-      "expiry": "2026-12-16",
-      "days": 2
-    },
-    {
-      "slug": "max-level-idle",
-      "code": "2NDANNIVERSARYADV1",
-      "expiry": "2026-12-16",
-      "days": 2
-    },
-    {
-      "slug": "monmonmaseuteojeu",
-      "code": "MONMONTOP1",
-      "expiry": "2026-12-16",
-      "days": 2
     }
   ],
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 43,
-      "total": 43
+      "active": 44,
+      "total": 44
     },
     {
       "slug": "apex-girls",
-      "active": 21,
-      "total": 78
+      "active": 23,
+      "total": 80
     },
     {
       "slug": "ilgop-gaeui-daejoe-grand-cross",
@@ -411,6 +411,16 @@
       "total": 15
     },
     {
+      "slug": "genshin-impact",
+      "active": 15,
+      "total": 63
+    },
+    {
+      "slug": "soul-hunter-idle",
+      "active": 14,
+      "total": 46
+    },
+    {
       "slug": "whoa-adventurers",
       "active": 14,
       "total": 14
@@ -424,11 +434,6 @@
       "slug": "max-level-idle",
       "active": 13,
       "total": 83
-    },
-    {
-      "slug": "soul-hunter-idle",
-      "active": 13,
-      "total": 45
     },
     {
       "slug": "sonyeojeonseon2-mangmyeong",
@@ -464,12 +469,7 @@
       "slug": "busy-savior",
       "active": 10,
       "total": 45
-    },
-    {
-      "slug": "dungeon-hunter6-awakening",
-      "active": 10,
-      "total": 53
     }
   ],
-  "noImage": 131
+  "noImage": 135
 }
