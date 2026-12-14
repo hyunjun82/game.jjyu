@@ -5,36 +5,46 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-12T22:17:53.587Z",
+  "updatedAt": "2026-12-14T00:36:23.195Z",
   "codes": [
     {
-      "code": "SWORDKING",
+      "code": "STONE",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/repair7777777/224513235622",
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-13",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224514300244",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
       "code": "26HOUR",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/repair7777777/224513235622",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/kdj111111111/224514537065",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
       "code": "FIRSTSAT",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/repair7777777/224513235622",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/kdj111111111/224514537065",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "SWORDKING",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/kdj111111111/224514537065",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
     }
   ]

@@ -5,18 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-12T22:06:43.403Z",
+  "updatedAt": "2026-12-14T00:23:23.538Z",
   "codes": [
-    {
-      "code": "ESCAPE",
-      "reward": "",
-      "expiry": "2026-12-13",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/riwen/224498551968",
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-13",
-      "status": "active"
-    },
     {
       "code": "RUNAWAY",
       "reward": "",
@@ -24,7 +14,7 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/riwen/224498551968",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
@@ -34,8 +24,18 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/riwen/224498551968",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
+    },
+    {
+      "code": "ESCAPE",
+      "reward": "",
+      "expiry": "2026-12-13",
+      "postedAt": "2026-11-30",
+      "sourceUrl": "https://blog.naver.com/riwen/224498551968",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-14",
+      "status": "expired"
     },
     {
       "code": "RESOREDDIT",
@@ -44,8 +44,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/riwen/224498551968",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-13",
-      "status": "active"
+      "lastSeen": "2026-12-14",
+      "status": "expired"
     },
     {
       "code": "NEWLOOK",
@@ -54,7 +54,7 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/riwen/224498551968",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "expired"
     }
   ]

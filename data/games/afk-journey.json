@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-12T22:03:13.865Z",
+  "updatedAt": "2026-12-14T00:19:35.667Z",
   "codes": [
+    {
+      "code": "AFKJ2YRS2026",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224514384731",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "HQC0ZFSC6QYTX",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224514384731",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
     {
       "code": "LeaveItToHolmes",
       "reward": "",
@@ -14,7 +34,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/riwen/224500383405",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "expired"
     },
     {
@@ -24,27 +44,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/riwen/224500383405",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-13",
-      "status": "expired"
-    },
-    {
-      "code": "HQC0ZFSC6QYTX",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
-      "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-13",
-      "status": "expired"
-    },
-    {
-      "code": "AFKJ2YRS2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/riwen/224486767968",
-      "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "expired"
     },
     {
@@ -104,7 +104,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/riwen/224500383405",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "expired"
     },
     {
@@ -114,7 +114,7 @@
       "postedAt": "2026-11-22",
       "sourceUrl": "https://blog.naver.com/riwen/224486767968",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "expired"
     },
     {

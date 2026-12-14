@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-12T22:17:04.208Z",
+  "updatedAt": "2026-12-14T00:35:22.995Z",
   "codes": [
     {
       "code": "STEAM",
@@ -14,7 +14,17 @@
       "postedAt": "2026-12-11",
       "sourceUrl": "https://blog.naver.com/rlaals1510/224512367383",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "E7_12PSYKE10",
+      "reward": "",
+      "expiry": "2027-02-11",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/jonges_/224514204419",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
@@ -24,17 +34,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224500249825",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-13",
-      "status": "active"
-    },
-    {
-      "code": "E7_12PSYKE10",
-      "reward": "",
-      "expiry": "2027-02-11",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/gametory_kr/224505005860",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
     }
   ]

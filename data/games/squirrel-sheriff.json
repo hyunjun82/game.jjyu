@@ -2,21 +2,30 @@
   "slug": "squirrel-sheriff",
   "titleEn": "Squirrel_Sheriff",
   "titleKo": "다람쥐 키우기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMjNfMjk3/MDAxNzk1NDMxMDkyMzgx.Vme19L8SlmJmNnsVVNgjmCOme75tH1J14w0d2S0mEMMg.8pNdXh6XdWgguZaB9FS-NOmdsVOsBKEKn1BLsRkk0p0g.JPEG/%EA%B7%B8%EB%A6%BC1_01_%ED%91%9C%EC%A7%80.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTNfNDcg/MDAxNzk3MDkwNDk5MjIz.wUubZ4Po7vUmowiMdM4qUlGNXFdCy8r6HXEhWW4BC4gg.yU04igocUYY0v_k3kRM6xRxV-NUrSVPwtD7L3-Of2F0g.JPEG/%EA%B7%B8%EB%A6%BC1_%EC%BF%A0%ED%8F%B0.jpg",
   "source": "naver-lounge",
   "loungeId": "Squirrel_Sheriff",
-  "sourceUrl": "https://game.naver.com/lounge/Squirrel_Sheriff/board/detail/8508488",
+  "sourceUrl": "https://game.naver.com/lounge/Squirrel_Sheriff/board/detail/8581435",
   "howTo": "",
-  "postCount": 7,
-  "updatedAt": "2026-12-13T08:15:13.166Z",
+  "postCount": 8,
+  "updatedAt": "2026-12-14T00:16:13.397Z",
   "codes": [
+    {
+      "code": "2026PVP",
+      "reward": "",
+      "expiry": "2027-03-13",
+      "postedAt": "2026-12-14",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
     {
       "code": "GRAND2026",
       "reward": "",
       "expiry": "2027-02-22",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-12-14",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-12-21",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2026-12-14",
       "status": "active"
     }
   ]

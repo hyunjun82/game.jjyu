@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-12T22:15:26.193Z",
+  "updatedAt": "2026-12-14T00:33:28.247Z",
   "codes": [
+    {
+      "code": "MONMONTOP1",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-11-25",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224491966228",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "MONMON777",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-11-25",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224491966228",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
     {
       "code": "NONMON5613201",
       "reward": "",
@@ -14,28 +34,8 @@
       "postedAt": "2026-11-29",
       "sourceUrl": "https://blog.naver.com/dbs_jln/224497211285",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-13",
-      "status": "active"
-    },
-    {
-      "code": "MONMONTOP1",
-      "reward": "",
-      "expiry": "2026-12-16",
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/dbs_jln/224497211285",
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-13",
-      "status": "active"
-    },
-    {
-      "code": "MONMON777",
-      "reward": "",
-      "expiry": "2026-12-16",
-      "postedAt": "2026-11-29",
-      "sourceUrl": "https://blog.naver.com/dbs_jln/224497211285",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-13",
-      "status": "active"
+      "lastSeen": "2026-12-14",
+      "status": "expired"
     }
   ]
 }
