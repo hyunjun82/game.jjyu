@@ -5,24 +5,24 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-14T08:11:50.345Z",
+  "updatedAt": "2026-12-14T11:30:20.060Z",
   "codes": [
-    {
-      "code": "OEDSAW1208QDE",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/gamerworld/224512431489",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-14",
-      "status": "active"
-    },
     {
       "code": "2612SKDKEHED",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/gamerworld/224512431489",
+      "sourceUrl": "https://blog.naver.com/game-changgo/224512155573",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-14",
+      "status": "active"
+    },
+    {
+      "code": "OEDSAW1208QDE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/game-changgo/224512155573",
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-14",
       "status": "active"
