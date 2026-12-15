@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T09:18:40.792Z",
+  "generatedAt": "2026-12-15T10:36:02.298Z",
   "today": "2026-12-15",
-  "todayNew": 23,
+  "todayNew": 55,
   "totals": {
-    "games": 506,
-    "codes": 7436,
-    "active": 1040,
+    "games": 510,
+    "codes": 7468,
+    "active": 1072,
     "expired": 6396,
-    "withExpiry": 4290
+    "withExpiry": 4301
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": 23
+      "count": 55
     }
   ],
   "expiringSoon": [
@@ -372,8 +372,8 @@
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 44,
-      "total": 44
+      "active": 45,
+      "total": 45
     },
     {
       "slug": "apex-girls",
@@ -396,14 +396,14 @@
       "total": 36
     },
     {
+      "slug": "genshin-impact",
+      "active": 17,
+      "total": 65
+    },
+    {
       "slug": "raas",
       "active": 17,
       "total": 21
-    },
-    {
-      "slug": "genshin-impact",
-      "active": 16,
-      "total": 64
     },
     {
       "slug": "idle-berserker",
@@ -471,5 +471,5 @@
       "total": 53
     }
   ],
-  "noImage": 135
+  "noImage": 138
 }
