@@ -2,14 +2,24 @@
   "slug": "waste-gunstar-idle-rpg",
   "titleEn": "Waste_Gunstar_Idle_RPG",
   "titleKo": "웨이스트 건스타 : Idle RPG",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMjRfMTk4/MDAxNzk1NDg4NTYyMTIz.O7CpOliSlhrKjl5fRyn03Ea4EjWfronmh3OrBocrMDQg.oKwTKLYcPuM9gYG0x_PDyQDcbYu6i6aKU3x5f8MOyR4g.PNG/3fe012bbimg_1795488420806.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTVfNzgg/MDAxNzk3MzE3NzExMzI0.FTVDPL0Rq_BKWjzKdrkqZo5lqogWlCnBPOAreh9yebQg.KcLGZIUDrWq_xPNQV-2d2CSNsfuE573ALrnLm0msVe0g.PNG/%E6%AD%A3%E5%BC%8F%E4%B8%8A%E7%BA%BF.png",
   "source": "naver-lounge",
   "loungeId": "Waste_Gunstar_Idle_RPG",
-  "sourceUrl": "https://game.naver.com/lounge/Waste_Gunstar_Idle_RPG/board/detail/8582973",
+  "sourceUrl": "https://game.naver.com/lounge/Waste_Gunstar_Idle_RPG/board/detail/8586402",
   "howTo": "：메인 화면 왼쪽 상단 → 프로필 → 교환 코드 → 선물 코드 입력 후 교환",
-  "postCount": 4,
-  "updatedAt": "2026-12-14T11:12:59.617Z",
+  "postCount": 5,
+  "updatedAt": "2026-12-15T09:00:19.344Z",
   "codes": [
+    {
+      "code": "Go1234",
+      "reward": "",
+      "expiry": "2026-12-22",
+      "expiryFrom": "event",
+      "postedAt": "2026-12-15",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "status": "active"
+    },
     {
       "code": "RTFL4517",
       "reward": "",
@@ -17,7 +27,7 @@
       "expiryFrom": "event",
       "postedAt": "2026-12-14",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "status": "active"
     },
     {
@@ -27,8 +37,8 @@
       "expiryFrom": "event",
       "postedAt": "2026-12-07",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "WEFL4585",
@@ -37,7 +47,7 @@
       "expiryFrom": "event",
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "status": "expired"
     },
     {
@@ -47,7 +57,7 @@
       "expiryFrom": "event",
       "postedAt": "2026-11-24",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "status": "expired"
     }
   ]

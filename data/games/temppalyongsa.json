@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-14T11:28:37.695Z",
+  "updatedAt": "2026-12-15T09:15:54.476Z",
   "codes": [
     {
       "code": "TOPHERO888",
@@ -14,8 +14,18 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/jeonghoblog/224509152011",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "status": "active"
+    },
+    {
+      "code": "sharelove",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/thdbdlaeo/224490003925",
+      "firstSeen": "2026-11-30",
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "OH1126TKS",
@@ -24,8 +34,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "festlight",
@@ -34,8 +44,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "1mthanks",
@@ -44,8 +54,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "OHJP1125",
@@ -54,8 +64,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "webstoreopen",
@@ -64,18 +74,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
-    },
-    {
-      "code": "sharelove",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/naakey/224497627831",
-      "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "kidshappy",
@@ -84,8 +84,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "GEAR666",
@@ -94,8 +94,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "HERO888",
@@ -104,8 +104,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     },
     {
       "code": "TOPHERO666",
@@ -114,8 +114,8 @@
       "postedAt": "2026-11-30",
       "sourceUrl": "https://blog.naver.com/naakey/224497627831",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-14",
-      "status": "active"
+      "lastSeen": "2026-12-15",
+      "status": "expired"
     }
   ]
 }

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-14T11:17:14.829Z",
+  "updatedAt": "2026-12-15T09:04:15.707Z",
   "codes": [
     {
       "code": "CRLOYLOYKRATHONG",
@@ -14,7 +14,27 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224513435534",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
+      "status": "active"
+    },
+    {
+      "code": "2MSUBSCRIBERSCRK",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224505203545",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-15",
+      "status": "active"
+    },
+    {
+      "code": "KDHXCRK2026",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-06",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224505203545",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-15",
       "status": "active"
     },
     {
@@ -65,26 +85,6 @@
       "sourceUrl": "https://blog.naver.com/naakey/224477274435",
       "firstSeen": "2026-10-04",
       "lastSeen": "2026-12-14",
-      "status": "expired"
-    },
-    {
-      "code": "2MSUBSCRIBERSCRK",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-06",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224505203545",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-13",
-      "status": "expired"
-    },
-    {
-      "code": "KDHXCRK2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-06",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224505203545",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-13",
       "status": "expired"
     },
     {

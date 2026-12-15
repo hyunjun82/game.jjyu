@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-14T11:23:42.067Z",
+  "updatedAt": "2026-12-15T09:11:20.682Z",
   "codes": [
     {
-      "code": "SAY90",
+      "code": "S3TP36M59J",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/vely912/224516061940",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-14",
+      "postedAt": "2026-12-15",
+      "sourceUrl": "https://blog.naver.com/wid0013/224516831528",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
       "status": "active"
     },
     {
@@ -24,8 +24,18 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "status": "active"
+    },
+    {
+      "code": "SAY90",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/vely912/224516061940",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "status": "expired"
     },
     {
       "code": "MARS2025",
@@ -134,7 +144,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "status": "expired"
     },
     {
@@ -144,7 +154,7 @@
       "postedAt": "2026-11-15",
       "sourceUrl": "https://blog.naver.com/yahoyaho08/224478317958",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "status": "expired"
     },
     {
