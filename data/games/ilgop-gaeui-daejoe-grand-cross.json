@@ -5,128 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-16T06:21:34.378Z",
+  "updatedAt": "2026-12-16T15:55:29.741Z",
   "codes": [
-    {
-      "code": "LIGHTNDARK",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "7DSDISCORD",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "TAKEYOURSINS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "7DSGIFT4U",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "THE1ULTIMATE",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "ANGELOFDEATH",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "TWISTEDFATE",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "BROKENHEART",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "7DSULTRA",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "7DSROYAL",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "7DS30DIA",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "7DS5THANNIV",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
     {
       "code": "777INFINITE",
       "reward": "",
@@ -134,47 +14,17 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224513438791",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "777NIGHTMARE",
-      "reward": "",
-      "expiry": "2027-02-25",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/littledays-180/224507994373",
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "777OURSPRING",
-      "reward": "",
-      "expiry": "2027-03-25",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/littledays-180/224507994373",
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "777PERFECT",
-      "reward": "",
-      "expiry": "2027-05-20",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/littledays-180/224507994373",
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
       "code": "777ENDAND",
       "reward": "",
       "expiry": "2027-06-24",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/littledays-180/224507994373",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -184,7 +34,27 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/riwen/224501099068",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "777NIGHTMARE",
+      "reward": "",
+      "expiry": "2027-02-25",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "777OURSPRING",
+      "reward": "",
+      "expiry": "2027-03-25",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -194,8 +64,138 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/riwen/224501099068",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
+    },
+    {
+      "code": "777PERFECT",
+      "reward": "",
+      "expiry": "2027-05-20",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "LIGHTNDARK",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "7DSDISCORD",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "TAKEYOURSINS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "7DSGIFT4U",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "THE1ULTIMATE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "ANGELOFDEATH",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "TWISTEDFATE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "BROKENHEART",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "7DSULTRA",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "7DSROYAL",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "7DS30DIA",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "7DS5THANNIV",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/riwen/224501099068",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
     }
   ]
 }

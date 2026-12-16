@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-16T06:09:54.596Z",
+  "updatedAt": "2026-12-16T15:44:56.446Z",
   "codes": [
+    {
+      "code": "4EmrNaz4a",
+      "reward": "",
+      "expiry": "2026-12-20",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/dorngenie/224519490245",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
     {
       "code": "WOS1203",
       "reward": "",
@@ -14,7 +24,57 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "MOLLY122",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "OFFICIALSTORE1124",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "WOS27TGS",
+      "reward": "",
+      "expiry": "2026-12-20",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/dorngenie/224519490245",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "GAECHEONJEOL",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "HangulDay2026",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
+      "firstSeen": "2026-11-11",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -25,57 +85,7 @@
       "sourceUrl": "https://blog.naver.com/dorngenie/224507922677",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "MOLLY122",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
-      "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "OFFICIALSTORE1124",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "WOS27TGS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/bb6888/224503814797",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "GAECHEONJEOL",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
-      "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "HangulDay2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/naakey/224509058249",
-      "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-16",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "THANKYOU26",
@@ -84,7 +94,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224499034222",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -94,7 +104,7 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -104,7 +114,7 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -114,7 +124,7 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -124,7 +134,7 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -134,7 +144,7 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -184,7 +194,7 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -194,7 +204,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224499034222",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {

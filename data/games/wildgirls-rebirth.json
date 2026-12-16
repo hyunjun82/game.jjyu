@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/wildgirls_rebirth/board/detail/8576004",
   "howTo": "- 쿠폰 등록 방법 : ㄴ [메뉴 > 설정 > 계정정보 > 쿠폰] 메뉴에서 쿠폰번호를 입력 ㄴ 게임 내 채팅창에 '/coupon 쿠폰번호' 입력 - 쿠폰 사용 기한 : 2026년 12월 19일(토) 23:59까지 ※ 쿠폰을 등록하시면 우편함으로 보상이 도착해요.",
   "postCount": 7,
-  "updatedAt": "2026-12-16T06:31:48.555Z",
+  "updatedAt": "2026-12-16T15:41:31.488Z",
   "codes": [
     {
       "code": "SURPRISE1212",
@@ -16,7 +16,7 @@
       "expiry": "2026-12-19",
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -25,16 +25,7 @@
       "expiry": "2026-12-23",
       "postedAt": "2026-12-10",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "REBIRTH261118",
-      "reward": "",
-      "expiry": "2026-12-16",
-      "postedAt": "2026-11-18",
-      "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -43,7 +34,16 @@
       "expiry": "2026-11-26",
       "postedAt": "2026-11-19",
       "firstSeen": "2026-11-19",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "REBIRTH261118",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-11-18",
+      "firstSeen": "2026-11-18",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -52,7 +52,7 @@
       "expiry": "2026-11-18",
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -61,7 +61,7 @@
       "expiry": "2026-11-18",
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -70,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-10-24",
       "firstSeen": "2026-10-24",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     }
   ]

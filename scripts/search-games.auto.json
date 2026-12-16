@@ -1,18 +1,12 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-16T04:10:36.104Z",
+  "generatedAt": "2026-12-16T15:36:59.918Z",
   "games": [
     {
       "slug": "lastarks",
       "loungeId": "lastarks",
       "titleKo": "라스트 아크: S",
       "titleEn": "Lastarks"
-    },
-    {
-      "slug": "king-challenge",
-      "loungeId": "KingChallenge",
-      "titleKo": "킹챌린지",
-      "titleEn": "King Challenge"
     },
     {
       "slug": "silver-palace",
@@ -33,6 +27,12 @@
       "titleEn": "Arknights_Endfield"
     },
     {
+      "slug": "rise-god-idle",
+      "loungeId": "Rise_God_Idle",
+      "titleKo": "라이즈 신 키우기",
+      "titleEn": "Rise God Idle"
+    },
+    {
       "slug": "three-kingdoms-senkiban",
       "loungeId": "THREE_KINGDOMS_SENKIBAN",
       "titleKo": "삼국지 전기판",
@@ -43,12 +43,6 @@
       "loungeId": "Torchlight_Infinite",
       "titleKo": "토치라이트: 인피니트",
       "titleEn": "Torchlight_Infinite"
-    },
-    {
-      "slug": "rise-god-idle",
-      "loungeId": "Rise_God_Idle",
-      "titleKo": "라이즈 신 키우기",
-      "titleEn": "Rise God Idle"
     },
     {
       "slug": "monsterhunteroutlanders",
@@ -63,22 +57,58 @@
       "titleEn": "Tales Runner Rpg"
     },
     {
-      "slug": "undergroundz",
-      "loungeId": "undergroundz",
-      "titleKo": "이번역은 좀비입니다",
-      "titleEn": "Undergroundz"
+      "slug": "jingyeok",
+      "loungeId": "Jingyeok",
+      "titleKo": "군주의 전쟁: 진격",
+      "titleEn": "Jingyeok"
     },
     {
-      "slug": "mir2-bounty",
-      "loungeId": "Mir2_Bounty",
-      "titleKo": "묵청대도: 바운티",
-      "titleEn": "Mir2 Bounty"
+      "slug": "blade-m",
+      "loungeId": "BladeM",
+      "titleKo": "블레이드M",
+      "titleEn": "Blade M"
     },
     {
       "slug": "oops-tomb-raid",
       "loungeId": "Oops_Tomb_Raid",
       "titleKo": "어쩌다 도굴",
       "titleEn": "Oops Tomb Raid"
+    },
+    {
+      "slug": "angel-knights",
+      "loungeId": "Angel_Knights",
+      "titleKo": "엔젤나이츠",
+      "titleEn": "Angel Knights"
+    },
+    {
+      "slug": "bum-the-age-of-romance",
+      "loungeId": "BUM_The_age_of_Romance",
+      "titleKo": "범:낭만의 시대",
+      "titleEn": "Bum The Age Of Romance"
+    },
+    {
+      "slug": "catoutdoor",
+      "loungeId": "catoutdoor",
+      "titleKo": "숲속 고양이마을",
+      "titleEn": "Catoutdoor"
+    },
+    {
+      "slug": "clash-summoners",
+      "loungeId": "Clash_Summoners",
+      "titleKo": "클래시 서머너즈",
+      "titleEn": "Clash Summoners"
+    },
+    {
+      "slug": "disgaea-rpg",
+      "loungeId": "DISGAEA_RPG",
+      "titleKo": "마계전기 DISGAEA RPG",
+      "titleEn": "Disgaea Rpg"
+    },
+    {
+      "slug": "disney-realm-breakers",
+      "loungeId": "Disney_Realm_Breakers",
+      "titleKo": "디즈니 렐름 브레이커스",
+      "titleEn": "Disney Realm Breakers"
     },
     {
       "slug": "dokkaebi-girl",
@@ -135,12 +165,6 @@
       "titleEn": "Pmang New Matgo"
     },
     {
-      "slug": "promise-of-lingyun",
-      "loungeId": "Promise_of_Lingyun",
-      "titleKo": "능운낙",
-      "titleEn": "Promise Of Lingyun"
-    },
-    {
       "slug": "redmythnezha",
       "loungeId": "redmythnezha",
       "titleKo": "붉은 신화 : 나타",
@@ -171,28 +195,22 @@
       "titleEn": "Samgukji_Kingdom"
     },
     {
-      "slug": "soul-land-second-coming",
-      "loungeId": "Soul_Land_Second_Coming",
-      "titleKo": "소울랜드:세컨드 커밍",
-      "titleEn": "Soul Land Second Coming"
-    },
-    {
       "slug": "star-of-the-overlord",
       "loungeId": "Star_of_the_Overlord",
       "titleKo": "패왕의별M",
       "titleEn": "Star Of The Overlord"
     },
     {
-      "slug": "stellar-traveler",
-      "loungeId": "stellar_traveler",
-      "titleKo": "별빛 여행자",
-      "titleEn": "Stellar Traveler"
-    },
-    {
       "slug": "stone-three-kingdoms",
       "loungeId": "StoneThreeKingdoms",
       "titleKo": "석기삼국: 타임리프 삼국지",
       "titleEn": "Stone Three Kingdoms"
+    },
+    {
+      "slug": "sweethome",
+      "loungeId": "sweethome",
+      "titleKo": "스위트홈 : 욕망의 파편",
+      "titleEn": "Sweethome"
     },
     {
       "slug": "wtbk",
@@ -211,6 +229,12 @@
       "loungeId": "Arcaine",
       "titleKo": "아르케인 온라인",
       "titleEn": "Arcaine"
+    },
+    {
+      "slug": "3kingdomsslaves",
+      "loungeId": "3kingdomsslaves",
+      "titleKo": "삼국의 노예들",
+      "titleEn": "3kingdomsslaves"
     },
     {
       "slug": "ice-run",

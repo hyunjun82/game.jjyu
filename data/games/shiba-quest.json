@@ -2,21 +2,30 @@
   "slug": "shiba-quest",
   "titleEn": "Shiba Quest",
   "titleKo": "시바 모험단",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTVfMTI1/MDAxNzk3MzI3MTU0NDY0.BU6vRlpF4Vpkksr3Phi9VUme0R1BbnrirchCx9Ta1DIg.j0n3rZTIyO1obAo9lxj0vpQODX-QKQaH_QlmJU5mAn4g.PNG/event_ko.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTVfMTM1/MDAxNzk3MzI3ODE4NzEx.Z0XxH2Z7BJk3wG9S4MVCaCs0d6rsdKThjib9et9JQHMg.T0XBsNPcEDcgP-VIOhC1s-Xf0dIe2eZlZEZBFzvdYiQg.PNG/event_ko.png",
   "source": "naver-lounge",
   "loungeId": "Shiba_Quest",
-  "sourceUrl": "https://game.naver.com/lounge/Shiba_Quest/board/detail/8587145",
+  "sourceUrl": "https://game.naver.com/lounge/Shiba_Quest/board/detail/8591020",
   "howTo": "■ 쿠폰 링크 : ※ 링크로 등록하실 경우 CS코드를 직접 입력해야 합니다. 게임 내에서 쿠폰 교환소에 접속하면 CS코드가 자동으로 입력됩니다.",
-  "postCount": 16,
-  "updatedAt": "2026-12-16T06:29:22.173Z",
+  "postCount": 17,
+  "updatedAt": "2026-12-16T15:39:13.595Z",
   "codes": [
+    {
+      "code": "pick31qp",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
     {
       "code": "w6k1214e",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-15",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-10",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-07",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-12-01",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-12-01",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-11-16",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -79,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -88,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-11-09",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -97,7 +106,7 @@
       "expiry": null,
       "postedAt": "2026-11-06",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -106,7 +115,7 @@
       "expiry": null,
       "postedAt": "2026-11-05",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -115,7 +124,7 @@
       "expiry": null,
       "postedAt": "2026-11-03",
       "firstSeen": "2026-11-03",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -124,7 +133,7 @@
       "expiry": null,
       "postedAt": "2026-08-24",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -133,7 +142,7 @@
       "expiry": null,
       "postedAt": "2026-08-18",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -142,7 +151,7 @@
       "expiry": null,
       "postedAt": "2026-08-10",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
@@ -151,7 +160,7 @@
       "expiry": null,
       "postedAt": "2026-07-31",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {

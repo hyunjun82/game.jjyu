@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-16T06:24:38.393Z",
+  "updatedAt": "2026-12-16T15:58:10.801Z",
   "codes": [
     {
       "code": "STEAM",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-11",
       "sourceUrl": "https://blog.naver.com/rlaals1510/224512367383",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/jonges_/224514204419",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "active"
     },
     {
@@ -34,8 +34,8 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224500249825",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-16",
-      "status": "active"
+      "lastSeen": "2026-12-17",
+      "status": "expired"
     }
   ]
 }
