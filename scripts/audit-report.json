@@ -1,40 +1,33 @@
 {
- "generatedAt": "2026-12-16T05:51:31.895Z",
- "window": "20261214~20261216",
- "lounges": 2447,
- "posts": 702,
- "couponPosts": 63,
+ "generatedAt": "2026-12-16T17:01:16.794Z",
+ "window": "20261215~20261217",
+ "lounges": 2450,
+ "posts": 692,
+ "couponPosts": 32,
  "fixedTracked": [
-  "그놈은 드래곤 | EarthMother | [신성한 두루마리] 조금만 더 가까이 와보실래요?",
-  "귀혼M | JANISSARY, 2026XMAS | 12월 17일(목) 전체 서버 점검 안내",
-  "NBA 바스켓볼 월드 2026 | HUSTLE26 | 🎁추위도 코트의 뜨거움을 막을 수 없습니다. 승리를 향해 계속 달려가세",
-  "오피스 퀸 키우기 | S1-S198 | [이벤트] 「오피스 퀸 키우기」 SSR 루시우스!! 12월17일~12월2",
   "퍼즐 오브 Z | PNSSR12DEC | 🎁스토어 리뷰 이벤트(12/15~12/28)",
-  "삼국지 오리진 | 1767-4b929913f-1 | 주간 이벤트 373탄",
-  "삼국지: 제후의 전쟁 | 1767-4b929913f-1 | [제후의 전쟁] 주간 이벤트 15탄"
+  "레이드 : 그림자의 전설 | ICEQUEEN | ❄️ 무료 전설 챔피언 영혼인도자 글리세아!"
  ],
- "addedLounges": [
-  "OMG: 여신키우기 (OMG_Goddess) → /omg-goddess/ | faqvftsf"
- ],
+ "addedLounges": [],
  "labelOnly": [
   "아주르 오스 | 2026-12-16 | 📢 -아주르 오스- 쿠폰 코드 사용 안내",
   "아주르 오스 | 2026-12-15 | 📢 아주르 오스  정식 출시 안내",
   "바이오하자드 서바이벌 유닛 | 2026-12-16 | ◤ 신규 영웅 등장 예고 ◢",
+  "이터널 리턴 | 2026-12-16 | 야근만담회 시즌13 1회차 방송 안내",
+  "드래곤에어 : 침묵의 신 | 2026-12-16 | 【이벤트】 🎉 북유럽 신화 크로스오버 Coming Soon - 이벤트 총정리&응원 메시지",
   "드래곤에어 : 침묵의 신 | 2026-12-15 | 【이벤트】 🐀 세 개의 귀 의뢰 - 사막에 숨겨진 보물 💰",
   "드림 가든: 추억의 힐링 경영 | 2026-12-15 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
   "호드 워:어벤저의 소환 | 2026-12-15 | 주간 이벤트-정답을 맞혀보세요!(12/15-12/20)",
   "이세계 쏘녀 키우기 | 2026-12-15 | 🎁 업데이트 지연 보상 쿠폰 · 2027년 1월 14일 오전 11시 7분까지",
   "잡템키우기 RPG | 2026-12-15 | [공지] 12월 19일(토) 오후 8시 업데이트 예정 안내",
-  "킹챌린지 | 2026-12-14 | 킹챌린지 FAQ 제1탄",
+  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-16 | [이벤트] 🔮징글볼러 테마 팀 구성 이벤트!",
   "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-15 | 🎄[12일간의 선물] 12일 출석 완주하고 선물 받으세요!",
-  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-14 | [이벤트] WEEKLY H2H 공략 & TIP 이벤트 ",
   "OMG: 여신키우기 | 2026-12-16 | 📖모험가님의 비결 공유해 주세요~!(12/16-12/31)",
   "OMG: 여신키우기 | 2026-12-16 | 🛠️ 버그 제보 이벤트",
   "페르소나5: 더 팬텀 X | 2026-12-16 | 12월 17일(목) 점검 업데이트 안내",
+  "삼국지 오리진2: 적벽대전 | 2026-12-16 | 🎁 GURU 황금 충전 쿠폰 반환 - 12월 특혜 반환 이벤트 (12.17 ~ 19)",
   "스카이 어비스: 혈맹의 서약 | 2026-12-15 | [라운지 이벤트]주간 퀴즈 이벤트",
-  "스카이 어비스: 혈맹의 서약 | 2026-12-14 | ☀영보 선물GO!5탄:누적 충전 이벤트(12/14~12/20)",
-  "소드 앤 프론티아 | 2026-12-14 | 주간 미니 이벤트: 💎아이템 이름 맞히기🤔❓",
-  "탑 히어로즈 | 2026-12-14 | 선물 코드 포함 | 🏰1000번째 서버, 드디어 열렸습니다!"
+  "명조:워더링 웨이브 | 2026-12-16 | 🏠 「띵조 아지트 in 강남: 끝과 시작이 만나는 곳」 유의사항 종합 안내"
  ],
  "imageOnly": [
   {
@@ -60,24 +53,15 @@
    ]
   },
   {
-   "game": "프리즈본 키우기 : 방치형 얼음땡 RPG",
-   "loungeId": "freezeborne",
-   "feedId": 8581658,
-   "date": "2026-12-14",
-   "title": "출시 기념 라운지 쿠폰",
+   "game": "삼국지 오리진2: 적벽대전",
+   "loungeId": "samgukji_origin2",
+   "feedId": 8592455,
+   "date": "2026-12-16",
+   "title": "🎁 GURU 황금 충전 쿠폰 반환 - 12월 특혜 반환 이벤트 (12.17 ~ 19)",
    "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMTRfMTM1/MDAxNzk3MTkyNTY3ODI3.Cz_Bp0cwTyfeEWr0vSF9ThQAfg41_46Z3qlPPuNhRt0g.iwDAvCnW-hsroJTz3L6r-LZ-VbYLYUwgd8-WLYvUbcMg.PNG/04_%EC%BF%A0%ED%8F%B0%EC%A0%95%EB%B3%B4_%EA%B0%80%EB%A1%9C_960x384.png?type=w1678"
-   ]
-  },
-  {
-   "game": "탑 히어로즈",
-   "loungeId": "Top_Heroes",
-   "feedId": 8582235,
-   "date": "2026-12-14",
-   "title": "선물 코드 포함 | 🏰1000번째 서버, 드디어 열렸습니다!",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMTFfMjg2/MDAxNzk2OTgzMTQ4Nzk3.D834QqgrlBe0EsjanQwzgGTlE8XPxzie7EVdU4XiA8Ag.Q8CoYM1cfbZVF7dgMO_f2jpCT0Sf9bwPL_l0qmOn8QAg.PNG/%EA%B3%B5%EC%A7%80.png?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjEyMTFfMjcz/MDAxNzk2OTgzMjYzMjc3.sCVsJCF9DcmiVRmpC_ypTCXbuwVMC-AyIt1i-CLw_ygg.q7llW6OFbvwd5Mmv3Y50XbHMX7MdAReFLg3-k_3PGwAg.JPEG/1920x1080_KO_NoText_(1).jpg?type=w1678"
+    "https://nng-phinf.pstatic.net/MjAyNTEyMTZfMjIw/MDAxNzY1ODY2MzU2Mzk4.9-qcwuG-Mgc6rDvl0mXHKfGJVoIKMCUmLmKkF6JBNCwg.IjrxQDfy-1ce-2bV_0sDjjKSwG7NXClBpJnfGY4ZMesg.PNG/%E5%8F%91%E8%B4%B4%E5%9B%BE-%E6%B4%BB%E5%8A%A8.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNTA3MTZfMjM5/MDAxNzUyNjM0OTY3NTE0.3ImPslOJTNDXRVRoy7vSw0wShYgTTqoBHyh4FU8gvKgg.YjlxLq0_xT9KzZ8J8SRNvgjG95OJ4u4C5omOAo6K4x0g.PNG/image.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNTA3MTZfMjMw/MDAxNzUyNjM0OTgzODcx.1O_iBhAVhEtq3YgCuQCk4GPwjKuGPKsZytb2V5JZy-cg.-_YkF0CdSzcvDPbrQOBOWZ4I2fvlVLaCs2dH6XONyfEg.JPEG/img_v3_02o2_06591e35-06d2-454c-a89f-923ef64818dg.jpg?type=w1678"
    ]
   },
   {

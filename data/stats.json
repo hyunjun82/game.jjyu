@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T15:59:56.377Z",
+  "generatedAt": "2026-12-16T17:40:25.476Z",
   "today": "2026-12-17",
-  "todayNew": 5,
+  "todayNew": 27,
   "totals": {
-    "games": 512,
-    "codes": 7517,
-    "active": 1027,
-    "expired": 6490,
-    "withExpiry": 4337
+    "games": 516,
+    "codes": 7539,
+    "active": 1047,
+    "expired": 6492,
+    "withExpiry": 4346
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 5
+      "count": 27
     }
   ],
   "expiringSoon": [
@@ -351,6 +351,12 @@
       "days": 3
     },
     {
+      "slug": "neisyeonseu-obeu-dakeuniseu",
+      "code": "GIFT1214",
+      "expiry": "2026-12-20",
+      "days": 3
+    },
+    {
       "slug": "potatozombie",
       "code": "7JASN5AA5VK3D2",
       "expiry": "2026-12-20",
@@ -359,12 +365,6 @@
     {
       "slug": "soul-strike",
       "code": "SS12H4XM",
-      "expiry": "2026-12-20",
-      "days": 3
-    },
-    {
-      "slug": "vardian",
-      "code": "UP1214",
       "expiry": "2026-12-20",
       "days": 3
     }
@@ -471,5 +471,5 @@
       "total": 10
     }
   ],
-  "noImage": 139
+  "noImage": 143
 }
