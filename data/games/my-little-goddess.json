@@ -2,66 +2,75 @@
   "slug": "my-little-goddess",
   "titleEn": "My Little Goddess",
   "titleKo": "마이 리틀 가디스: 방치형 RPG",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMDRfMTUx/MDAxNzkzNzg2NzYzNjQw.rb88zUnnUCqNC1hsfrLjCrTEcmlm9MvyZG8K4NGBcz0g.2ijrIE775rxKF-IC10JNvRAb3GYqXwwrrpxgxNTJo3sg.PNG/%EC%BF%A0%ED%8F%B0%EC%95%88%EB%82%B4_%EB%B0%B0%EB%84%88_%EA%B2%BD%EC%B0%B0%EB%A3%A8%EC%B2%B4%EB%A6%AC%EC%95%84.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTZfMTA5/MDAxNzk3MzkwODYxMDQ2.uv91tHR7zZDHqOWq-9mvULOlU-fsocPOh-QIl4ZZIXkg.j1uJmrqDYBU5Nt2GuQlz70nW-hdUwB1z6hkdMyPrHwEg.PNG/image.png",
   "source": "naver-lounge",
   "loungeId": "MyLittleGoddess",
-  "sourceUrl": "https://game.naver.com/lounge/MyLittleGoddess/board/detail/8409391",
+  "sourceUrl": "https://game.naver.com/lounge/MyLittleGoddess/board/detail/8590116",
   "howTo": "",
-  "postCount": 8,
-  "updatedAt": "2026-12-15T10:32:12.955Z",
+  "postCount": 9,
+  "updatedAt": "2026-12-16T04:13:04.394Z",
   "codes": [
+    {
+      "code": "MERRYXMAS2026",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-16",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
     {
       "code": "NOVEMBER",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-04",
+      "postedAt": "2026-12-16",
       "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
       "code": "SEPTEMBER25",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-04",
+      "postedAt": "2026-12-16",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
       "code": "SEPTEMBER",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-04",
+      "postedAt": "2026-12-16",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
       "code": "SUMMER",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-04",
+      "postedAt": "2026-12-16",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
       "code": "AUGUST15",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-04",
+      "postedAt": "2026-12-16",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
       "code": "JULY17",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-04",
+      "postedAt": "2026-12-16",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": "2026-08-12",
       "postedAt": "2026-07-15",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "expired"
     }
   ]

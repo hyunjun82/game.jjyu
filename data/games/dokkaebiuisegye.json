@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-15T10:20:57.288Z",
+  "updatedAt": "2026-12-16T04:25:37.270Z",
   "codes": [
     {
       "code": "도깨비의뚝심",
@@ -14,17 +14,7 @@
       "postedAt": "2026-11-25",
       "sourceUrl": "https://blog.naver.com/ldkboaz/224491023289",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-15",
-      "status": "active"
-    },
-    {
-      "code": "도깨비의마음",
-      "reward": "",
-      "expiry": "2026-12-15",
-      "postedAt": "2026-12-09",
-      "sourceUrl": "https://blog.naver.com/bongrye1004/224508625648",
-      "firstSeen": "2026-10-18",
-      "lastSeen": "2026-12-09",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -128,13 +118,23 @@
       "status": "expired"
     },
     {
+      "code": "도깨비의마음",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-09",
+      "sourceUrl": "https://blog.naver.com/bongrye1004/224508625648",
+      "firstSeen": "2026-10-18",
+      "lastSeen": "2026-12-09",
+      "status": "expired"
+    },
+    {
       "code": "도깨비의약속",
       "reward": "",
       "expiry": "2026-11-20",
       "postedAt": "2026-12-03",
       "sourceUrl": "https://blog.naver.com/greedady/224503228340",
       "firstSeen": "2026-10-16",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "expired"
     },
     {

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-15T10:24:20.246Z",
+  "updatedAt": "2026-12-16T04:29:27.895Z",
   "codes": [
     {
       "code": "2026_YEAR3ND",
@@ -14,17 +14,7 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-15",
-      "status": "active"
-    },
-    {
-      "code": "2026길드대항전1031",
-      "reward": "",
-      "expiry": "2026-12-15",
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -66,6 +56,16 @@
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-11-14",
       "status": "active"
+    },
+    {
+      "code": "2026길드대항전1031",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-16",
+      "status": "expired"
     },
     {
       "code": "DRAGONGIRL",

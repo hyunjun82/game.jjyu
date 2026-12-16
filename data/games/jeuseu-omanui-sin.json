@@ -5,26 +5,46 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-15T10:21:16.820Z",
+  "updatedAt": "2026-12-16T04:25:59.608Z",
   "codes": [
+    {
+      "code": "WITHZEUS1215",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/roadsoda-/224518388101",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
+    {
+      "code": "OLYMPUSLIVE1215",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/roadsoda-/224518388101",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
     {
       "code": "ZEUS17NOVLIVE",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-17",
-      "sourceUrl": "https://blog.naver.com/tbfkalalwmxl/224481076236",
+      "expiry": "2026-11-20",
+      "postedAt": "2026-11-19",
+      "sourceUrl": "https://blog.naver.com/zeimer/224483788874",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "expired"
     },
     {
       "code": "ZEUSLIVEGIFT1117",
       "reward": "",
       "expiry": "2026-11-20",
-      "postedAt": "2026-11-17",
-      "sourceUrl": "https://blog.naver.com/tbfkalalwmxl/224481076236",
+      "postedAt": "2026-11-19",
+      "sourceUrl": "https://blog.naver.com/zeimer/224483788874",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "expired"
     },
     {
