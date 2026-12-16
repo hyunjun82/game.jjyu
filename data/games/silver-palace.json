@@ -5,34 +5,14 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-16T04:21:33.563Z",
+  "updatedAt": "2026-12-16T06:11:58.962Z",
   "codes": [
-    {
-      "code": "SP1214",
-      "reward": "",
-      "expiry": "2026-12-21",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224516932002",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "SILVERPALACESPB",
-      "reward": "",
-      "expiry": "2026-12-21",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224516932002",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
     {
       "code": "SP777",
       "reward": "",
       "expiry": "2026-12-21",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224516932002",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-16",
       "status": "active"
@@ -41,8 +21,38 @@
       "code": "SP888",
       "reward": "",
       "expiry": "2026-12-21",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224516932002",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
+    {
+      "code": "SP1214",
+      "reward": "",
+      "expiry": "2026-12-21",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
+    {
+      "code": "JPOOH",
+      "reward": "",
+      "expiry": "2026-12-21",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
+    {
+      "code": "SILVERPALACESPB",
+      "reward": "",
+      "expiry": "2026-12-21",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-16",
       "status": "active"
@@ -52,17 +62,7 @@
       "reward": "",
       "expiry": "2026-12-21",
       "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/ldkboaz/224515877036",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "JPOOH",
-      "reward": "",
-      "expiry": "2026-12-21",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/riwen/224518391809",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-16",
       "status": "active"
@@ -71,8 +71,8 @@
       "code": "SILVERPALACE1214",
       "reward": "",
       "expiry": "2026-12-21",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224516932002",
+      "postedAt": "2026-12-14",
+      "sourceUrl": "https://blog.naver.com/meln_/224515774286",
       "firstSeen": "2026-12-06",
       "lastSeen": "2026-12-16",
       "status": "active"

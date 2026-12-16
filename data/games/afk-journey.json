@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-16T04:19:58.346Z",
+  "updatedAt": "2026-12-16T06:10:24.576Z",
   "codes": [
+    {
+      "code": "LeaveItToHolmes",
+      "reward": "",
+      "expiry": "2026-12-26",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/jinippo628/224517687698",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
     {
       "code": "AFKJ2YRS2026",
       "reward": "",
@@ -26,16 +36,6 @@
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-16",
       "status": "active"
-    },
-    {
-      "code": "LeaveItToHolmes",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/riwen/224500383405",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "expired"
     },
     {
       "code": "BadenWithThane",

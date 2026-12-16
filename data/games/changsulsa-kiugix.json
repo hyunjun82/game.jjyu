@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-16T04:32:07.045Z",
+  "updatedAt": "2026-12-16T06:22:27.520Z",
   "codes": [
     {
       "code": "CAFE3000",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-05",
       "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-05",
       "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-05",
       "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -44,7 +44,7 @@
       "postedAt": "2026-12-05",
       "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-05",
       "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
@@ -64,25 +64,15 @@
       "postedAt": "2026-12-05",
       "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
       "code": "MONDAY1130",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/aispark/224498923406",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "SERVERSORRY",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/aispark/224498923406",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-16",
       "status": "active"
@@ -91,38 +81,18 @@
       "code": "SUN1129",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/aispark/224498923406",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-16",
       "status": "active"
     },
     {
-      "code": "UPDATE1126",
+      "code": "SERVERSORRY",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/aispark/224498923406",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "PATCHNOTE1125",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/aispark/224498923406",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-16",
-      "status": "active"
-    },
-    {
-      "code": "CAFE2500",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/aispark/224498923406",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-16",
       "status": "active"
@@ -131,8 +101,38 @@
       "code": "DIABLO",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-11-30",
-      "sourceUrl": "https://blog.naver.com/aispark/224498923406",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
+    {
+      "code": "UPDATE1126",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
+    {
+      "code": "PATCHNOTE1125",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-16",
+      "status": "active"
+    },
+    {
+      "code": "CAFE2500",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-16",
       "status": "active"
