@@ -5,18 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-16T06:19:50.100Z",
+  "updatedAt": "2026-12-17T00:23:12.783Z",
   "codes": [
-    {
-      "code": "2026_YEAR3ND",
-      "reward": "",
-      "expiry": "2026-12-16",
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16",
-      "status": "expired"
-    },
     {
       "code": "UPDATE2026",
       "reward": "",
@@ -58,13 +48,23 @@
       "status": "active"
     },
     {
+      "code": "2026_YEAR3ND",
+      "reward": "",
+      "expiry": "2026-12-16",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
       "code": "2026길드대항전1031",
       "reward": "",
       "expiry": "2026-12-15",
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/gim0304/224513876476",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {

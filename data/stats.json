@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T23:24:00.569Z",
+  "generatedAt": "2026-12-17T00:36:19.693Z",
   "today": "2026-12-17",
-  "todayNew": 27,
+  "todayNew": 34,
   "totals": {
-    "games": 516,
-    "codes": 7539,
-    "active": 1050,
-    "expired": 6489,
-    "withExpiry": 4346
+    "games": 518,
+    "codes": 7546,
+    "active": 1058,
+    "expired": 6488,
+    "withExpiry": 4350
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 27
+      "count": 34
     }
   ],
   "expiringSoon": [
@@ -345,6 +345,18 @@
       "days": 3
     },
     {
+      "slug": "mihaegyeol-sageonbu",
+      "code": "9EU5XTVRVL",
+      "expiry": "2026-12-20",
+      "days": 3
+    },
+    {
+      "slug": "mihaegyeol-sageonbu",
+      "code": "PUA767L3C2",
+      "expiry": "2026-12-20",
+      "days": 3
+    },
+    {
       "slug": "monster-hunter-idle-rpg",
       "code": "EXAMDONE2026",
       "expiry": "2026-12-20",
@@ -353,18 +365,6 @@
     {
       "slug": "neisyeonseu-obeu-dakeuniseu",
       "code": "GIFT1214",
-      "expiry": "2026-12-20",
-      "days": 3
-    },
-    {
-      "slug": "potatozombie",
-      "code": "7JASN5AA5VK3D2",
-      "expiry": "2026-12-20",
-      "days": 3
-    },
-    {
-      "slug": "soul-strike",
-      "code": "SS12H4XM",
       "expiry": "2026-12-20",
       "days": 3
     }
@@ -406,6 +406,11 @@
       "total": 63
     },
     {
+      "slug": "sonyeojeonseon2-mangmyeong",
+      "active": 15,
+      "total": 19
+    },
+    {
       "slug": "soul-hunter-idle",
       "active": 14,
       "total": 46
@@ -426,11 +431,6 @@
       "total": 23
     },
     {
-      "slug": "sonyeojeonseon2-mangmyeong",
-      "active": 12,
-      "total": 16
-    },
-    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
@@ -444,6 +444,11 @@
       "slug": "sijak-jeon-pildok",
       "active": 11,
       "total": 11
+    },
+    {
+      "slug": "solo-leveling-arise",
+      "active": 11,
+      "total": 19
     },
     {
       "slug": "sword-frontier",
@@ -464,12 +469,7 @@
       "slug": "dungeon-hunter6-awakening",
       "active": 10,
       "total": 53
-    },
-    {
-      "slug": "eternal-chronicle",
-      "active": 10,
-      "total": 10
     }
   ],
-  "noImage": 143
+  "noImage": 144
 }
