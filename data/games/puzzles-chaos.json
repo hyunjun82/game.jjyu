@@ -5,50 +5,70 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-14T00:30:57.013Z",
+  "updatedAt": "2026-12-17T09:26:23.736Z",
   "codes": [
     {
-      "code": "PNC11NOV",
+      "code": "SNOWY26",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-14",
-      "sourceUrl": "https://blog.naver.com/m0bs0/224476699066",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520433592",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "PNC12DEC",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520433592",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "PNCGO",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520433592",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-14",
-      "status": "expired"
+      "lastSeen": "2026-12-17",
+      "status": "active"
     },
     {
       "code": "PNC1YEAR",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-14",
-      "sourceUrl": "https://blog.naver.com/m0bs0/224476699066",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520433592",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-14",
-      "status": "expired"
+      "lastSeen": "2026-12-17",
+      "status": "active"
     },
     {
       "code": "100REALM",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-14",
-      "sourceUrl": "https://blog.naver.com/m0bs0/224476699066",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520433592",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-14",
-      "status": "expired"
+      "lastSeen": "2026-12-17",
+      "status": "active"
     },
     {
       "code": "HAPPY777",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-14",
-      "sourceUrl": "https://blog.naver.com/m0bs0/224476699066",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520433592",
       "firstSeen": "2026-11-14",
-      "lastSeen": "2026-12-14",
-      "status": "expired"
+      "lastSeen": "2026-12-17",
+      "status": "active"
     },
     {
-      "code": "PNCGO",
+      "code": "PNC11NOV",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-14",

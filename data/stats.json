@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T03:25:37.559Z",
+  "generatedAt": "2026-12-17T09:33:01.727Z",
   "today": "2026-12-17",
-  "todayNew": 43,
+  "todayNew": 65,
   "totals": {
     "games": 519,
-    "codes": 7555,
-    "active": 1070,
-    "expired": 6485,
-    "withExpiry": 4355
+    "codes": 7577,
+    "active": 1094,
+    "expired": 6483,
+    "withExpiry": 4362
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 43
+      "count": 65
     }
   ],
   "expiringSoon": [
@@ -339,6 +339,12 @@
       "days": 3
     },
     {
+      "slug": "kolobeudeuraegonjeu",
+      "code": "FEASTOFCOD",
+      "expiry": "2026-12-20",
+      "days": 3
+    },
+    {
       "slug": "kurobas-sr",
       "code": "1214WNRKSZNVHS",
       "expiry": "2026-12-20",
@@ -359,12 +365,6 @@
     {
       "slug": "mihaegyeol-sageonbu",
       "code": "PUA767L3C2",
-      "expiry": "2026-12-20",
-      "days": 3
-    },
-    {
-      "slug": "monster-hunter-idle-rpg",
-      "code": "EXAMDONE2026",
       "expiry": "2026-12-20",
       "days": 3
     }
@@ -431,6 +431,11 @@
       "total": 23
     },
     {
+      "slug": "busy-savior",
+      "active": 11,
+      "total": 46
+    },
+    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
@@ -449,11 +454,6 @@
       "slug": "sword-frontier",
       "active": 11,
       "total": 30
-    },
-    {
-      "slug": "busy-savior",
-      "active": 10,
-      "total": 45
     },
     {
       "slug": "com2us-pro-baseball-v22",

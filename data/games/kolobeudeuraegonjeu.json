@@ -5,14 +5,24 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T03:16:07.086Z",
+  "updatedAt": "2026-12-17T09:22:22.270Z",
   "codes": [
+    {
+      "code": "2026LOTY",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520435609",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
     {
       "code": "ROWL2026F3",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520435609",
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-17",
       "status": "active"
@@ -20,20 +30,10 @@
     {
       "code": "FEASTOFCOD",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
+      "expiry": "2026-12-20",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520435609",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-17",
-      "status": "active"
-    },
-    {
-      "code": "ROWL2026F2",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
-      "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-17",
       "status": "active"
     },
@@ -41,8 +41,18 @@
       "code": "ROWL2026F1",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/jonges_/224503397252",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520435609",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "ROWL2026F2",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224520435609",
       "firstSeen": "2026-12-02",
       "lastSeen": "2026-12-17",
       "status": "active"
