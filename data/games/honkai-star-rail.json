@@ -5,7 +5,7 @@
   "image": "https://media.pocketgamer.com/artwork/ra-94240-1683020037/an-image-of-honkai-star-rail-s-cover.jpg",
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T16:12:45.460Z",
+  "updatedAt": "2026-12-17T22:14:16.720Z",
   "codes": [
     {
       "code": "7B4VU9SSYEVT",
@@ -78,26 +78,6 @@
       "status": "expired"
     },
     {
-      "code": "CTK5DRQVT48F",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/riwen/224514008288",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-18",
-      "status": "expired"
-    },
-    {
-      "code": "AeonAha",
-      "reward": "",
-      "expiry": "2026-12-02",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/riwen/224514008288",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-18",
-      "status": "expired"
-    },
-    {
       "code": "NS4DU8AAGXBP",
       "reward": "",
       "expiry": "2026-12-02",
@@ -108,11 +88,31 @@
       "status": "expired"
     },
     {
+      "code": "AEONAHA",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
+      "status": "expired"
+    },
+    {
+      "code": "CTK5DRQVT48F",
+      "reward": "",
+      "expiry": "2026-12-02",
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-12-18",
+      "status": "expired"
+    },
+    {
       "code": "4TKSX77Y58QK",
       "reward": "",
       "expiry": "2026-12-02",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/riwen/224514008288",
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-11-13",
       "lastSeen": "2026-12-18",
       "status": "expired"
@@ -371,8 +371,8 @@
       "code": "OMEGA",
       "reward": "",
       "expiry": "2026-12-02",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/riwen/224514008288",
+      "postedAt": "2026-11-28",
+      "sourceUrl": "https://blog.naver.com/review-box-man/224490470581",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-18",
       "status": "expired"

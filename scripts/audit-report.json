@@ -1,41 +1,27 @@
 {
- "generatedAt": "2026-12-17T12:51:07.387Z",
- "window": "20261215~20261217",
+ "generatedAt": "2026-12-17T21:57:59.853Z",
+ "window": "20261216~20261218",
  "lounges": 2454,
- "posts": 1029,
- "couponPosts": 49,
- "fixedTracked": [
-  "광전사 키우기 | UPDATE261217 | 12월 17일(목) 업데이트 상세 안내",
-  "픽셀 테이머즈 | RETURNTAMER | [이벤트] 어서 오세요, 테이머! 대격변 기념 쿠폰",
-  "퍼즐 오브 Z | PNSSR12DEC | 🎁스토어 리뷰 이벤트(12/15~12/28)",
-  "영혼 키우기 : 두 얼굴의 소녀들 | SOUL-RAIN | [이벤트] 12월 17일 (목) ◈ 데일리 쿠폰!"
- ],
- "addedLounges": [
-  "트리 오브 세이비어: 네버랜드 (Tree_Of_Savior_Neverland) → /tree-of-savior-neverland/ | TOSNFUN"
- ],
+ "posts": 733,
+ "couponPosts": 32,
+ "fixedTracked": [],
+ "addedLounges": [],
  "labelOnly": [
   "이사만루26 | 2026-12-17 | [이벤트] 키워드 쿠폰 이벤트 안내",
   "아주르 오스 | 2026-12-16 | 📢 -아주르 오스- 쿠폰 코드 사용 안내",
-  "아주르 오스 | 2026-12-15 | 📢 아주르 오스  정식 출시 안내",
   "바이오하자드 서바이벌 유닛 | 2026-12-16 | ◤ 신규 영웅 등장 예고 ◢",
   "이터널 리턴 | 2026-12-16 | 야근만담회 시즌13 1회차 방송 안내",
   "천마: 복수자들 | 2026-12-17 | 📣연맹 모집 이벤트 안내",
+  "라스트 소녀 전사 | 2026-12-18 | 💍 신서버 S6115 오픈 안내",
   "드래곤에어 : 침묵의 신 | 2026-12-16 | 【이벤트】 🎉 북유럽 신화 크로스오버 Coming Soon - 이벤트 총정리&응원 메시지",
-  "드래곤에어 : 침묵의 신 | 2026-12-15 | 【이벤트】 🐀 세 개의 귀 의뢰 - 사막에 숨겨진 보물 💰",
-  "드림 가든: 추억의 힐링 경영 | 2026-12-15 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
-  "호드 워:어벤저의 소환 | 2026-12-15 | 주간 이벤트-정답을 맞혀보세요!(12/15-12/20)",
   "다함께 돔황챠 | 2026-12-17 | 크리스마스 이벤트 안내 (12/17 ~ 12/31)",
   "광전사 키우기 | 2026-12-17 | 🎄 크리스마스 소원 걸기 이벤트",
-  "이세계 쏘녀 키우기 | 2026-12-15 | 🎁 업데이트 지연 보상 쿠폰 · 2027년 1월 14일 오전 11시 7분까지",
-  "잡템키우기 RPG | 2026-12-15 | [공지] 12월 19일(토) 오후 8시 업데이트 예정 안내",
   "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-16 | [이벤트] 🔮징글볼러 테마 팀 구성 이벤트!",
-  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-15 | 🎄[12일간의 선물] 12일 출석 완주하고 선물 받으세요!",
   "OMG: 여신키우기 | 2026-12-16 | 📖모험가님의 비결 공유해 주세요~!(12/16-12/31)",
   "OMG: 여신키우기 | 2026-12-16 | 🛠️ 버그 제보 이벤트",
   "페르소나5: 더 팬텀 X | 2026-12-16 | (점검 완료) 12월 17일(목) 점검 업데이트 안내",
   "전생했더니 검 한 자루 | 2026-12-17 | 똑같아 보인다고? 👀 틀린 그림 찾기!🔍",
   "삼국지 오리진2: 적벽대전 | 2026-12-16 | 🎁 GURU 황금 충전 쿠폰 반환 - 12월 특혜 반환 이벤트 (12.17 ~ 19)",
-  "스카이 어비스: 혈맹의 서약 | 2026-12-15 | [라운지 이벤트]주간 퀴즈 이벤트",
   "탑 포스 | 2026-12-17 | 지휘관님, 탑 포스 공식 라운지에 오신 것을 환영합니다! 🎉",
   "명조:워더링 웨이브 | 2026-12-16 | 🏠 「띵조 아지트 in 강남: 끝과 시작이 만나는 곳」 유의사항 종합 안내"
  ],
@@ -63,16 +49,6 @@
    ]
   },
   {
-   "game": "다크엔젤:천사 강림",
-   "loungeId": "Dark_Angel_Angel_Advent",
-   "feedId": 8584540,
-   "date": "2026-12-15",
-   "title": "[이벤트] Ustore 포인트 20배 반환 & 무료 쿠폰 증정 이벤트 (12/15)",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjExMjdfMTg0/MDAxNzk1NzY0MTU3MDg0.tMtO050f7_yDHAlyKvgVXCe5Mvbvw0IztoqNre5BF7Ug.dejNqeIjKmqBirqQ89tCW4mSevP2NEcXO0DDIj1PPDEg.PNG/700x154.png?type=w1678"
-   ]
-  },
-  {
    "game": "삼국지 오리진2: 적벽대전",
    "loungeId": "samgukji_origin2",
    "feedId": 8592455,
@@ -82,16 +58,6 @@
     "https://nng-phinf.pstatic.net/MjAyNTEyMTZfMjIw/MDAxNzY1ODY2MzU2Mzk4.9-qcwuG-Mgc6rDvl0mXHKfGJVoIKMCUmLmKkF6JBNCwg.IjrxQDfy-1ce-2bV_0sDjjKSwG7NXClBpJnfGY4ZMesg.PNG/%E5%8F%91%E8%B4%B4%E5%9B%BE-%E6%B4%BB%E5%8A%A8.png?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNTA3MTZfMjM5/MDAxNzUyNjM0OTY3NTE0.3ImPslOJTNDXRVRoy7vSw0wShYgTTqoBHyh4FU8gvKgg.YjlxLq0_xT9KzZ8J8SRNvgjG95OJ4u4C5omOAo6K4x0g.PNG/image.png?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNTA3MTZfMjMw/MDAxNzUyNjM0OTgzODcx.1O_iBhAVhEtq3YgCuQCk4GPwjKuGPKsZytb2V5JZy-cg.-_YkF0CdSzcvDPbrQOBOWZ4I2fvlVLaCs2dH6XONyfEg.JPEG/img_v3_02o2_06591e35-06d2-454c-a89f-923ef64818dg.jpg?type=w1678"
-   ]
-  },
-  {
-   "game": "다크엔젤: 심연의 날개",
-   "loungeId": "Wings_of_the_Goddess",
-   "feedId": 8584539,
-   "date": "2026-12-15",
-   "title": "[이벤트] Ustore 포인트 20배 반환 & 무료 쿠폰 증정 이벤트 (12/15)",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjExMjdfMjY0/MDAxNzk1NzYzMTY0OTEw.T_zhv_iWBcRb_CRcuoWSAriw3HvqEFrSqlNZWO4TkYMg.O_kInYxEbOwhucKq7FhrzD7wFxaSkKagw1VufBai-kEg.JPEG/700x154_3.jpg?type=w1678"
    ]
   },
   {
