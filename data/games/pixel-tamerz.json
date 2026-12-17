@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMDJfNDkg/MDAxNzkzNjExMTU1NDYz.fnug5tQoWE9fm2_aZLHcOsEwnhPsZNPfqbFv4ImQM_Yg.zrO5Q6XISwBu6U_R8eXKcw7qacRrymSG9IU689HohaAg.PNG/banner_lounge_long_notice.png",
   "source": "naver-lounge",
   "loungeId": "PIXEL_TAMERZ",
-  "sourceUrl": "https://game.naver.com/lounge/PIXEL_TAMERZ/board/detail/8400986",
+  "sourceUrl": "https://game.naver.com/lounge/PIXEL_TAMERZ/board/detail/8595847",
   "howTo": "- 설정 > 쿠폰 입력에서 입력해 주세요. - 보상은 입력 즉시 지급됩니다. ■ 유의 사항 • 쿠폰은 계정당 1회",
-  "postCount": 4,
-  "updatedAt": "2026-12-17T09:08:17.981Z",
+  "postCount": 5,
+  "updatedAt": "2026-12-17T13:28:45.225Z",
   "codes": [
+    {
+      "code": "RETURNTAMER",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
     {
       "code": "SORRYFIREGOD",
       "reward": "",

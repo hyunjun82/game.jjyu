@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T09:33:01.727Z",
+  "generatedAt": "2026-12-17T13:33:38.553Z",
   "today": "2026-12-17",
-  "todayNew": 65,
+  "todayNew": 77,
   "totals": {
-    "games": 519,
-    "codes": 7577,
-    "active": 1094,
+    "games": 522,
+    "codes": 7589,
+    "active": 1106,
     "expired": 6483,
-    "withExpiry": 4362
+    "withExpiry": 4365
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 65
+      "count": 77
     }
   ],
   "expiringSoon": [
@@ -297,6 +297,12 @@
       "days": 2
     },
     {
+      "slug": "raising-souls",
+      "code": "SOUL-RAIN",
+      "expiry": "2026-12-19",
+      "days": 2
+    },
+    {
       "slug": "top-heroes",
       "code": "GB36AF82F3",
       "expiry": "2026-12-19",
@@ -361,12 +367,6 @@
       "code": "9EU5XTVRVL",
       "expiry": "2026-12-20",
       "days": 3
-    },
-    {
-      "slug": "mihaegyeol-sageonbu",
-      "code": "PUA767L3C2",
-      "expiry": "2026-12-20",
-      "days": 3
     }
   ],
   "topGames": [
@@ -382,8 +382,8 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 19,
-      "total": 66
+      "active": 20,
+      "total": 67
     },
     {
       "slug": "aniimo",
@@ -396,14 +396,14 @@
       "total": 36
     },
     {
+      "slug": "idle-berserker",
+      "active": 17,
+      "total": 64
+    },
+    {
       "slug": "raas",
       "active": 17,
       "total": 21
-    },
-    {
-      "slug": "idle-berserker",
-      "active": 16,
-      "total": 63
     },
     {
       "slug": "sonyeojeonseon2-mangmyeong",
@@ -471,5 +471,5 @@
       "total": 10
     }
   ],
-  "noImage": 145
+  "noImage": 147
 }

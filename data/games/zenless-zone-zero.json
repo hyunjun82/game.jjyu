@@ -5,8 +5,18 @@
   "image": "https://media.pocketgamer.com/artwork/na-34179-1710751368/zenless-zone-zero-ios-android-amplifying-cover.jpg",
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T09:14:11.334Z",
+  "updatedAt": "2026-12-17T13:08:36.580Z",
   "codes": [
+    {
+      "code": "RETURN2ZZZ",
+      "reward": "",
+      "expiry": "2027-01-12",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/stay_pick/224518818260",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
     {
       "code": "GJFN37PG2K",
       "reward": "",
@@ -18,12 +28,12 @@
       "status": "active"
     },
     {
-      "code": "RETURN2ZZZ",
+      "code": "HOLLOWRUN34",
       "reward": "",
-      "expiry": "2027-01-12",
-      "postedAt": "2026-12-07",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
-      "firstSeen": "2026-12-07",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/stay_pick/224518818260",
+      "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-17",
       "status": "active"
     },
@@ -31,8 +41,8 @@
       "code": "LEVELUP34",
       "reward": "",
       "expiry": "2027-01-12",
-      "postedAt": "2026-12-07",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/stay_pick/224518818260",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-17",
       "status": "active"
@@ -41,17 +51,7 @@
       "code": "INKSHIFT34",
       "reward": "",
       "expiry": "2027-01-12",
-      "postedAt": "2026-12-07",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-17",
-      "status": "active"
-    },
-    {
-      "code": "HOLLOWRUN34",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
+      "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/stay_pick/224518818260",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-17",
@@ -61,8 +61,8 @@
       "code": "ZENLESSGIFT",
       "reward": "50 Polychrome, 2 Official Investigator Log, 3 W-Engine Power Supply, 1 Bangboo Algorithm Module",
       "expiry": "2027-01-12",
-      "postedAt": "2026-12-07",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224507458241",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/stay_pick/224518818260",
       "firstSeen": "2026-08-31",
       "lastSeen": "2026-12-17",
       "status": "active"
