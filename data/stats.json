@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-17T13:33:38.553Z",
-  "today": "2026-12-17",
-  "todayNew": 77,
+  "generatedAt": "2026-12-17T16:30:16.177Z",
+  "today": "2026-12-18",
+  "todayNew": 3,
   "totals": {
     "games": 522,
-    "codes": 7589,
-    "active": 1106,
-    "expired": 6483,
-    "withExpiry": 4365
+    "codes": 7592,
+    "active": 1077,
+    "expired": 6515,
+    "withExpiry": 4368
   },
   "newByDate": [
-    {
-      "date": "2026-12-04",
-      "count": 68
-    },
     {
       "date": "2026-12-05",
       "count": 48
@@ -65,307 +61,311 @@
     {
       "date": "2026-12-17",
       "count": 77
+    },
+    {
+      "date": "2026-12-18",
+      "count": 3
     }
   ],
   "expiringSoon": [
     {
-      "slug": "adventureofheroes",
-      "code": "WEEKENDB4A9N",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "dragon-village-3",
-      "code": "MYREMINE",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "eternal-return",
-      "code": "S13GLORYSTART",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "honkai-star-rail",
-      "code": "HT4DV8SBYFTB",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "honkai-star-rail",
-      "code": "7SLDDQTSZESF",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "honkai-star-rail",
-      "code": "4A5DU8BBHXT3",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "honkai-star-rail",
-      "code": "2026HYFXOXO",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "honkai-star-rail",
-      "code": "REDVELVETFR1",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "mir2-revolution",
-      "code": "FROST2026",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "reverse-1999",
-      "code": "황금빛바다의휴가",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "samgukji-origin2",
-      "code": "7162-38a47b8e9-1",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "NOVUDCOUP",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "DALUGOPLAYNOW",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "ENDLESSAR1SE",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "HUNT3RGU1DE",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "WITHYOUHUNTERS",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "BEYONDUPD4TE",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "GOATGUNHEE",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "25THANNIV",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "4D4N_M0N4RCH",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "solo-leveling-arise",
-      "code": "CMN0TE09",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
-      "slug": "the-cozy-florist",
-      "code": "Ddf25d7d",
-      "expiry": "2026-12-17",
-      "days": 0
-    },
-    {
       "slug": "cheon-sam-mu",
       "code": "20261119UPDATE",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "heros-land-m",
       "code": "CT9pv9Ba",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "jeuseu-omanui-sin",
       "code": "WITHZEUS1215",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "jeuseu-omanui-sin",
       "code": "OLYMPUSLIVE1215",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "moayong",
       "code": "TH261205WFDED",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "moayong",
       "code": "MOAYONG",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "moayong",
       "code": "HEROES",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "nostalgic-corner-store",
       "code": "GIFTVDxBeW",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "nuksam",
       "code": "ALDZPU",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "nyangachi",
       "code": "NYANG120",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "raising-souls",
       "code": "SOUL-NOVA",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "tales-of-angels",
       "code": "H6R2WD",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "temppal-obeogieodeu",
       "code": "THANKSPLAYERS2",
       "expiry": "2026-12-18",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "heart-of-valor",
       "code": "happyweekend79",
       "expiry": "2026-12-19",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "idle-berserker",
       "code": "DECDEC6068",
       "expiry": "2026-12-19",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "last-war-survival",
       "code": "T5X79BVSDSX7",
       "expiry": "2026-12-19",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "raising-souls",
       "code": "SOUL-RAIN",
       "expiry": "2026-12-19",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "top-heroes",
       "code": "GB36AF82F3",
       "expiry": "2026-12-19",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "wildgirls-rebirth",
       "code": "SURPRISE1212",
       "expiry": "2026-12-19",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "beast-lord-the-new-land",
       "code": "BL08MW3QR",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "eternal-evolution",
       "code": "EE1203YF9W",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "eternal-evolution",
       "code": "EE1201V56D",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "ghostvengers",
       "code": "E6DSEM18",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "gungsin-idle-rpg",
       "code": "WEERxXpX1x",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "kolobeudeuraegonjeu",
       "code": "FEASTOFCOD",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "kurobas-sr",
       "code": "1214WNRKSZNVHS",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "merge-seasons",
       "code": "harvestjoy",
       "expiry": "2026-12-20",
-      "days": 3
+      "days": 2
     },
     {
       "slug": "mihaegyeol-sageonbu",
       "code": "9EU5XTVRVL",
       "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "mihaegyeol-sageonbu",
+      "code": "PUA767L3C2",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "monster-hunter-idle-rpg",
+      "code": "EXAMDONE2026",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "neisyeonseu-obeu-dakeuniseu",
+      "code": "GIFT1214",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "potatozombie",
+      "code": "7JASN5AA5VK3D2",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "soul-strike",
+      "code": "SS12H4XM",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "vardian",
+      "code": "UP1214",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "whiteout-survival",
+      "code": "4EmrNaz4a",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "whiteout-survival",
+      "code": "WOS27TGS",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "devil-2m",
+      "code": "degli1214",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "dream-samguk",
+      "code": "4BRMXPK",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "ghost-hunter",
+      "code": "1219qwe",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "ghost-hunter",
+      "code": "1220qwe",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "god-kkaebi",
+      "code": "rng6tops",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "heroes-tales2",
+      "code": "HJBHY1214",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "inpiniteu-maejikreideu",
+      "code": "SAMWICHULTIMATE3",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "silver-palace",
+      "code": "JPOOH",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "silver-palace",
+      "code": "SP777",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "silver-palace",
+      "code": "SP888",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "silver-palace",
+      "code": "SP1214",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "silver-palace",
+      "code": "SILVERPALACESPB",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "silver-palace",
+      "code": "SILVERGIFT",
+      "expiry": "2026-12-21",
+      "days": 3
+    },
+    {
+      "slug": "silver-palace",
+      "code": "SILVERPALACE1214",
+      "expiry": "2026-12-21",
       "days": 3
     }
   ],

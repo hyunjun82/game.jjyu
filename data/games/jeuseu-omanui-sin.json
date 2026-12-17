@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T13:16:20.443Z",
+  "updatedAt": "2026-12-17T16:19:57.354Z",
   "codes": [
     {
       "code": "WITHZEUS1215",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/kkodug9/224519293922",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "active"
     },
     {
@@ -24,27 +24,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/kkodug9/224519293922",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-17",
-      "status": "active"
-    },
-    {
-      "code": "ZEUSLIVE1ST",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/choiyoung9716/224519748002",
-      "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-17",
-      "status": "active"
-    },
-    {
-      "code": "DEVLIVE0911",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/choiyoung9716/224519748002",
-      "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "active"
     },
     {
@@ -54,7 +34,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/zeimer/224483788874",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -64,7 +44,7 @@
       "postedAt": "2026-11-19",
       "sourceUrl": "https://blog.naver.com/zeimer/224483788874",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -155,6 +135,26 @@
       "sourceUrl": "https://blog.naver.com/jonges_/224452379224",
       "firstSeen": "2026-10-29",
       "lastSeen": "2026-11-17",
+      "status": "expired"
+    },
+    {
+      "code": "ZEUSLIVE1ST",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/choiyoung9716/224519748002",
+      "firstSeen": "2026-10-20",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "DEVLIVE0911",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/choiyoung9716/224519748002",
+      "firstSeen": "2026-10-20",
+      "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {

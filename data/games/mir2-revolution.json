@@ -8,24 +8,15 @@
   "sourceUrl": "https://game.naver.com/lounge/INFINITE_Awakening/board/detail/8593879",
   "howTo": "게임 접속 후 [설정] → [활성화 코드 교환]에서 코드를 입력해 주세요. ⚠️ 유의사항 각 선물코드는 계정당 1회만 사용할 수 있습니다. 보상은 게임 내 우편 또는 가방으로 지급될 수 있습니다.",
   "postCount": 13,
-  "updatedAt": "2026-12-17T13:28:08.932Z",
+  "updatedAt": "2026-12-17T16:05:48.172Z",
   "codes": [
-    {
-      "code": "FROST2026",
-      "reward": "",
-      "expiry": "2026-12-17",
-      "postedAt": "2026-12-17",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "status": "active"
-    },
     {
       "code": "weekmir001",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "active"
     },
     {
@@ -34,7 +25,7 @@
       "expiry": null,
       "postedAt": "2026-12-10",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "active"
     },
     {
@@ -43,8 +34,17 @@
       "expiry": null,
       "postedAt": "2026-12-05",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "active"
+    },
+    {
+      "code": "FROST2026",
+      "reward": "",
+      "expiry": "2026-12-17",
+      "postedAt": "2026-12-17",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
+      "status": "expired"
     },
     {
       "code": "cawjj99",
@@ -52,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-11-20",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -70,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -79,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-10-30",
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -88,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-07-08",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -97,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-07-08",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -106,7 +106,7 @@
       "expiry": null,
       "postedAt": "2026-06-30",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -115,7 +115,7 @@
       "expiry": null,
       "postedAt": "2026-07-08",
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -124,7 +124,7 @@
       "expiry": null,
       "postedAt": "2026-07-08",
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -133,7 +133,7 @@
       "expiry": null,
       "postedAt": "2026-07-02",
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -142,7 +142,7 @@
       "expiry": null,
       "postedAt": "2026-07-02",
       "firstSeen": "2026-09-14",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
       "status": "expired"
     }
   ]
