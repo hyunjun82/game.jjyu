@@ -5,24 +5,14 @@
   "image": "https://media.pocketgamer.com/artwork/na-35281-1715117393/solo-leveling-arise-sung-jinwoo.jpg",
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T00:13:28.806Z",
+  "updatedAt": "2026-12-17T03:09:38.958Z",
   "codes": [
-    {
-      "code": "THALIACODEROSSI",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224503392623",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-17",
-      "status": "active"
-    },
     {
       "code": "NOVUDCOUP",
       "reward": "",
       "expiry": "2026-12-17",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224503392623",
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/riwen/224490384874",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-17",
       "status": "active"
@@ -31,8 +21,8 @@
       "code": "DALUGOPLAYNOW",
       "reward": "",
       "expiry": "2026-12-17",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224503392623",
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/riwen/224490384874",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-17",
       "status": "active"
@@ -116,6 +106,16 @@
       "firstSeen": "2026-09-29",
       "lastSeen": "2026-11-21",
       "status": "active"
+    },
+    {
+      "code": "THALIACODEROSSI",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-24",
+      "sourceUrl": "https://blog.naver.com/riwen/224490384874",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
     },
     {
       "code": "BEYONDAR1SE",

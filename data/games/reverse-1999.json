@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T00:18:13.233Z",
+  "updatedAt": "2026-12-17T03:14:18.489Z",
   "codes": [
     {
       "code": "황금빛바다의휴가",
@@ -21,11 +21,11 @@
       "code": "reverseculture",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/p0larbear23/224489778964",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/kk5245kk/224519826753",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-17",
-      "status": "expired"
+      "status": "active"
     },
     {
       "code": "에파이스토노스의지배자",
@@ -41,18 +41,8 @@
       "code": "gift4u",
       "reward": "",
       "expiry": "2026-11-05",
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/p0larbear23/224489778964",
-      "firstSeen": "2026-10-06",
-      "lastSeen": "2026-12-17",
-      "status": "expired"
-    },
-    {
-      "code": "yyy1999ccc",
-      "reward": "",
-      "expiry": "2026-11-05",
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/p0larbear23/224489778964",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/kk5245kk/224519826753",
       "firstSeen": "2026-10-06",
       "lastSeen": "2026-12-17",
       "status": "expired"
@@ -61,18 +51,28 @@
       "code": "grandopen1999",
       "reward": "",
       "expiry": "2026-11-05",
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/p0larbear23/224489778964",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/kk5245kk/224519826753",
       "firstSeen": "2026-10-06",
       "lastSeen": "2026-12-17",
       "status": "expired"
     },
     {
-      "code": "1999GIFT",
+      "code": "1999gift",
       "reward": "",
       "expiry": "2026-11-05",
-      "postedAt": "2026-12-06",
-      "sourceUrl": "https://blog.naver.com/cozy_days-/224505955004",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/kk5245kk/224519826753",
+      "firstSeen": "2026-10-06",
+      "lastSeen": "2026-12-17",
+      "status": "expired"
+    },
+    {
+      "code": "yyy1999ccc",
+      "reward": "",
+      "expiry": "2026-11-05",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/kk5245kk/224519826753",
       "firstSeen": "2026-10-06",
       "lastSeen": "2026-12-17",
       "status": "expired"

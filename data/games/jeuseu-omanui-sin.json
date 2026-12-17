@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T00:19:47.460Z",
+  "updatedAt": "2026-12-17T03:15:51.932Z",
   "codes": [
     {
       "code": "WITHZEUS1215",
@@ -24,6 +24,26 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/kkodug9/224519293922",
       "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "ZEUSLIVE1ST",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/choiyoung9716/224519748002",
+      "firstSeen": "2026-10-20",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
+    {
+      "code": "DEVLIVE0911",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/choiyoung9716/224519748002",
+      "firstSeen": "2026-10-20",
       "lastSeen": "2026-12-17",
       "status": "active"
     },
@@ -139,26 +159,6 @@
     },
     {
       "code": "ZEUSDEV0828",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-10-24",
-      "sourceUrl": "https://blog.naver.com/jonges_/224452379224",
-      "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-17",
-      "status": "expired"
-    },
-    {
-      "code": "ZEUSLIVE1ST",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-10-24",
-      "sourceUrl": "https://blog.naver.com/jonges_/224452379224",
-      "firstSeen": "2026-10-20",
-      "lastSeen": "2026-11-17",
-      "status": "expired"
-    },
-    {
-      "code": "DEVLIVE0911",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-10-24",

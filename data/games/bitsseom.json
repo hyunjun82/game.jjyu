@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T00:21:51.909Z",
+  "updatedAt": "2026-12-17T03:18:02.612Z",
   "codes": [
+    {
+      "code": "ASDFG10101",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/make123happen/224519925591",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "status": "active"
+    },
     {
       "code": "S3TP36M59J",
       "reward": "",
@@ -41,7 +51,7 @@
       "code": "FC1234",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-17",
+      "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/poss12388/224518264370",
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-12-17",

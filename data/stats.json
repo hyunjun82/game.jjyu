@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T00:36:19.693Z",
+  "generatedAt": "2026-12-17T03:25:37.559Z",
   "today": "2026-12-17",
-  "todayNew": 34,
+  "todayNew": 43,
   "totals": {
-    "games": 518,
-    "codes": 7546,
-    "active": 1058,
-    "expired": 6488,
-    "withExpiry": 4350
+    "games": 519,
+    "codes": 7555,
+    "active": 1070,
+    "expired": 6485,
+    "withExpiry": 4355
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-17",
-      "count": 34
+      "count": 43
     }
   ],
   "expiringSoon": [
@@ -113,6 +113,12 @@
     {
       "slug": "honkai-star-rail",
       "code": "REDVELVETFR1",
+      "expiry": "2026-12-17",
+      "days": 0
+    },
+    {
+      "slug": "mir2-revolution",
+      "code": "FROST2026",
       "expiry": "2026-12-17",
       "days": 0
     },
@@ -361,12 +367,6 @@
       "code": "EXAMDONE2026",
       "expiry": "2026-12-20",
       "days": 3
-    },
-    {
-      "slug": "neisyeonseu-obeu-dakeuniseu",
-      "code": "GIFT1214",
-      "expiry": "2026-12-20",
-      "days": 3
     }
   ],
   "topGames": [
@@ -381,6 +381,11 @@
       "total": 80
     },
     {
+      "slug": "genshin-impact",
+      "active": 19,
+      "total": 66
+    },
+    {
       "slug": "aniimo",
       "active": 18,
       "total": 20
@@ -389,11 +394,6 @@
       "slug": "changsulsa-kiugix",
       "active": 17,
       "total": 36
-    },
-    {
-      "slug": "genshin-impact",
-      "active": 17,
-      "total": 65
     },
     {
       "slug": "raas",
@@ -446,11 +446,6 @@
       "total": 11
     },
     {
-      "slug": "solo-leveling-arise",
-      "active": 11,
-      "total": 19
-    },
-    {
       "slug": "sword-frontier",
       "active": 11,
       "total": 30
@@ -469,7 +464,12 @@
       "slug": "dungeon-hunter6-awakening",
       "active": 10,
       "total": 53
+    },
+    {
+      "slug": "eternal-chronicle",
+      "active": 10,
+      "total": 10
     }
   ],
-  "noImage": 144
+  "noImage": 145
 }
