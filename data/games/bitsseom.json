@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-17T16:22:08.927Z",
+  "updatedAt": "2026-12-17T20:33:07.479Z",
   "codes": [
     {
       "code": "ASDFG10101",
@@ -28,6 +28,16 @@
       "status": "active"
     },
     {
+      "code": "SAY90",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/vely912/224519244500",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-18",
+      "status": "active"
+    },
+    {
       "code": "REONEPNI",
       "reward": "",
       "expiry": null,
@@ -36,16 +46,6 @@
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-18",
       "status": "active"
-    },
-    {
-      "code": "SAY90",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/vely912/224519244500",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-17",
-      "status": "expired"
     },
     {
       "code": "MARS2025",
