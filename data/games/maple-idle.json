@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T09:05:13.623Z",
+  "updatedAt": "2026-12-18T12:46:47.150Z",
   "codes": [
     {
       "code": "메소",
@@ -138,6 +138,36 @@
       "status": "expired"
     },
     {
+      "code": "30LVCOUPON",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-18",
+      "status": "expired"
+    },
+    {
+      "code": "60LVCOUPON",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-18",
+      "status": "expired"
+    },
+    {
+      "code": "80LVCOUPON",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-18",
+      "status": "expired"
+    },
+    {
       "code": "100LVCOUPON",
       "reward": "",
       "expiry": "2026-12-15",
@@ -149,36 +179,6 @@
     },
     {
       "code": "98LVCOUPON",
-      "reward": "",
-      "expiry": "2026-12-15",
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/gametube123/224514942755",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
-      "status": "expired"
-    },
-    {
-      "code": "80LVCOUPON",
-      "reward": "",
-      "expiry": "2026-12-15",
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/gametube123/224514942755",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
-      "status": "expired"
-    },
-    {
-      "code": "60LVCOUPON",
-      "reward": "",
-      "expiry": "2026-12-15",
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/gametube123/224514942755",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
-      "status": "expired"
-    },
-    {
-      "code": "30LVCOUPON",
       "reward": "",
       "expiry": "2026-12-15",
       "postedAt": "2026-12-14",

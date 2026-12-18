@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T09:19:37.174Z",
+  "generatedAt": "2026-12-18T13:08:11.872Z",
   "today": "2026-12-18",
-  "todayNew": 43,
+  "todayNew": 65,
   "totals": {
-    "games": 523,
-    "codes": 7632,
-    "active": 1110,
-    "expired": 6522,
-    "withExpiry": 4391
+    "games": 529,
+    "codes": 7654,
+    "active": 1133,
+    "expired": 6521,
+    "withExpiry": 4403
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 43
+      "count": 65
     }
   ],
   "expiringSoon": [
@@ -273,6 +273,12 @@
       "days": 2
     },
     {
+      "slug": "raising-souls",
+      "code": "SOUL-CLOUD",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
       "slug": "soul-strike",
       "code": "SS12H4XM",
       "expiry": "2026-12-20",
@@ -361,12 +367,6 @@
       "code": "SP1214",
       "expiry": "2026-12-21",
       "days": 3
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SILVERPALACESPB",
-      "expiry": "2026-12-21",
-      "days": 3
     }
   ],
   "topGames": [
@@ -391,14 +391,14 @@
       "total": 20
     },
     {
+      "slug": "idle-berserker",
+      "active": 18,
+      "total": 65
+    },
+    {
       "slug": "changsulsa-kiugix",
       "active": 17,
       "total": 36
-    },
-    {
-      "slug": "idle-berserker",
-      "active": 17,
-      "total": 64
     },
     {
       "slug": "raas",
@@ -412,8 +412,8 @@
     },
     {
       "slug": "soul-hunter-idle",
-      "active": 14,
-      "total": 46
+      "active": 15,
+      "total": 47
     },
     {
       "slug": "whoa-adventurers",
@@ -471,5 +471,5 @@
       "total": 53
     }
   ],
-  "noImage": 148
+  "noImage": 154
 }

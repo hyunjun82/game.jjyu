@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T09:19:28.058Z",
+  "updatedAt": "2026-12-18T13:01:26.214Z",
   "codes": [
     {
       "code": "HAMA20",
@@ -28,17 +28,17 @@
       "status": "active"
     },
     {
-      "code": "HADES",
+      "code": "26HOLIDAY",
       "reward": "",
       "expiry": "2026-12-14",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/3512979/224513168044",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
-      "code": "26HOLIDAY",
+      "code": "HADES",
       "reward": "",
       "expiry": "2026-12-14",
       "postedAt": "2026-12-13",

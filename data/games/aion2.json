@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T09:05:31.351Z",
+  "updatedAt": "2026-12-18T12:47:03.139Z",
   "codes": [
     {
       "code": "AION2WITHYOU",
@@ -28,11 +28,21 @@
       "status": "active"
     },
     {
+      "code": "SEASON2CELEBRATION",
+      "reward": "",
+      "expiry": "2027-03-03",
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-18",
+      "status": "active"
+    },
+    {
       "code": "THANKSFROMAION2",
       "reward": "",
       "expiry": "2027-03-03",
       "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/thdbdlaeo/224521602108",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-18",
       "status": "active"
@@ -42,7 +52,7 @@
       "reward": "",
       "expiry": "2027-03-03",
       "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/thdbdlaeo/224521602108",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-12-18",
       "status": "active"
@@ -66,16 +76,6 @@
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-09",
       "status": "active"
-    },
-    {
-      "code": "SEASON2CELEBRATION",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/jonges_/224514206422",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-15",
-      "status": "expired"
     },
     {
       "code": "AION2TOGETHER",

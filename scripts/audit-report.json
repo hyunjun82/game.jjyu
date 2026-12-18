@@ -1,10 +1,18 @@
 {
- "generatedAt": "2026-12-17T21:57:59.853Z",
+ "generatedAt": "2026-12-18T12:29:33.613Z",
  "window": "20261216~20261218",
- "lounges": 2454,
- "posts": 733,
- "couponPosts": 32,
- "fixedTracked": [],
+ "lounges": 2455,
+ "posts": 978,
+ "couponPosts": 57,
+ "fixedTracked": [
+  "아르케인 온라인 | ARCAINE30A | 🔧[개발자 노트 #3] 크리스마스,펫 그리고 마왕의성 아르케인, 1.1",
+  "다크에덴R | 신섭오픈 | [이벤트] 신규 서버 오픈 기념 인게임 이벤트 (12/18 ~ 27/1/",
+  "페이트 워 | MERRYXMAS26 | [이벤트] 크리스마스 테마 이벤트가 성대하게 시작됩니다!",
+  "광전사 키우기 | DECDEC8529 | 위클리 쿠폰",
+  "동방 찻집 | pzr4r96867 | 🍵찻집의 주말 보급품 도착! 49탄",
+  "영혼 키우기 : 두 얼굴의 소녀들 | SOUL-CLOUD | [이벤트] 12월 18일 (금) ◈ 데일리 쿠폰!",
+  "소울 헌터 키우기: 방치형 RPG | GM0028 | [안내]v29.0.0 업데이트 GM 노트 입니다(쿠폰)"
+ ],
  "addedLounges": [],
  "labelOnly": [
   "이사만루26 | 2026-12-17 | [이벤트] 키워드 쿠폰 이벤트 안내",
@@ -13,9 +21,14 @@
   "이터널 리턴 | 2026-12-16 | 야근만담회 시즌13 1회차 방송 안내",
   "천마: 복수자들 | 2026-12-17 | 📣연맹 모집 이벤트 안내",
   "라스트 소녀 전사 | 2026-12-18 | 💍 신서버 S6115 오픈 안내",
+  "드래곤에어 : 침묵의 신 | 2026-12-18 | 【게임소식】 아덴시아 노래하는 자들의 기록 - 🧙 추천 크리에이터&영상! 16 (댓글 이",
   "드래곤에어 : 침묵의 신 | 2026-12-16 | 【이벤트】 🎉 북유럽 신화 크로스오버 Coming Soon - 이벤트 총정리&응원 메시지",
+  "드림 가든: 추억의 힐링 경영 | 2026-12-18 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
+  "갓오브하이스쿨: 체인지 | 2026-12-18 | 🎁 유튜브 구독자 3,000명 돌파! 감사의 선물!",
   "다함께 돔황챠 | 2026-12-17 | 크리스마스 이벤트 안내 (12/17 ~ 12/31)",
   "광전사 키우기 | 2026-12-17 | 🎄 크리스마스 소원 걸기 이벤트",
+  "이모탈 라이징: 불멸의 각성 | 2026-12-18 | 🌎 새로운 신, 대지의 여신이자 신들의 어머니 가이아가 이모탈 대륙에 찾아옵니다. ",
+  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-18 | [주간이벤트] 원스토어 설치 인증하고 보상 받아가세요!",
   "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-16 | [이벤트] 🔮징글볼러 테마 팀 구성 이벤트!",
   "OMG: 여신키우기 | 2026-12-16 | 📖모험가님의 비결 공유해 주세요~!(12/16-12/31)",
   "OMG: 여신키우기 | 2026-12-16 | 🛠️ 버그 제보 이벤트",
@@ -23,6 +36,7 @@
   "전생했더니 검 한 자루 | 2026-12-17 | 똑같아 보인다고? 👀 틀린 그림 찾기!🔍",
   "삼국지 오리진2: 적벽대전 | 2026-12-16 | 🎁 GURU 황금 충전 쿠폰 반환 - 12월 특혜 반환 이벤트 (12.17 ~ 19)",
   "탑 포스 | 2026-12-17 | 지휘관님, 탑 포스 공식 라운지에 오신 것을 환영합니다! 🎉",
+  "Total Football - 25/26 시즌 | 2026-12-18 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (12/21 ~ 12/27)",
   "명조:워더링 웨이브 | 2026-12-16 | 🏠 「띵조 아지트 in 강남: 끝과 시작이 만나는 곳」 유의사항 종합 안내"
  ],
  "imageOnly": [
@@ -46,6 +60,28 @@
     "https://nng-phinf.pstatic.net/MjAyNjEyMTZfMjk4/MDAxNzk3Mzg3MDkyMTM1.fqR5IOgQLImfecIo6zAxF9wIHyPP8bw3SdArBdA6DRQg.ZFY7l5VXpeijzzvkI56oqjlk5VOpaLRdnlImGQwfjtsg.JPEG/800-200-1.jpg?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMTZfMjYy/MDAxNzk3Mzg3MTE3Nzk0.i_k7lXZdSWZYWxjBqPoisrHPVgGTo2yHipcXgMV6bTog.UG-2i897v3E7icrMIwTinfhae3DgZ6nir_HvH9temDAg.PNG/e83fd209478a50bcc518a2e41bd540d3.png?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMTZfMjkw/MDAxNzk3Mzg3MTY0Njk1.DE6hpehhjMwWU_eFMr4Q3hF8LivRN0OhrFF9I2tKEucg._iCjOoudVofx_I06KJ2adK5OHnz3gBrzeeeR3wgw7fEg.JPEG/1280.jpg?type=w1678"
+   ]
+  },
+  {
+   "game": "미르의 전설2: 레볼루션",
+   "loungeId": "INFINITE_Awakening",
+   "feedId": 8599650,
+   "date": "2026-12-18",
+   "title": "[쿠폰]🎁주말 공성전 준비 선물! ⚔️출전 준비는 든든하게!",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTgz/MDAxNzk2Mzc1NzI0NTcz.Q5PUEESNeXmxl8nJOfNtDKtBa7y4pok-mAxEWahdLLsg.XiHrwphjTMEkT6bZBKm3yPky1mwXEWzVQe5hlOFy3Gsg.JPEG/800x200-%E7%89%88%E5%A4%B4_%E7%A4%BC%E5%8C%85.jpg?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTAz/MDAxNzk2Mzc1NzAwOTEy.rM533UoZtT5bjaEHQH-di0JKXkWM5oR1PFoaF6OV5Gkg.C2IHYpeSie2-X6o0enenQTc10KlC7fslfOOwm3W6Ilkg.JPEG/11-%E8%B7%A8%E6%9C%8D%E6%94%BB%E5%9F%8E%E6%88%98%E5%89%8D%E5%87%86%E5%A4%87%E7%A4%BC.jpg?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjU3/MDAxNzk2Mzc1NzMzNjM1.5bB5u89LLAzf61h9sUqxiKVE7m_j0pHEsH7Ifb-8QD0g.Mk3kgYeZjZrOYtD3xQhgLg1UthUUuUJyUtkcR3-XTu4g.JPEG/800x200-%E7%89%88%E5%B0%BE.jpg?type=w1678"
+   ]
+  },
+  {
+   "game": "라그나로크X: Next Generation",
+   "loungeId": "RAGNAROK_X_Next_Generation",
+   "feedId": 8599011,
+   "date": "2026-12-18",
+   "title": "공식 홈페이지 쿠폰 혜택 🎫",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTA5/MDAxNzk3NTc4MDM0MDk2.zzh0-552RWxEF85cz_aW3ePLoPTPcw_YiVbS0OGL0vUg.o5x_tHJkivyE4GDqbHC8Oc9yR4TByWYhtn5NvMbICBkg.PNG/kr.png?type=w1678"
    ]
   },
   {
