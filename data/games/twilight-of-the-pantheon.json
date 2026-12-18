@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Twilight_of_the_Pantheon/board/detail/8582647",
   "howTo": "게임 내 설정 → 쿠폰 에서 코드를 입력해 주세요. 쿠폰은 계정당 1회 사용할 수 있습니다.",
   "postCount": 3,
-  "updatedAt": "2026-12-18T13:07:49.722Z",
+  "updatedAt": "2026-12-18T15:41:55.932Z",
   "codes": [
     {
       "code": "w1214g5nq0",
@@ -16,7 +16,7 @@
       "expiry": null,
       "postedAt": "2026-12-14",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "expiry": null,
       "postedAt": "2026-12-07",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -34,8 +34,8 @@
       "expiry": null,
       "postedAt": "2026-12-04",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-18",
-      "status": "active"
+      "lastSeen": "2026-12-19",
+      "status": "expired"
     },
     {
       "code": "m2612g0w3s",
@@ -43,8 +43,8 @@
       "expiry": null,
       "postedAt": "2026-12-04",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-18",
-      "status": "active"
+      "lastSeen": "2026-12-19",
+      "status": "expired"
     }
   ]
 }
