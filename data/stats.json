@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T05:26:14.495Z",
+  "generatedAt": "2026-12-18T09:19:37.174Z",
   "today": "2026-12-18",
-  "todayNew": 27,
+  "todayNew": 43,
   "totals": {
     "games": 523,
-    "codes": 7616,
-    "active": 1099,
-    "expired": 6517,
-    "withExpiry": 4385
+    "codes": 7632,
+    "active": 1110,
+    "expired": 6522,
+    "withExpiry": 4391
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 27
+      "count": 43
     }
   ],
   "expiringSoon": [
@@ -261,6 +261,12 @@
       "days": 2
     },
     {
+      "slug": "omg-goddess",
+      "code": "4tawsygs",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
       "slug": "potatozombie",
       "code": "7JASN5AA5VK3D2",
       "expiry": "2026-12-20",
@@ -359,12 +365,6 @@
     {
       "slug": "silver-palace",
       "code": "SILVERPALACESPB",
-      "expiry": "2026-12-21",
-      "days": 3
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SILVERGIFT",
       "expiry": "2026-12-21",
       "days": 3
     }
