@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-17T23:43:15.487Z",
+  "generatedAt": "2026-12-18T02:56:25.215Z",
   "games": [
     {
       "slug": "lastarks",
@@ -53,13 +53,13 @@
     {
       "slug": "oops-tomb-raid",
       "loungeId": "Oops_Tomb_Raid",
-      "titleKo": "Oops_Tomb_Raid",
+      "titleKo": "어쩌다 도굴",
       "titleEn": "Oops Tomb Raid"
     },
     {
       "slug": "dokkaebi-girl",
       "loungeId": "Dokkaebi_Girl",
-      "titleKo": "Dokkaebi_Girl",
+      "titleKo": "도깨비 소녀와 함께",
       "titleEn": "Dokkaebi Girl"
     },
     {
@@ -77,19 +77,19 @@
     {
       "slug": "dragoon-of-the-wind",
       "loungeId": "Dragoon_Of_The_Wind",
-      "titleKo": "Dragoon_Of_The_Wind",
+      "titleKo": "바람의 드래군M",
       "titleEn": "Dragoon Of The Wind"
     },
     {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
-      "titleKo": "Echocalypse_Scarlet_Covenant",
+      "titleKo": "에코칼립스: 진홍의 서약",
       "titleEn": "Echocalypse Scarlet Covenant"
     },
     {
       "slug": "weapon-master",
       "loungeId": "WeaponMaster",
-      "titleKo": "WeaponMaster",
+      "titleKo": "웨폰마스터 키우기",
       "titleEn": "Weapon Master"
     },
     {
@@ -99,21 +99,75 @@
       "titleEn": "Idle King"
     },
     {
+      "slug": "immortal-rising2",
+      "loungeId": "Immortal_Rising2",
+      "titleKo": "임모탈 키우기 2",
+      "titleEn": "Immortal Rising2"
+    },
+    {
+      "slug": "j-jalltoon-rumble-with-animalfriends",
+      "loungeId": "JJalltoonRumble_with_animalfriends",
+      "titleKo": "짤툰대난투 with. 짐승친구들",
+      "titleEn": "J Jalltoon Rumble With Animalfriends"
+    },
+    {
+      "slug": "k-zombie-saga-idle-game",
+      "loungeId": "K_Zombie_Saga_Idle_Game",
+      "titleKo": "조선 좀비전",
+      "titleEn": "K Zombie Saga Idle Game"
+    },
+    {
       "slug": "kungfuchaos",
       "loungeId": "kungfuchaos",
-      "titleKo": "kungfuchaos",
+      "titleKo": "문파존망겜",
       "titleEn": "Kungfuchaos"
+    },
+    {
+      "slug": "langrisser-sea-of-sword",
+      "loungeId": "Langrisser_Sea_of_Sword",
+      "titleKo": "랑그릿사: 검의 바다",
+      "titleEn": "Langrisser Sea Of Sword"
+    },
+    {
+      "slug": "last-cloudia",
+      "loungeId": "Last_Cloudia",
+      "titleKo": "라스트 클라우디아",
+      "titleEn": "Last Cloudia"
+    },
+    {
+      "slug": "ordinaryday",
+      "loungeId": "ordinaryday",
+      "titleKo": "평범한날 : 청하구 편",
+      "titleEn": "Ordinaryday"
+    },
+    {
+      "slug": "immortal-soul",
+      "loungeId": "Immortal_Soul",
+      "titleKo": "이모탈 소울",
+      "titleEn": "Immortal Soul"
+    },
+    {
+      "slug": "passion-rpg",
+      "loungeId": "PassionRPG",
+      "titleKo": "열정RPG",
+      "titleEn": "Passion Rpg"
+    },
+    {
+      "slug": "path-of-rising",
+      "loungeId": "Path_Of_Rising",
+      "titleKo": "패스 오브 라이징",
+      "titleEn": "Path Of Rising"
     },
     {
       "slug": "play-together",
       "loungeId": "Play_Together",
-      "titleKo": "Play_Together",
+      "titleKo": "플레이투게더",
       "titleEn": "Play Together"
     },
     {
       "slug": "pmang-new-matgo",
       "loungeId": "Pmang_new_matgo",
-      "titleKo": "Pmang_new_matgo",
+      "titleKo": "피망 뉴맞고",
       "titleEn": "Pmang New Matgo"
     },
     {
@@ -125,13 +179,13 @@
     {
       "slug": "res",
       "loungeId": "RES",
-      "titleKo": "RES",
+      "titleKo": "레조넌스",
       "titleEn": "Res"
     },
     {
       "slug": "rush-three-kingdom",
       "loungeId": "RushThreeKingdom",
-      "titleKo": "RushThreeKingdom",
+      "titleKo": "질풍삼국",
       "titleEn": "Rush Three Kingdom"
     },
     {

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T00:08:57.724Z",
+  "generatedAt": "2026-12-18T03:26:12.176Z",
   "today": "2026-12-18",
-  "todayNew": 10,
+  "todayNew": 19,
   "totals": {
     "games": 523,
-    "codes": 7599,
-    "active": 1083,
+    "codes": 7608,
+    "active": 1092,
     "expired": 6516,
-    "withExpiry": 4373
+    "withExpiry": 4378
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 10
+      "count": 19
     }
   ],
   "expiringSoon": [
@@ -209,6 +209,12 @@
     {
       "slug": "gungsin-idle-rpg",
       "code": "WEERxXpX1x",
+      "expiry": "2026-12-20",
+      "days": 2
+    },
+    {
+      "slug": "horde-war-avengers-summon",
+      "code": "edt6gnws",
       "expiry": "2026-12-20",
       "days": 2
     },
@@ -359,12 +365,6 @@
     {
       "slug": "silver-palace",
       "code": "SILVERGIFT",
-      "expiry": "2026-12-21",
-      "days": 3
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SILVERPALACE1214",
       "expiry": "2026-12-21",
       "days": 3
     }
