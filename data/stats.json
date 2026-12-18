@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T03:26:12.176Z",
+  "generatedAt": "2026-12-18T05:26:14.495Z",
   "today": "2026-12-18",
-  "todayNew": 19,
+  "todayNew": 27,
   "totals": {
     "games": 523,
-    "codes": 7608,
-    "active": 1092,
-    "expired": 6516,
-    "withExpiry": 4378
+    "codes": 7616,
+    "active": 1099,
+    "expired": 6517,
+    "withExpiry": 4385
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-18",
-      "count": 19
+      "count": 27
     }
   ],
   "expiringSoon": [
@@ -461,14 +461,14 @@
       "total": 29
     },
     {
+      "slug": "dragon-traveler",
+      "active": 10,
+      "total": 109
+    },
+    {
       "slug": "dungeon-hunter6-awakening",
       "active": 10,
       "total": 53
-    },
-    {
-      "slug": "eternal-chronicle",
-      "active": 10,
-      "total": 10
     }
   ],
   "noImage": 148
