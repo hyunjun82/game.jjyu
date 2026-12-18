@@ -5,26 +5,26 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T12:46:47.150Z",
+  "updatedAt": "2026-12-18T22:09:30.351Z",
   "codes": [
     {
       "code": "메소",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-18",
+      "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/jonghapedia/224521236922",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
       "code": "1STANN1V",
       "reward": "",
       "expiry": "2027-02-04",
-      "postedAt": "2026-11-19",
-      "sourceUrl": "https://blog.naver.com/ppej1234/224483210658",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224522184780",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -111,10 +111,10 @@
       "code": "2026AWARD",
       "reward": "",
       "expiry": "2026-12-15",
-      "postedAt": "2026-11-19",
-      "sourceUrl": "https://blog.naver.com/ppej1234/224483210658",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
       "firstSeen": "2026-11-18",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
@@ -138,53 +138,53 @@
       "status": "expired"
     },
     {
+      "code": "100LVCOUPON",
+      "reward": "",
+      "expiry": "2026-12-15",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224522184780",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-19",
+      "status": "expired"
+    },
+    {
       "code": "30LVCOUPON",
       "reward": "",
       "expiry": "2026-12-15",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224522184780",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
       "code": "60LVCOUPON",
       "reward": "",
       "expiry": "2026-12-15",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224522184780",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
       "code": "80LVCOUPON",
       "reward": "",
       "expiry": "2026-12-15",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224522184780",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
-      "status": "expired"
-    },
-    {
-      "code": "100LVCOUPON",
-      "reward": "",
-      "expiry": "2026-12-15",
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/gametube123/224514942755",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
       "code": "98LVCOUPON",
       "reward": "",
       "expiry": "2026-12-15",
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/gametube123/224514942755",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224522184780",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {

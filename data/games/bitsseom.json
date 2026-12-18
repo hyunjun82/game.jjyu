@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T12:52:53.822Z",
+  "updatedAt": "2026-12-18T22:16:59.924Z",
   "codes": [
     {
       "code": "ASDFG10101",
@@ -14,7 +14,17 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/make123happen/224519925591",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "code": "REONEPNI",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-07",
+      "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -25,7 +35,7 @@
       "sourceUrl": "https://blog.naver.com/wid0013/224516831528",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-18",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "SAY90",
@@ -35,17 +45,7 @@
       "sourceUrl": "https://blog.naver.com/vely912/224519244500",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-18",
-      "status": "active"
-    },
-    {
-      "code": "REONEPNI",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-07",
-      "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-18",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "MARS2025",

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T12:47:03.139Z",
+  "updatedAt": "2026-12-18T22:09:46.664Z",
   "codes": [
     {
       "code": "AION2WITHYOU",
@@ -14,47 +14,37 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/bebe_rabit/224518162236",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-18",
-      "status": "active"
-    },
-    {
-      "code": "AION2-NC",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/id_g2/224518721495",
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
       "code": "SEASON2CELEBRATION",
       "reward": "",
       "expiry": "2027-03-03",
-      "postedAt": "2026-12-18",
+      "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
       "code": "THANKSFROMAION2",
       "reward": "",
       "expiry": "2027-03-03",
-      "postedAt": "2026-12-18",
+      "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
       "code": "THANKYOUDAEVA",
       "reward": "",
       "expiry": "2027-03-03",
-      "postedAt": "2026-12-18",
+      "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -76,6 +66,16 @@
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-09",
       "status": "active"
+    },
+    {
+      "code": "AION2-NC",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/id_g2/224518721495",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-18",
+      "status": "expired"
     },
     {
       "code": "AION2TOGETHER",

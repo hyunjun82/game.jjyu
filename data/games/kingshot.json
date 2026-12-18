@@ -5,28 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T12:50:01.061Z",
+  "updatedAt": "2026-12-18T22:13:57.194Z",
   "codes": [
-    {
-      "code": "OFFICIAL12STORE10",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-18",
-      "status": "active"
-    },
-    {
-      "code": "HUGITOUT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-18",
-      "status": "active"
-    },
     {
       "code": "SAUL1130",
       "reward": "",
@@ -34,7 +14,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -44,7 +24,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -54,7 +34,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224519006539",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -64,7 +44,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -74,7 +54,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -84,7 +64,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224519006539",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -104,8 +84,28 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-10-06",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
+    },
+    {
+      "code": "OFFICIAL12STORE10",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-19",
+      "status": "expired"
+    },
+    {
+      "code": "HUGITOUT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-19",
+      "status": "expired"
     },
     {
       "code": "THANKS4WORK",
@@ -114,7 +114,7 @@
       "postedAt": "2026-11-24",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224490206721",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {

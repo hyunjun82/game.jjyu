@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T12:59:05.191Z",
+  "updatedAt": "2026-12-18T22:22:03.310Z",
   "codes": [
     {
       "code": "melasculaishere",
@@ -14,8 +14,8 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-18",
-      "status": "active"
+      "lastSeen": "2026-12-19",
+      "status": "expired"
     },
     {
       "code": "newraidcordin",
@@ -24,8 +24,8 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-18",
-      "status": "active"
+      "lastSeen": "2026-12-19",
+      "status": "expired"
     },
     {
       "code": "keepfaith",
@@ -34,8 +34,8 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-18",
-      "status": "active"
+      "lastSeen": "2026-12-19",
+      "status": "expired"
     },
     {
       "code": "gowtherrerun",
@@ -44,7 +44,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     }
   ]

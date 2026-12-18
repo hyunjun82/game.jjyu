@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T12:46:27.208Z",
+  "updatedAt": "2026-12-18T22:09:07.607Z",
   "codes": [
     {
       "code": "LeaveItToHolmes",
@@ -14,17 +14,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/jinippo628/224517687698",
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-18",
-      "status": "active"
-    },
-    {
-      "code": "BadenWithThane",
-      "reward": "",
-      "expiry": "2026-12-26",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/jonges_/224503396249",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -34,7 +24,7 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/game_gallery/224514384731",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -44,8 +34,18 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/game_gallery/224514384731",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "active"
+    },
+    {
+      "code": "BadenWithThane",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-12-01",
+      "sourceUrl": "https://blog.naver.com/riwen/224500383405",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2026-12-19",
+      "status": "expired"
     },
     {
       "code": "z6iBgiJBFBZjC",
@@ -104,7 +104,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/riwen/224500383405",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
@@ -114,7 +114,7 @@
       "postedAt": "2026-11-22",
       "sourceUrl": "https://blog.naver.com/riwen/224486767968",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {

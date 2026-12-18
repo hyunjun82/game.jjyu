@@ -5,26 +5,26 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-18T12:58:48.475Z",
+  "updatedAt": "2026-12-18T22:21:50.060Z",
   "codes": [
-    {
-      "code": "STELLA261211",
-      "reward": "",
-      "expiry": "2026-12-24",
-      "postedAt": "2026-12-15",
-      "sourceUrl": "https://blog.naver.com/jiniya_5/224516890893",
-      "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-18",
-      "status": "active"
-    },
     {
       "code": "STELLA100K",
       "reward": "",
       "expiry": "2027-01-12",
       "postedAt": "2026-12-15",
-      "sourceUrl": "https://blog.naver.com/jiniya_5/224516890893",
+      "sourceUrl": "https://blog.naver.com/jonghapedia/224516368614",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "code": "STELLA261211",
+      "reward": "",
+      "expiry": "2027-01-12",
+      "postedAt": "2026-12-15",
+      "sourceUrl": "https://blog.naver.com/jonghapedia/224516368614",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-19",
       "status": "active"
     },
     {
@@ -44,7 +44,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/kdj111111111/224507007513",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/kdj111111111/224507007513",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
@@ -64,7 +64,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/kdj111111111/224507007513",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "status": "expired"
     }
   ]
