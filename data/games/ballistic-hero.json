@@ -2,14 +2,23 @@
   "slug": "ballistic-hero",
   "titleEn": "Ballistic_Hero",
   "titleKo": "각도와 바람의 전쟁",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjU0/MDAxNzk2Mzc0MjgwMzI2.pZmJXeyM63oPinyCcjv8xKOJMQeH7oz5lsxTR2D_7iog.lTHEhjF-w8w4nsuyghmkDwRZ3dF_C8yZCn6va2P4128g.PNG/a8235d77-3ff7-48d6-83cf-7c2b3e453f50.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfODEg/MDAxNzk2Mzc0MzM1NzMz.uOfO3S3v9FCxKiCPzkXFs2clD4lQPiZuagCGicw3_AUg.fsQ6z4c2zVbfJnEwDa6twgLsHUzP_NB1KurLpvm-L8og.PNG/a0fef57f-6d11-4b87-8f7a-9dd26a4b42f7.png",
   "source": "naver-lounge",
   "loungeId": "Ballistic_Hero",
-  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8586998",
+  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8602776",
   "howTo": "",
-  "postCount": 13,
-  "updatedAt": "2026-12-19T08:49:33.070Z",
+  "postCount": 14,
+  "updatedAt": "2026-12-19T12:38:59.855Z",
   "codes": [
+    {
+      "code": "LASTMONTH",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
     {
       "code": "SNOWFALL",
       "reward": "",

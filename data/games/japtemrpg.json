@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDNfNjYg/MDAxNzk2MzA1ODI3NDIx.ugXO02-4lFHEfyhyqPZK5qFlYOdA8UwNctgJXGDhFqgg.IdvCdZiJZ6RKSqlJ7G6WIbozxjegozIbWfIC18va94Ug.PNG/lounge_post_mobile_thumbnail_notice.png",
   "source": "naver-lounge",
   "loungeId": "japtemrpg",
-  "sourceUrl": "https://game.naver.com/lounge/japtemrpg/board/detail/8576298",
+  "sourceUrl": "https://game.naver.com/lounge/japtemrpg/board/detail/8603027",
   "howTo": "메뉴 → 설정 → 쿠폰 입력 을 누른 뒤 REOPEN 을 입력합니다. ※ 쿠폰 코드는 대소문자를 구별하지 않습니다.",
-  "postCount": 6,
-  "updatedAt": "2026-12-19T08:50:20.303Z",
+  "postCount": 7,
+  "updatedAt": "2026-12-19T12:39:41.014Z",
   "codes": [
+    {
+      "code": "PATCH1219",
+      "reward": "",
+      "expiry": "2027-02-12",
+      "postedAt": "2026-12-19",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
     {
       "code": "PATCH1212B",
       "reward": "",
