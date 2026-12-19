@@ -5,34 +5,14 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-19T00:02:06.073Z",
+  "updatedAt": "2026-12-19T08:51:56.751Z",
   "codes": [
-    {
-      "code": "COMMANDERLOVETRIAL",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-19",
-      "status": "active"
-    },
     {
       "code": "PROTECTARKSTAR",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-19",
-      "status": "active"
-    },
-    {
-      "code": "CHEERFORANIS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-19",
       "status": "active"
@@ -41,8 +21,28 @@
       "code": "ENCOUNTERONCEMORE",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "code": "CHEERFORANIS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "code": "COMMANDERLOVETRIAL",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-19",
       "status": "active"
@@ -138,6 +138,16 @@
       "status": "expired"
     },
     {
+      "code": "2026HAPPYNEWYEAR",
+      "reward": "",
+      "expiry": "2026-10-15",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-19",
+      "status": "expired"
+    },
+    {
       "code": "NIKKEGIFT",
       "reward": "",
       "expiry": "2026-12-01",
@@ -155,16 +165,6 @@
       "sourceUrl": "https://blog.naver.com/seungzin/224493075003",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-19",
-      "status": "expired"
-    },
-    {
-      "code": "2026HAPPYNEWYEAR",
-      "reward": "",
-      "expiry": "2026-10-15",
-      "postedAt": "2026-10-07",
-      "sourceUrl": "https://blog.naver.com/nwogbuksgjdgpc/224433669765",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-10-07",
       "status": "expired"
     },
     {

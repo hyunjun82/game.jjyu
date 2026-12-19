@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-19T00:18:54.929Z",
+  "updatedAt": "2026-12-19T09:10:19.400Z",
   "codes": [
+    {
+      "code": "IHERBHYUNDAI",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
     {
       "code": "HAMA20",
       "reward": "",
@@ -23,6 +33,16 @@
       "expiry": null,
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/an_other_blue/224520026453",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
+      "status": "active"
+    },
+    {
+      "code": "KRNEW20",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-19",
       "status": "active"
@@ -78,17 +98,17 @@
       "status": "expired"
     },
     {
-      "code": "PSK8101",
+      "code": "GOLDKR",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/opendoor121/224496112386",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-19",
       "status": "expired"
     },
     {
-      "code": "KRNEW20",
+      "code": "PSK8101",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-28",
@@ -109,16 +129,6 @@
     },
     {
       "code": "GOLD120",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/opendoor121/224496112386",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
-      "status": "expired"
-    },
-    {
-      "code": "GOLDKR",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-28",
