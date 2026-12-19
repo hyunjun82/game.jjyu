@@ -5,46 +5,66 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-19T09:08:58.403Z",
+  "updatedAt": "2026-12-19T21:40:38.112Z",
   "codes": [
+    {
+      "code": "EXSORRY2",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/12512512/224523397152",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "code": "EXSORRY",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/12512512/224523397152",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "status": "active"
+    },
     {
       "code": "STONE",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-15",
-      "sourceUrl": "https://blog.naver.com/dbs_jln/224516308677",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/12512512/224523397152",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "code": "26HOUR",
+      "reward": "",
+      "expiry": "2027-01-02",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/12512512/224523397152",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
       "code": "FIRSTSAT",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-15",
-      "sourceUrl": "https://blog.naver.com/snsdkvkzz/224516481863",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/12512512/224523397152",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
       "code": "SWORDKING",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-15",
-      "sourceUrl": "https://blog.naver.com/snsdkvkzz/224516481863",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/12512512/224523397152",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-19",
-      "status": "active"
-    },
-    {
-      "code": "26HOUR",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-15",
-      "sourceUrl": "https://blog.naver.com/snsdkvkzz/224516481863",
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     }
   ]

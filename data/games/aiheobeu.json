@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-19T09:10:19.400Z",
+  "updatedAt": "2026-12-19T21:41:58.944Z",
   "codes": [
     {
       "code": "IHERBHYUNDAI",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/3512979/224513168044",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/an_other_blue/224520026453",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -44,7 +44,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -54,27 +54,17 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/3512979/224513168044",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "expired"
     },
     {
       "code": "HADES",
       "reward": "",
-      "expiry": "2026-12-14",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
+      "expiry": "2026-12-03",
+      "postedAt": "2026-11-26",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
-      "status": "expired"
-    },
-    {
-      "code": "500mg",
-      "reward": "",
-      "expiry": "2026-12-14",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "expired"
     },
     {
@@ -84,7 +74,7 @@
       "postedAt": "2026-11-26",
       "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "expired"
     },
     {
@@ -94,7 +84,17 @@
       "postedAt": "2026-11-26",
       "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
+      "status": "expired"
+    },
+    {
+      "code": "500mg",
+      "reward": "",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-20",
       "status": "expired"
     },
     {
@@ -104,7 +104,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "expired"
     },
     {

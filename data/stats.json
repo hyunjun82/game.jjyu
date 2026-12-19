@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T19:34:57.405Z",
+  "generatedAt": "2026-12-19T21:49:03.713Z",
   "today": "2026-12-20",
-  "todayNew": 1,
+  "todayNew": 28,
   "totals": {
-    "games": 529,
-    "codes": 7700,
-    "active": 1129,
-    "expired": 6571,
-    "withExpiry": 4438
+    "games": 533,
+    "codes": 7727,
+    "active": 1141,
+    "expired": 6586,
+    "withExpiry": 4447
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 1
+      "count": 28
     }
   ],
   "expiringSoon": [
@@ -177,26 +177,8 @@
       "days": 0
     },
     {
-      "slug": "syaining-niki",
-      "code": "LASTSONGOFLIFE",
-      "expiry": "2026-12-20",
-      "days": 0
-    },
-    {
       "slug": "vardian",
       "code": "UP1214",
-      "expiry": "2026-12-20",
-      "days": 0
-    },
-    {
-      "slug": "whiteout-survival",
-      "code": "4EmrNaz4a",
-      "expiry": "2026-12-20",
-      "days": 0
-    },
-    {
-      "slug": "whiteout-survival",
-      "code": "WOS27TGS",
       "expiry": "2026-12-20",
       "days": 0
     },
@@ -239,6 +221,12 @@
     {
       "slug": "inpiniteu-maejikreideu",
       "code": "SAMWICHULTIMATE3",
+      "expiry": "2026-12-21",
+      "days": 1
+    },
+    {
+      "slug": "penggwin-go",
+      "code": "FGKUPX",
       "expiry": "2026-12-21",
       "days": 1
     },
@@ -367,6 +355,18 @@
       "code": "lunar1221",
       "expiry": "2026-12-22",
       "days": 2
+    },
+    {
+      "slug": "samguk-origin",
+      "code": "1767-4b929913f-1",
+      "expiry": "2026-12-22",
+      "days": 2
+    },
+    {
+      "slug": "samgukji-lords-war",
+      "code": "1767-4b929913f-1",
+      "expiry": "2026-12-22",
+      "days": 2
     }
   ],
   "topGames": [
@@ -377,7 +377,7 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 24,
+      "active": 23,
       "total": 69
     },
     {
@@ -401,14 +401,14 @@
       "total": 21
     },
     {
+      "slug": "wwm",
+      "active": 17,
+      "total": 17
+    },
+    {
       "slug": "idle-berserker",
       "active": 16,
       "total": 65
-    },
-    {
-      "slug": "sonyeojeonseon2-mangmyeong",
-      "active": 15,
-      "total": 19
     },
     {
       "slug": "soul-hunter-idle",
@@ -429,6 +429,11 @@
       "slug": "sinui-tap-saeroun-segye",
       "active": 12,
       "total": 23
+    },
+    {
+      "slug": "sonyeojeonseon2-mangmyeong",
+      "active": 12,
+      "total": 19
     },
     {
       "slug": "busy-savior",
@@ -461,15 +466,10 @@
       "total": 30
     },
     {
-      "slug": "com2us-pro-baseball-v22",
-      "active": 10,
-      "total": 29
-    },
-    {
       "slug": "doomsday-warrior",
       "active": 10,
       "total": 53
     }
   ],
-  "noImage": 154
+  "noImage": 158
 }

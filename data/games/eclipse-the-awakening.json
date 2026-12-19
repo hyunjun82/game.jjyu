@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-19T08:53:50.394Z",
+  "updatedAt": "2026-12-19T21:27:58.751Z",
   "codes": [
     {
       "code": "100DAYSOFGLORY",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/bentaco/224520242528",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/bentaco/224520242528",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -34,27 +34,7 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/bentaco/224520242528",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-19",
-      "status": "active"
-    },
-    {
-      "code": "COMINGSOON100DAYS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/gamesremote/224513011680",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-19",
-      "status": "active"
-    },
-    {
-      "code": "NOV25UPDATEREADY",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/gamesremote/224513011680",
-      "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -64,7 +44,7 @@
       "postedAt": "2026-12-11",
       "sourceUrl": "https://blog.naver.com/gamesremote/224513011680",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -74,7 +54,7 @@
       "postedAt": "2026-12-11",
       "sourceUrl": "https://blog.naver.com/gamesremote/224513011680",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
@@ -84,7 +64,27 @@
       "postedAt": "2026-11-26",
       "sourceUrl": "https://blog.naver.com/gamerworld/224492779711",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2026-12-19",
+      "lastSeen": "2026-12-20",
+      "status": "expired"
+    },
+    {
+      "code": "NOV25UPDATEREADY",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-26",
+      "sourceUrl": "https://blog.naver.com/gamerworld/224492779711",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-20",
+      "status": "expired"
+    },
+    {
+      "code": "COMINGSOON100DAYS",
+      "reward": "",
+      "expiry": "2026-12-01",
+      "postedAt": "2026-11-26",
+      "sourceUrl": "https://blog.naver.com/gamerworld/224492779711",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2026-12-20",
       "status": "expired"
     },
     {

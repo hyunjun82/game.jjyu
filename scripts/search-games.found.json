@@ -754,6 +754,31 @@
       "titleKo": "샤이닝 니키",
       "titleEn": "syaining-niki",
       "found": "2026-12-18"
+    },
+    {
+      "slug": "wwm",
+      "titleKo": "연운",
+      "titleEn": "WWM",
+      "loungeId": "WWM",
+      "found": "2026-12-20"
+    },
+    {
+      "slug": "penggwin-go",
+      "titleKo": "펭귄 GO",
+      "titleEn": "penggwin-go",
+      "found": "2026-12-20"
+    },
+    {
+      "slug": "kol-obeu-antia",
+      "titleKo": "콜 오브 안티아",
+      "titleEn": "kol-obeu-antia",
+      "found": "2026-12-20"
+    },
+    {
+      "slug": "eboni-wangui-gwihwan",
+      "titleKo": "에보니 왕의 귀환",
+      "titleEn": "eboni-wangui-gwihwan",
+      "found": "2026-12-20"
     }
   ],
   "rejected": [
