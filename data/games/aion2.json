@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-19T21:28:28.998Z",
+  "updatedAt": "2026-12-20T01:22:22.252Z",
   "codes": [
     {
       "code": "AION2WITHYOU",
@@ -13,6 +13,16 @@
       "expiry": "2027-03-03",
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/bebe_rabit/224518162236",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "code": "AION2-NC",
+      "reward": "",
+      "expiry": "2027-03-03",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/neural_science/224520959435",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-20",
       "status": "active"
@@ -66,16 +76,6 @@
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-09",
       "status": "active"
-    },
-    {
-      "code": "AION2-NC",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/id_g2/224518721495",
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-18",
-      "status": "expired"
     },
     {
       "code": "AION2TOGETHER",

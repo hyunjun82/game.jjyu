@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-19T21:31:56.093Z",
+  "updatedAt": "2026-12-20T01:26:28.567Z",
   "codes": [
     {
       "code": "SAUL1130",
@@ -81,11 +81,21 @@
       "code": "Kingshot888",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
+      "postedAt": "2026-11-29",
+      "sourceUrl": "https://blog.naver.com/riwen/224496752721",
       "firstSeen": "2026-10-06",
       "lastSeen": "2026-12-20",
       "status": "active"
+    },
+    {
+      "code": "UPDATE1219",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-04",
+      "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-20",
+      "status": "expired"
     },
     {
       "code": "OFFICIAL12STORE10",

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T22:48:26.579Z",
+  "generatedAt": "2026-12-20T01:37:26.478Z",
   "today": "2026-12-20",
-  "todayNew": 29,
+  "todayNew": 37,
   "totals": {
     "games": 533,
-    "codes": 7728,
-    "active": 1142,
-    "expired": 6586,
-    "withExpiry": 4447
+    "codes": 7736,
+    "active": 1155,
+    "expired": 6581,
+    "withExpiry": 4454
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 29
+      "count": 37
     }
   ],
   "expiringSoon": [
@@ -357,13 +357,13 @@
       "days": 2
     },
     {
-      "slug": "samguk-origin",
-      "code": "1767-4b929913f-1",
+      "slug": "kurobas-sr",
+      "code": "BD1220DKRKTK",
       "expiry": "2026-12-22",
       "days": 2
     },
     {
-      "slug": "samgukji-lords-war",
+      "slug": "samguk-origin",
       "code": "1767-4b929913f-1",
       "expiry": "2026-12-22",
       "days": 2
@@ -426,6 +426,11 @@
       "total": 16
     },
     {
+      "slug": "busy-savior",
+      "active": 12,
+      "total": 47
+    },
+    {
       "slug": "sinui-tap-saeroun-segye",
       "active": 12,
       "total": 23
@@ -434,11 +439,6 @@
       "slug": "sonyeojeonseon2-mangmyeong",
       "active": 12,
       "total": 19
-    },
-    {
-      "slug": "busy-savior",
-      "active": 11,
-      "total": 46
     },
     {
       "slug": "dungeon-hunter6-awakening",
