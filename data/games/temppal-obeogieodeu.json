@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-20T12:29:05.413Z",
+  "updatedAt": "2026-12-20T18:28:50.594Z",
   "codes": [
+    {
+      "code": "OVER1STTALK1021",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-02",
+      "sourceUrl": "https://blog.naver.com/mastermyth/224501849659",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2026-12-21",
+      "status": "active"
+    },
     {
       "code": "WITHYOU2NDLIVE",
       "reward": "",
@@ -15,7 +25,7 @@
       "sourceUrl": "https://blog.naver.com/jjjang1864/224516706890",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-20",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "12GIFTFORYOU14",
@@ -25,17 +35,7 @@
       "sourceUrl": "https://blog.naver.com/jjjang1864/224516706890",
       "firstSeen": "2026-12-15",
       "lastSeen": "2026-12-20",
-      "status": "active"
-    },
-    {
-      "code": "OVER1STTALK1021",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/mastermyth/224501849659",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-20",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "THANKSPLAYERS2",
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
@@ -64,7 +64,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
@@ -74,7 +74,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
@@ -84,7 +84,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
@@ -94,7 +94,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/greedady/224504488722",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     }
   ]

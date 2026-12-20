@@ -5,18 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-20T12:24:08.664Z",
+  "updatedAt": "2026-12-20T18:24:32.939Z",
   "codes": [
-    {
-      "code": "ASDFG10101",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/make123happen/224519925591",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-20",
-      "status": "active"
-    },
     {
       "code": "S3TP36M59J",
       "reward": "",
@@ -24,7 +14,7 @@
       "postedAt": "2026-12-15",
       "sourceUrl": "https://blog.naver.com/wid0013/224516831528",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -34,18 +24,28 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
-      "code": "BEST1004",
+      "code": "FJ45NZYSB1",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-20",
-      "sourceUrl": "https://blog.naver.com/sunflower-lab/224524213695",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-20",
+      "postedAt": "2026-12-21",
+      "sourceUrl": "https://blog.naver.com/app_peng/224524126828",
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-12-21",
       "status": "active"
+    },
+    {
+      "code": "ASDFG10101",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/make123happen/224519925591",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-20",
+      "status": "expired"
     },
     {
       "code": "SAY90",
@@ -258,13 +258,13 @@
       "status": "expired"
     },
     {
-      "code": "FJ45NZYSB1",
+      "code": "BEST1004",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/clarify829/224501416610",
-      "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-09",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/sunflower-lab/224524213695",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-20",
       "status": "expired"
     },
     {

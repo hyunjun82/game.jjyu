@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-20T12:32:13.239Z",
+  "updatedAt": "2026-12-20T18:31:32.736Z",
   "codes": [
     {
       "code": "IHERBHYUNDAI",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/3512979/224513168044",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/an_other_blue/224520026453",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -44,47 +44,27 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
       "code": "HADES",
       "reward": "",
-      "expiry": "2026-12-03",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
-      "status": "expired"
-    },
-    {
-      "code": "BFCMAPAC30",
-      "reward": "",
-      "expiry": "2026-12-03",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
-      "status": "expired"
-    },
-    {
-      "code": "ATTITUDE",
-      "reward": "",
-      "expiry": "2026-12-03",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
       "code": "26HOLIDAY",
       "reward": "",
       "expiry": "2026-12-14",
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/3512979/224513168044",
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
@@ -94,7 +74,27 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
+      "status": "expired"
+    },
+    {
+      "code": "BFCMAPAC30",
+      "reward": "",
+      "expiry": "2026-12-03",
+      "postedAt": "2026-11-26",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-21",
+      "status": "expired"
+    },
+    {
+      "code": "ATTITUDE",
+      "reward": "",
+      "expiry": "2026-12-03",
+      "postedAt": "2026-11-26",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
@@ -104,7 +104,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {

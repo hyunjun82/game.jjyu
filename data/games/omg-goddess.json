@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/OMG_Goddess/board/detail/8599409",
   "howTo": "",
   "postCount": 152,
-  "updatedAt": "2026-12-20T13:09:17.950Z",
+  "updatedAt": "2026-12-20T18:15:37.260Z",
   "codes": [
     {
       "code": "nkmedrw2",
@@ -16,7 +16,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -25,16 +25,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-20",
-      "status": "active"
-    },
-    {
-      "code": "4tawsygs",
-      "reward": "",
-      "expiry": "2026-12-20",
-      "postedAt": "2026-12-18",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -43,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -52,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
@@ -61,8 +52,17 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-21",
       "status": "active"
+    },
+    {
+      "code": "4tawsygs",
+      "reward": "",
+      "expiry": "2026-12-20",
+      "postedAt": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-21",
+      "status": "expired"
     }
   ]
 }
