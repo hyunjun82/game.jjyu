@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T07:08:58.116Z",
+  "generatedAt": "2026-12-20T12:39:57.899Z",
   "today": "2026-12-20",
-  "todayNew": 54,
+  "todayNew": 63,
   "totals": {
     "games": 534,
-    "codes": 7753,
-    "active": 1167,
+    "codes": 7762,
+    "active": 1176,
     "expired": 6586,
-    "withExpiry": 4459
+    "withExpiry": 4460
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-20",
-      "count": 54
+      "count": 63
     }
   ],
   "expiringSoon": [
@@ -226,6 +226,12 @@
     },
     {
       "slug": "penggwin-go",
+      "code": "ThanksLords",
+      "expiry": "2026-12-21",
+      "days": 1
+    },
+    {
+      "slug": "penggwin-go",
       "code": "FGKUPX",
       "expiry": "2026-12-21",
       "days": 1
@@ -361,12 +367,6 @@
       "code": "BD1220DKRKTK",
       "expiry": "2026-12-22",
       "days": 2
-    },
-    {
-      "slug": "samguk-origin",
-      "code": "1767-4b929913f-1",
-      "expiry": "2026-12-22",
-      "days": 2
     }
   ],
   "topGames": [
@@ -426,6 +426,11 @@
       "total": 16
     },
     {
+      "slug": "kingshot",
+      "active": 13,
+      "total": 28
+    },
+    {
       "slug": "busy-savior",
       "active": 12,
       "total": 47
@@ -464,11 +469,6 @@
       "slug": "sword-frontier",
       "active": 11,
       "total": 30
-    },
-    {
-      "slug": "doomsday-warrior",
-      "active": 10,
-      "total": 53
     }
   ],
   "noImage": 159

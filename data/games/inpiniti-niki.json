@@ -5,24 +5,14 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-20T07:07:35.710Z",
+  "updatedAt": "2026-12-20T12:31:53.445Z",
   "codes": [
     {
-      "code": "BIRTHDAYCAKEFORNIKKI",
+      "code": "AWINTERWITHNIKKI",
       "reward": "",
-      "expiry": "2027-01-01",
+      "expiry": null,
       "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-20",
-      "status": "active"
-    },
-    {
-      "code": "ONEANDONLYNIKKI",
-      "reward": "",
-      "expiry": "2027-01-01",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
+      "sourceUrl": "https://blog.naver.com/dark_black_rabbit/224518265962",
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-20",
       "status": "active"
@@ -32,7 +22,7 @@
       "reward": "",
       "expiry": "2027-01-01",
       "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
+      "sourceUrl": "https://blog.naver.com/dark_black_rabbit/224518265962",
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-20",
       "status": "active"
@@ -42,15 +32,25 @@
       "reward": "",
       "expiry": "2027-08-10",
       "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
+      "sourceUrl": "https://blog.naver.com/dark_black_rabbit/224518265962",
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-20",
       "status": "active"
     },
     {
-      "code": "AWINTERWITHNIKKI",
+      "code": "BIRTHDAYCAKEFORNIKKI",
       "reward": "",
-      "expiry": null,
+      "expiry": "2027-01-01",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dark_black_rabbit/224518265962",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "code": "ONEANDONLYNIKKI",
+      "reward": "",
+      "expiry": "2027-01-01",
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/dark_black_rabbit/224518265962",
       "firstSeen": "2026-12-17",

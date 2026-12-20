@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-20T06:59:21.267Z",
+  "updatedAt": "2026-12-20T12:24:08.664Z",
   "codes": [
     {
       "code": "ASDFG10101",
@@ -34,6 +34,16 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
       "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-20",
+      "status": "active"
+    },
+    {
+      "code": "BEST1004",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/sunflower-lab/224524213695",
+      "firstSeen": "2026-11-05",
       "lastSeen": "2026-12-20",
       "status": "active"
     },
@@ -245,16 +255,6 @@
       "sourceUrl": "https://blog.naver.com/sunflower-lab/224495326922",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-11-29",
-      "status": "expired"
-    },
-    {
-      "code": "BEST1004",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-14",
-      "sourceUrl": "https://blog.naver.com/sunflower-lab/224476432379",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-11-14",
       "status": "expired"
     },
     {
