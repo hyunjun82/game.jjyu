@@ -5,14 +5,14 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-20T18:18:20.401Z",
+  "updatedAt": "2026-12-20T21:00:12.533Z",
   "codes": [
     {
       "code": "1STANN1V",
       "reward": "",
       "expiry": "2026-12-23",
-      "postedAt": "2026-12-21",
-      "sourceUrl": "https://blog.naver.com/hyjueng/224523620608",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-21",
       "status": "active"
@@ -21,18 +21,8 @@
       "code": "30LVCOUPON",
       "reward": "",
       "expiry": "2026-12-23",
-      "postedAt": "2026-12-21",
-      "sourceUrl": "https://blog.naver.com/hyjueng/224523620608",
-      "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-21",
-      "status": "active"
-    },
-    {
-      "code": "100LVCOUPON",
-      "reward": "",
-      "expiry": "2026-12-23",
-      "postedAt": "2026-12-21",
-      "sourceUrl": "https://blog.naver.com/hyjueng/224523620608",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-21",
       "status": "active"
@@ -41,14 +31,24 @@
       "code": "60LVCOUPON",
       "reward": "",
       "expiry": "2026-12-23",
-      "postedAt": "2026-12-21",
-      "sourceUrl": "https://blog.naver.com/hyjueng/224523620608",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-21",
       "status": "active"
     },
     {
       "code": "80LVCOUPON",
+      "reward": "",
+      "expiry": "2026-12-23",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/dbs_jln/224519464212",
+      "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "code": "100LVCOUPON",
       "reward": "",
       "expiry": "2026-12-23",
       "postedAt": "2026-12-21",
