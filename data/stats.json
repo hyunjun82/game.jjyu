@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T21:15:04.033Z",
+  "generatedAt": "2026-12-20T22:07:35.777Z",
   "today": "2026-12-21",
-  "todayNew": 1,
+  "todayNew": 2,
   "totals": {
     "games": 534,
-    "codes": 7763,
-    "active": 1147,
-    "expired": 6616,
+    "codes": 7764,
+    "active": 1150,
+    "expired": 6614,
     "withExpiry": 4461
   },
   "newByDate": [
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 1
+      "count": 2
     }
   ],
   "expiringSoon": [
@@ -377,7 +377,7 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 25,
+      "active": 27,
       "total": 69
     },
     {

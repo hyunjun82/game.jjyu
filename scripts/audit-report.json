@@ -1,25 +1,17 @@
 {
- "generatedAt": "2026-12-20T11:57:47.165Z",
- "window": "20261218~20261220",
+ "generatedAt": "2026-12-20T21:26:57.607Z",
+ "window": "20261219~20261221",
  "lounges": 2455,
- "posts": 480,
- "couponPosts": 53,
- "fixedTracked": [
-  "오피스 퀸 키우기 | S1-S199 | [이벤트] 「오피스 퀸 키우기」 SSR 추추!! 12월21일~12월24일"
- ],
+ "posts": 233,
+ "couponPosts": 24,
+ "fixedTracked": [],
  "addedLounges": [],
  "labelOnly": [
   "애니멀 가든 | 2026-12-19 | [주말코드]🎁깜짝 선물 코드 안내🎁",
   "다크엔젤:천사 강림 | 2026-12-20 | [이벤트] 숫자 한 방 로또 도전 이벤트! (12.20~12.26)",
   "천마: 복수자들 | 2026-12-19 | 📸옥외 광고 진행 및 기념 이벤트 안내",
-  "라스트 소녀 전사 | 2026-12-18 | 💍 신서버 S6115 오픈 안내",
-  "드래곤에어 : 침묵의 신 | 2026-12-18 | 【게임소식】 아덴시아 노래하는 자들의 기록 - 🧙 추천 크리에이터&영상! 16 (댓글 이",
-  "드림 가든: 추억의 힐링 경영 | 2026-12-18 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
-  "갓오브하이스쿨: 체인지 | 2026-12-18 | 🎁 유튜브 구독자 3,000명 돌파! 감사의 선물!",
-  "이모탈 라이징: 불멸의 각성 | 2026-12-18 | 🌎 새로운 신, 대지의 여신이자 신들의 어머니 가이아가 이모탈 대륙에 찾아옵니다. ",
-  "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-18 | [주간이벤트] 원스토어 설치 인증하고 보상 받아가세요!",
   "OMG: 여신키우기 | 2026-12-19 |  🔮 다음 여신은 누구일까요?(12/19-12/22)",
-  "Total Football - 25/26 시즌 | 2026-12-18 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (12/21 ~ 12/27)",
+  "아케론: 종말의 서곡 | 2026-12-21 | [이벤트] ✨ 2026 연말 정산 이벤트（12/21-12/31）",
   "다크엔젤: 심연의 날개 | 2026-12-20 | [이벤트] 숫자 한 방 로또 도전 이벤트! (12.20~12.26)"
  ],
  "imageOnly": [
@@ -31,28 +23,6 @@
    "title": "[주말코드]🎁깜짝 선물 코드 안내🎁",
    "images": [
     "https://nng-phinf.pstatic.net/MjAyNjEyMThfMjMg/MDAxNzk3NTk1NTY4NzAw.iTWmAFPteeit8PU8-cXoP_C5b8mF7n2LsufTP3J_qHwg.Q6_1jjxXfMUVYRoYM9q9rqQpUBkwE8T5wKH6aD0_VFkg.PNG/1218_%E5%89%AF%E6%9C%AC.png?type=w1678"
-   ]
-  },
-  {
-   "game": "미르의 전설2: 레볼루션",
-   "loungeId": "INFINITE_Awakening",
-   "feedId": 8599650,
-   "date": "2026-12-18",
-   "title": "[쿠폰]🎁주말 공성전 준비 선물! ⚔️출전 준비는 든든하게!",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTgz/MDAxNzk2Mzc1NzI0NTcz.Q5PUEESNeXmxl8nJOfNtDKtBa7y4pok-mAxEWahdLLsg.XiHrwphjTMEkT6bZBKm3yPky1mwXEWzVQe5hlOFy3Gsg.JPEG/800x200-%E7%89%88%E5%A4%B4_%E7%A4%BC%E5%8C%85.jpg?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMTAz/MDAxNzk2Mzc1NzAwOTEy.rM533UoZtT5bjaEHQH-di0JKXkWM5oR1PFoaF6OV5Gkg.C2IHYpeSie2-X6o0enenQTc10KlC7fslfOOwm3W6Ilkg.JPEG/11-%E8%B7%A8%E6%9C%8D%E6%94%BB%E5%9F%8E%E6%88%98%E5%89%8D%E5%87%86%E5%A4%87%E7%A4%BC.jpg?type=w1678",
-    "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjU3/MDAxNzk2Mzc1NzMzNjM1.5bB5u89LLAzf61h9sUqxiKVE7m_j0pHEsH7Ifb-8QD0g.Mk3kgYeZjZrOYtD3xQhgLg1UthUUuUJyUtkcR3-XTu4g.JPEG/800x200-%E7%89%88%E5%B0%BE.jpg?type=w1678"
-   ]
-  },
-  {
-   "game": "라그나로크X: Next Generation",
-   "loungeId": "RAGNAROK_X_Next_Generation",
-   "feedId": 8599011,
-   "date": "2026-12-18",
-   "title": "공식 홈페이지 쿠폰 혜택 🎫",
-   "images": [
-    "https://nng-phinf.pstatic.net/MjAyNjEyMThfMTA5/MDAxNzk3NTc4MDM0MDk2.zzh0-552RWxEF85cz_aW3ePLoPTPcw_YiVbS0OGL0vUg.o5x_tHJkivyE4GDqbHC8Oc9yR4TByWYhtn5NvMbICBkg.PNG/kr.png?type=w1678"
    ]
   }
  ]
