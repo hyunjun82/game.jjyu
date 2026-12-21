@@ -5,10 +5,10 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMTNfMjky/MDAxNzk0NTYxMjQwMjM4.V_elgiRioUq1YPSlAMCJdWJuQZt89huljFkTDKD79lwg.mmQndnFBOUdHnXZsZqItU6Zz7Ul783Bq2UVlu0vGYmUg.PNG/12313231.png",
   "source": "naver-lounge",
   "loungeId": "Tree_World",
-  "sourceUrl": "https://game.naver.com/lounge/Tree_World/board/detail/8534454",
+  "sourceUrl": "https://game.naver.com/lounge/Tree_World/board/detail/8610515",
   "howTo": "게임 내 우측 [더보기] → [설정] → [쿠폰 입력] 에서 코드를 입력! ※ 대소문자 구분 꼭 해주시길 부탁드립니다.",
-  "postCount": 8,
-  "updatedAt": "2026-12-21T06:05:42.650Z",
+  "postCount": 9,
+  "updatedAt": "2026-12-21T13:44:13.279Z",
   "codes": [
     {
       "code": "FORESTTHANKS",
@@ -22,47 +22,65 @@
     {
       "code": "CHEERGOAL",
       "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-16",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-21",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-21",
-      "status": "expired"
+      "status": "active"
     },
     {
       "code": "IDLEWEEKEND",
       "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-16",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-21",
       "firstSeen": "2026-11-21",
       "lastSeen": "2026-12-21",
-      "status": "expired"
+      "status": "active"
     },
     {
       "code": "HAPPYWEEK",
       "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-16",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-21",
       "firstSeen": "2026-11-20",
       "lastSeen": "2026-12-21",
-      "status": "expired"
+      "status": "active"
     },
     {
       "code": "SUNEUNGEND",
       "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-16",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-21",
       "firstSeen": "2026-11-19",
       "lastSeen": "2026-12-21",
-      "status": "expired"
+      "status": "active"
     },
     {
       "code": "CHEERUP2027",
       "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-16",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-21",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-21",
-      "status": "expired"
+      "status": "active"
+    },
+    {
+      "code": "welcomeos",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-21",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-12-21",
+      "status": "active"
+    },
+    {
+      "code": "enjoyos",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-21",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-12-21",
+      "status": "active"
     },
     {
       "code": "wg0001",
@@ -168,24 +186,6 @@
       "reward": "",
       "expiry": null,
       "postedAt": "2026-10-30",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-21",
-      "status": "expired"
-    },
-    {
-      "code": "enjoyos",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-05",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-21",
-      "status": "expired"
-    },
-    {
-      "code": "welcomeos",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-05",
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-21",
       "status": "expired"

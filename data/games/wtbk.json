@@ -7,9 +7,18 @@
   "loungeId": "wtbk",
   "sourceUrl": "https://game.naver.com/lounge/wtbk/board/detail/8593920",
   "howTo": "",
-  "postCount": 5,
-  "updatedAt": "2026-12-21T06:04:49.096Z",
+  "postCount": 6,
+  "updatedAt": "2026-12-21T13:43:23.137Z",
   "codes": [
+    {
+      "code": "SNOWMAN",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "status": "active"
+    },
     {
       "code": "SERVER7",
       "reward": "",
