@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T05:57:07.169Z",
+  "generatedAt": "2026-12-21T06:29:49.791Z",
   "today": "2026-12-21",
-  "todayNew": 46,
+  "todayNew": 31,
   "totals": {
-    "games": 537,
-    "codes": 7808,
-    "active": 1185,
-    "expired": 6623,
-    "withExpiry": 4494
+    "games": 535,
+    "codes": 7793,
+    "active": 1177,
+    "expired": 6616,
+    "withExpiry": 4483
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 46
+      "count": 31
     }
   ],
   "expiringSoon": [
@@ -365,6 +365,12 @@
     {
       "slug": "eboni-wangui-gwihwan",
       "code": "XMASGIFT26",
+      "expiry": "2026-12-23",
+      "days": 2
+    },
+    {
+      "slug": "eteria-riseutateu",
+      "code": "ETHERIASS7",
       "expiry": "2026-12-23",
       "days": 2
     }

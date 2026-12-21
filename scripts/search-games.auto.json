@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-20T20:51:00.716Z",
+  "generatedAt": "2026-12-21T06:00:14.023Z",
   "games": [
     {
       "slug": "lastarks",
@@ -51,16 +51,10 @@
       "titleEn": "Tales Runner Rpg"
     },
     {
-      "slug": "gfllc-kr",
-      "loungeId": "GFLLC_KR",
-      "titleKo": "소녀전선: 블루코버넌트",
-      "titleEn": "Gfllc Kr"
-    },
-    {
-      "slug": "break3-k",
-      "loungeId": "Break3K",
-      "titleKo": "돌파 삼국지",
-      "titleEn": "Break3 K"
+      "slug": "pirate",
+      "loungeId": "pirate",
+      "titleKo": "우당탕탕 해적단",
+      "titleEn": "Pirate"
     },
     {
       "slug": "oops-tomb-raid",
