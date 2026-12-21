@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNTA0MjFfODAg/MDAxNzQ1MjAyODA4MTk3.PK9ASaav5QoHYSxkOwWHyRzK4eMlKV4ehRRl_qLZVjIg.-MlihPv_tp_SV_x-5fYhpzevsrKBviwNXYF8cwTPIZgg.JPEG/%E5%85%AC%E5%91%8A.jpg",
   "source": "naver-lounge",
   "loungeId": "godkkaebi",
-  "sourceUrl": "https://game.naver.com/lounge/godkkaebi/board/detail/8582011",
-  "howTo": "💖GM갓깨비가 드리는 쿠폰 선물 - 쿠폰 번호 : rng6tops *유효 기간 : 2026년 12월 14일부터 2026년 12월 21일까지 🎮갓깨비 키우기 쿠폰 입력 방법 안내",
-  "postCount": 93,
-  "updatedAt": "2026-12-20T22:01:35.695Z",
+  "sourceUrl": "https://game.naver.com/lounge/godkkaebi/board/detail/8608480",
+  "howTo": "💖GM갓깨비가 드리는 쿠폰 선물 - 쿠폰 번호 : 8ypzqz9e *유효 기간 : 2026년 12월 21일부터 2026년 12월 28일까지 🎮갓깨비 키우기 쿠폰 입력 방법 안내",
+  "postCount": 94,
+  "updatedAt": "2026-12-21T05:51:06.247Z",
   "codes": [
+    {
+      "code": "8ypzqz9e",
+      "reward": "",
+      "expiry": "2026-12-28",
+      "postedAt": "2026-12-21",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "status": "active"
+    },
     {
       "code": "rng6tops",
       "reward": "",
@@ -335,15 +344,6 @@
       "status": "expired"
     },
     {
-      "code": "p61ftbjd",
-      "reward": "",
-      "expiry": "2026-06-01",
-      "postedAt": "2026-05-25",
-      "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-21",
-      "status": "expired"
-    },
-    {
       "code": "Gwangbok26",
       "reward": "",
       "expiry": "2026-10-01",
@@ -357,6 +357,15 @@
       "reward": "",
       "expiry": "2026-06-30",
       "postedAt": "2026-06-12",
+      "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-21",
+      "status": "expired"
+    },
+    {
+      "code": "p61ftbjd",
+      "reward": "",
+      "expiry": "2026-06-01",
+      "postedAt": "2026-05-25",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-21",
       "status": "expired"

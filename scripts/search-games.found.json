@@ -785,6 +785,25 @@
       "titleKo": "로드",
       "titleEn": "rodeu",
       "found": "2026-12-20"
+    },
+    {
+      "slug": "seodeuneotaek",
+      "titleKo": "서든어택",
+      "titleEn": "seodeuneotaek",
+      "found": "2026-12-21"
+    },
+    {
+      "slug": "chronicles",
+      "titleKo": "서머너즈 워",
+      "titleEn": "chronicles",
+      "loungeId": "chronicles",
+      "found": "2026-12-21"
+    },
+    {
+      "slug": "ginyeom",
+      "titleKo": "기념",
+      "titleEn": "ginyeom",
+      "found": "2026-12-21"
     }
   ],
   "rejected": [

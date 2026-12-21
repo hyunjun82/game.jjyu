@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-20T22:07:35.777Z",
+  "generatedAt": "2026-12-21T05:57:07.169Z",
   "today": "2026-12-21",
-  "todayNew": 2,
+  "todayNew": 46,
   "totals": {
-    "games": 534,
-    "codes": 7764,
-    "active": 1150,
-    "expired": 6614,
-    "withExpiry": 4461
+    "games": 537,
+    "codes": 7808,
+    "active": 1185,
+    "expired": 6623,
+    "withExpiry": 4494
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-21",
-      "count": 2
+      "count": 46
     }
   ],
   "expiringSoon": [
@@ -100,6 +100,12 @@
     },
     {
       "slug": "heroes-tales2",
+      "code": "HJPOL1228",
+      "expiry": "2026-12-21",
+      "days": 0
+    },
+    {
+      "slug": "heroes-tales2",
       "code": "HJBHY1214",
       "expiry": "2026-12-21",
       "days": 0
@@ -107,6 +113,12 @@
     {
       "slug": "inpiniteu-maejikreideu",
       "code": "SAMWICHULTIMATE3",
+      "expiry": "2026-12-21",
+      "days": 0
+    },
+    {
+      "slug": "maple-idle",
+      "code": "ULBBS93Q1I7R",
       "expiry": "2026-12-21",
       "days": 0
     },
@@ -355,25 +367,13 @@
       "code": "XMASGIFT26",
       "expiry": "2026-12-23",
       "days": 2
-    },
-    {
-      "slug": "eteria-riseutateu",
-      "code": "ETHERIASS7",
-      "expiry": "2026-12-23",
-      "days": 2
-    },
-    {
-      "slug": "eteria-riseutateu",
-      "code": "ETHERIACYXKC",
-      "expiry": "2026-12-23",
-      "days": 2
     }
   ],
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 46,
-      "total": 46
+      "active": 47,
+      "total": 47
     },
     {
       "slug": "genshin-impact",
@@ -396,6 +396,11 @@
       "total": 36
     },
     {
+      "slug": "soul-hunter-idle",
+      "active": 17,
+      "total": 49
+    },
+    {
       "slug": "wwm",
       "active": 17,
       "total": 17
@@ -409,11 +414,6 @@
       "slug": "raas",
       "active": 16,
       "total": 21
-    },
-    {
-      "slug": "soul-hunter-idle",
-      "active": 15,
-      "total": 47
     },
     {
       "slug": "whoa-adventurers",
@@ -436,6 +436,11 @@
       "total": 47
     },
     {
+      "slug": "dungeon-hunter6-awakening",
+      "active": 12,
+      "total": 55
+    },
+    {
       "slug": "sinui-tap-saeroun-segye",
       "active": 12,
       "total": 23
@@ -447,11 +452,6 @@
     },
     {
       "slug": "doomsday-warrior",
-      "active": 11,
-      "total": 54
-    },
-    {
-      "slug": "dungeon-hunter6-awakening",
       "active": 11,
       "total": 54
     },
@@ -471,5 +471,5 @@
       "total": 11
     }
   ],
-  "noImage": 159
+  "noImage": 161
 }

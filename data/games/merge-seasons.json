@@ -2,14 +2,23 @@
   "slug": "merge-seasons",
   "titleEn": "Merge Seasons",
   "titleKo": "머지 시즌스",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTFfNjkg/MDAxNzk2OTU4MTUwMTc0.bvbvVYL9FXjHj7FKRXTVWbRIYssbK__XMsZZ7CQrhoog.2UEc-D196sdwPDT7VJ0N7SCRuk4qIWc_93s4iZite2Mg.PNG/%E9%9F%A9%E5%8C%BA.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMThfNTIg/MDAxNzk3NTY1NDgyNjIz.6ZNgL5FotiOPqhZLO_pup-F-4-Ix3M3HeYlgQWWUx28g.wjbWojQDgnQLKZo_lbq7-V5cnpMg8yt0PclCS5joR68g.PNG/%E9%9F%A9%E5%8C%BA.png",
   "source": "naver-lounge",
   "loungeId": "Merge_Seasons",
-  "sourceUrl": "https://game.naver.com/lounge/Merge_Seasons/board/detail/8582140",
-  "howTo": "1️⃣ 게임 메인 화면으로 접속해 주세요. 2️⃣ 왼쪽 상단 [노란색 삼각형 아이콘 ◀️]을 눌러 [설정]으로 들어가세요. 3️⃣ [교환 코드] 를 찾아 [ harvestjoy ] 입력하면 선물이 숑! 🎁",
-  "postCount": 32,
-  "updatedAt": "2026-12-20T22:04:47.819Z",
+  "sourceUrl": "https://game.naver.com/lounge/Merge_Seasons/board/detail/8608627",
+  "howTo": "1️⃣ 게임 메인 화면으로 접속해 주세요. 2️⃣ 왼쪽 상단 [노란색 삼각형 아이콘 ◀️]을 눌러 [설정]으로 들어가세요. 3️⃣ [교환 코드] 를 찾아 [ icejourney ] 입력하면 선물이 숑! 🎁",
+  "postCount": 33,
+  "updatedAt": "2026-12-21T05:54:18.164Z",
   "codes": [
+    {
+      "code": "icejourney",
+      "reward": "",
+      "expiry": "2026-12-27",
+      "postedAt": "2026-12-21",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "status": "active"
+    },
     {
       "code": "staywarm",
       "reward": "",

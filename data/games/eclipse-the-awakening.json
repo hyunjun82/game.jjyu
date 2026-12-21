@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-20T21:44:55.995Z",
+  "updatedAt": "2026-12-21T05:34:51.423Z",
   "codes": [
     {
       "code": "100DAYSOFGLORY",
@@ -58,11 +58,11 @@
       "status": "active"
     },
     {
-      "code": "LPD1124LIVEWELCOME",
+      "code": "COMINGSOON100DAYS",
       "reward": "",
       "expiry": "2026-12-01",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/gamerworld/224492779711",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/gamesremote/224513011680",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-21",
       "status": "expired"
@@ -71,14 +71,14 @@
       "code": "NOV25UPDATEREADY",
       "reward": "",
       "expiry": "2026-12-01",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/gamerworld/224492779711",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/gamesremote/224513011680",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {
-      "code": "COMINGSOON100DAYS",
+      "code": "LPD1124LIVEWELCOME",
       "reward": "",
       "expiry": "2026-12-01",
       "postedAt": "2026-11-26",
