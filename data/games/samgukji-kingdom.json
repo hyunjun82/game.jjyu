@@ -2,21 +2,30 @@
   "slug": "samgukji-kingdom",
   "titleEn": "Samgukji_Kingdom",
   "titleKo": "삼국지: 킹덤",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjBfMTEg/MDAxNzkyNDYzMjI5Nzg3.jfT565R8S7s3QIV6LxuVPhVJNb92t6EKyUBD74ZuAoog.5RFofZqQ2-IgU5I79TIH3ZhHm--tlxPzJugXKoA3Oggg.JPEG/%E7%A4%BC%E5%8C%85%E7%A0%81-700x154.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTdfMTEy/MDAxNzk3NDg4Njk0NDYz.tdBC9MWz5B2Yio-0j2vrJSgkGpqjuxRDnZNuMtG2VHAg.KpcnEXNTSaA3dkm8veldip7DgqWo9UFaO-TvruLPXuYg.JPEG/%E7%A4%BC%E5%8C%85%E7%A0%81-700x154.jpg",
   "source": "naver-lounge",
   "loungeId": "Samgukji_Kingdom",
-  "sourceUrl": "https://game.naver.com/lounge/Samgukji_Kingdom/board/detail/8608205",
+  "sourceUrl": "https://game.naver.com/lounge/Samgukji_Kingdom/board/detail/8611620",
   "howTo": "① 게임 접속 후, 좌측 상단의 [프로필 아이콘]을 눌러 기본 정보 화면으로 이동합니다. ② [선물 교환]을 누릅니다. ③ [선물 코드]를 입력한 후 [확인]을 누르면 보상을 받을 수 있습니다.",
-  "postCount": 376,
-  "updatedAt": "2026-12-21T13:43:26.772Z",
+  "postCount": 377,
+  "updatedAt": "2026-12-21T22:07:44.152Z",
   "codes": [
+    {
+      "code": "SAMGUK777",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
     {
       "code": "44WT45db",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-21",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-14",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -34,8 +43,8 @@
       "expiry": null,
       "postedAt": "2026-12-07",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-21",
-      "status": "active"
+      "lastSeen": "2026-12-22",
+      "status": "expired"
     },
     {
       "code": "2LQdtScY",
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-11-21",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-11-16",
       "firstSeen": "2026-11-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -79,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-11-09",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -88,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-11-07",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -97,7 +106,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -136,7 +145,7 @@
       "expiry": null,
       "postedAt": "2026-10-28",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -145,7 +154,7 @@
       "expiry": null,
       "postedAt": "2026-10-26",
       "firstSeen": "2026-10-26",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -154,7 +163,7 @@
       "expiry": null,
       "postedAt": "2026-10-22",
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {

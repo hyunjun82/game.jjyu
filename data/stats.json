@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-21T14:08:13.675Z",
-  "today": "2026-12-21",
-  "todayNew": 57,
+  "generatedAt": "2026-12-21T22:33:39.450Z",
+  "today": "2026-12-22",
+  "todayNew": 1,
   "totals": {
     "games": 537,
-    "codes": 7819,
-    "active": 1203,
-    "expired": 6616,
+    "codes": 7820,
+    "active": 1157,
+    "expired": 6663,
     "withExpiry": 4504
   },
   "newByDate": [
-    {
-      "date": "2026-12-08",
-      "count": 18
-    },
     {
       "date": "2026-12-09",
       "count": 30
@@ -65,308 +61,312 @@
     {
       "date": "2026-12-21",
       "count": 57
+    },
+    {
+      "date": "2026-12-22",
+      "count": 1
     }
   ],
   "expiringSoon": [
     {
-      "slug": "devil-2m",
-      "code": "degli1214",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "dream-samguk",
-      "code": "4BRMXPK",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "ghost-hunter",
-      "code": "1219qwe",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "ghost-hunter",
-      "code": "1220qwe",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "god-kkaebi",
-      "code": "rng6tops",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "heroes-tales2",
-      "code": "HJPOL1228",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "heroes-tales2",
-      "code": "HJBHY1214",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "inpiniteu-maejikreideu",
-      "code": "SAMWICHULTIMATE3",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "maple-idle",
-      "code": "ULBBS93Q1I7R",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "penggwin-go",
-      "code": "ThanksLords",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "penggwin-go",
-      "code": "FGKUPX",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "silver-palace",
-      "code": "JPOOH",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SP777",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SP888",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SP1214",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SILVERPALACESPB",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SILVERGIFT",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "silver-palace",
-      "code": "SILVERPALACE1214",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "squirrel-sheriff",
-      "code": "SIEGE1122",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "the-grand-mafia",
-      "code": "WINTER2026",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "waste-gunstar-idle-rpg",
-      "code": "RTFL4517",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "watcher-of-realms",
-      "code": "1224OZEVENT",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
-      "slug": "yulgang-hwaryong",
-      "code": "S3F8LQ",
-      "expiry": "2026-12-21",
-      "days": 0
-    },
-    {
       "slug": "boneagain",
       "code": "MN8EBD",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "dicerco",
       "code": "majorsnow26",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "doomsday-warrior",
       "code": "GIRLSRUSH",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "doomsday-warrior",
       "code": "WISHRUSH",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "doomsday-warrior",
       "code": "LUCKYGIRLS",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "doomsday-warrior",
       "code": "BLACKWISH",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "dunjeonpang",
       "code": "SXU4V2",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "everytown",
       "code": "SUMMERSALE2ND",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "immortal-adventure",
       "code": "lunar1221",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "kurobas-sr",
       "code": "BD1220DKRKTK",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "samguk-origin",
       "code": "1767-4b929913f-1",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "samgukji-lords-war",
       "code": "1767-4b929913f-1",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "survivorio",
       "code": "majorsnow26",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "tree-of-savior-m",
       "code": "WELLDONE",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "waste-gunstar-idle-rpg",
       "code": "Go1234",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "what-the-bug",
       "code": "GN84X7",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "whiteout-survival",
       "code": "4EmrNaz4a",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "whiteout-survival",
       "code": "WOS27TGS",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "woldeu-obeu-woteo",
       "code": "readytoplay",
       "expiry": "2026-12-22",
-      "days": 1
+      "days": 0
     },
     {
       "slug": "become-a-lord",
       "code": "WK261218",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "bunggoe3rd",
       "code": "SPECIALTREATS",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "doodle-magic-wizard-vs-slime",
       "code": "2UK6CN",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "doomsday-warrior",
       "code": "XMASCD1",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "doomsday-warrior",
       "code": "XMASCD2",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "doomsday-warrior",
       "code": "XMASCD3",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "dragon-traveler",
       "code": "GXGGQXXLBM",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
     },
     {
       "slug": "eboni-wangui-gwihwan",
       "code": "XMASGIFT26",
       "expiry": "2026-12-23",
-      "days": 2
+      "days": 1
+    },
+    {
+      "slug": "eteria-riseutateu",
+      "code": "ETHERIASS7",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "eteria-riseutateu",
+      "code": "ETHERIACYXKC",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "f4-u",
+      "code": "F4UBATTLESUPPLY1",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "kalpa-of-universe",
+      "code": "HEROSKILL1217",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "maple-idle",
+      "code": "1STANN1V",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "maple-idle",
+      "code": "30LVCOUPON",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "maple-idle",
+      "code": "60LVCOUPON",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "maple-idle",
+      "code": "80LVCOUPON",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "maple-idle",
+      "code": "100LVCOUPON",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "maple-idle",
+      "code": "98LVCOUPON",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "seodeuneotaek",
+      "code": "AKVMSAXHXGQC",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "seodeuneotaek",
+      "code": "LXXADAFIAJIL",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "GIFTFORYOU1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "1DAYJOINS",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "3DAYATLAST",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "2DAYTOGV",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "TOG1125V",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "LOVEU1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "GODOFFUGV",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "UPDATE1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "HELLOV1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "THANKU1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "DEV40THANKU",
+      "expiry": "2026-12-23",
+      "days": 1
     }
   ],
   "topGames": [
@@ -381,24 +381,19 @@
       "total": 69
     },
     {
-      "slug": "apex-girls",
-      "active": 21,
-      "total": 80
-    },
-    {
       "slug": "aniimo",
       "active": 18,
       "total": 20
     },
     {
+      "slug": "apex-girls",
+      "active": 18,
+      "total": 80
+    },
+    {
       "slug": "changsulsa-kiugix",
       "active": 17,
       "total": 36
-    },
-    {
-      "slug": "soul-hunter-idle",
-      "active": 17,
-      "total": 49
     },
     {
       "slug": "wwm",
@@ -414,6 +409,11 @@
       "slug": "raas",
       "active": 16,
       "total": 21
+    },
+    {
+      "slug": "soul-hunter-idle",
+      "active": 16,
+      "total": 49
     },
     {
       "slug": "whoa-adventurers",

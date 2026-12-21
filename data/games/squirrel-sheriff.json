@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Squirrel_Sheriff/board/detail/8581435",
   "howTo": "",
   "postCount": 8,
-  "updatedAt": "2026-12-21T13:44:30.712Z",
+  "updatedAt": "2026-12-21T22:08:50.600Z",
   "codes": [
     {
       "code": "2026PVP",
@@ -16,7 +16,7 @@
       "expiry": "2027-03-13",
       "postedAt": "2026-12-14",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "expiry": "2027-02-22",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -34,8 +34,8 @@
       "expiry": "2026-12-21",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-21",
-      "status": "active"
+      "lastSeen": "2026-12-22",
+      "status": "expired"
     },
     {
       "code": "LEGEND1116",
@@ -43,7 +43,7 @@
       "expiry": "2026-12-14",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     }
   ]
