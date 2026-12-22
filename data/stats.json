@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T11:05:27.509Z",
+  "generatedAt": "2026-12-22T14:30:59.078Z",
   "today": "2026-12-22",
-  "todayNew": 21,
+  "todayNew": 46,
   "totals": {
-    "games": 538,
-    "codes": 7840,
-    "active": 1177,
-    "expired": 6663,
-    "withExpiry": 4519
+    "games": 540,
+    "codes": 7865,
+    "active": 1212,
+    "expired": 6653,
+    "withExpiry": 4531
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 21
+      "count": 46
     }
   ],
   "expiringSoon": [
@@ -190,12 +190,6 @@
     },
     {
       "slug": "whiteout-survival",
-      "code": "4EmrNaz4a",
-      "expiry": "2026-12-22",
-      "days": 0
-    },
-    {
-      "slug": "whiteout-survival",
       "code": "WOS27TGS",
       "expiry": "2026-12-22",
       "days": 0
@@ -279,42 +273,6 @@
       "days": 1
     },
     {
-      "slug": "maple-idle",
-      "code": "30LVCOUPON",
-      "expiry": "2026-12-23",
-      "days": 1
-    },
-    {
-      "slug": "maple-idle",
-      "code": "100LVCOUPON",
-      "expiry": "2026-12-23",
-      "days": 1
-    },
-    {
-      "slug": "maple-idle",
-      "code": "60LVCOUPON",
-      "expiry": "2026-12-23",
-      "days": 1
-    },
-    {
-      "slug": "maple-idle",
-      "code": "80LVCOUPON",
-      "expiry": "2026-12-23",
-      "days": 1
-    },
-    {
-      "slug": "maple-idle",
-      "code": "98LVCOUPON",
-      "expiry": "2026-12-23",
-      "days": 1
-    },
-    {
-      "slug": "maple-idle",
-      "code": "1STANN1V",
-      "expiry": "2026-12-23",
-      "days": 1
-    },
-    {
       "slug": "seodeuneotaek",
       "code": "AKVMSAXHXGQC",
       "expiry": "2026-12-23",
@@ -367,6 +325,48 @@
       "code": "GODOFFUGV",
       "expiry": "2026-12-23",
       "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "UPDATE1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "HELLOV1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "THANKU1125",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "DEV40THANKU",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "sinui-tap-saeroun-segye",
+      "code": "VUPDATE5TH",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "spirit-king",
+      "code": "JINGLEBELLS",
+      "expiry": "2026-12-23",
+      "days": 1
+    },
+    {
+      "slug": "the-warrior-returns-afk",
+      "code": "WRSPECIALGET",
+      "expiry": "2026-12-23",
+      "days": 1
     }
   ],
   "topGames": [
@@ -377,8 +377,13 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 27,
+      "active": 28,
       "total": 70
+    },
+    {
+      "slug": "sonyeojeonseon2-mangmyeong",
+      "active": 20,
+      "total": 24
     },
     {
       "slug": "aniimo",
@@ -431,11 +436,6 @@
       "total": 28
     },
     {
-      "slug": "whiteout-survival",
-      "active": 13,
-      "total": 48
-    },
-    {
       "slug": "busy-savior",
       "active": 12,
       "total": 47
@@ -456,19 +456,19 @@
       "total": 13
     },
     {
+      "slug": "whiteout-survival",
+      "active": 12,
+      "total": 48
+    },
+    {
+      "slug": "afk-journey",
+      "active": 11,
+      "total": 22
+    },
+    {
       "slug": "doomsday-warrior",
       "active": 11,
       "total": 54
-    },
-    {
-      "slug": "dragon-traveler",
-      "active": 11,
-      "total": 110
-    },
-    {
-      "slug": "gray-saga",
-      "active": 11,
-      "total": 14
     }
   ],
   "noImage": 162

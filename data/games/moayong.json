@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-22T00:43:04.599Z",
+  "updatedAt": "2026-12-22T14:21:18.466Z",
   "codes": [
     {
       "code": "VENUS199PLUS1",
@@ -48,16 +48,6 @@
       "status": "active"
     },
     {
-      "code": "TH261205WFDED",
-      "reward": "",
-      "expiry": "2026-12-18",
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/skdud9360/224512666286",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-22",
-      "status": "expired"
-    },
-    {
       "code": "MOAYONG",
       "reward": "",
       "expiry": "2026-12-18",
@@ -69,6 +59,16 @@
     },
     {
       "code": "HEROES",
+      "reward": "",
+      "expiry": "2026-12-18",
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-22",
+      "status": "expired"
+    },
+    {
+      "code": "TH261205WFDED",
       "reward": "",
       "expiry": "2026-12-18",
       "postedAt": "2026-12-08",

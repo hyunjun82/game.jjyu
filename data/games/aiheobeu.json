@@ -5,13 +5,13 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-22T00:45:13.491Z",
+  "updatedAt": "2026-12-22T14:23:10.088Z",
   "codes": [
     {
       "code": "PYQ9934",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-22",
+      "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/iherb9934/224525040062",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-22",
@@ -50,9 +50,29 @@
     {
       "code": "HADES",
       "reward": "",
-      "expiry": "2026-12-03",
-      "postedAt": "2026-11-26",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
+      "status": "expired"
+    },
+    {
+      "code": "26HOLIDAY",
+      "reward": "",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-22",
+      "status": "expired"
+    },
+    {
+      "code": "500mg",
+      "reward": "",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-13",
+      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-22",
       "status": "expired"
@@ -73,26 +93,6 @@
       "expiry": "2026-12-03",
       "postedAt": "2026-11-26",
       "sourceUrl": "https://blog.naver.com/pshmhk/224493699350",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
-      "status": "expired"
-    },
-    {
-      "code": "26HOLIDAY",
-      "reward": "",
-      "expiry": "2026-12-14",
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/3512979/224513168044",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
-      "status": "expired"
-    },
-    {
-      "code": "500mg",
-      "reward": "",
-      "expiry": "2026-12-14",
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-22",
       "status": "expired"
