@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-22T14:19:54.261Z",
+  "updatedAt": "2026-12-22T18:14:43.495Z",
   "codes": [
     {
       "code": "ELPCLAUNCH",
@@ -14,17 +14,17 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/yeshereblog/224525549763",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
       "code": "ELNO1THANKS",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/da-mo-a-/224520530348",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/xiel0113/224523335453",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/ldkboaz/224503952328",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "expired"
     }
   ]

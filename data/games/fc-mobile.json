@@ -5,28 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-22T14:12:12.867Z",
+  "updatedAt": "2026-12-22T18:06:50.786Z",
   "codes": [
-    {
-      "code": "ELTRAFICO",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-22",
-      "sourceUrl": "https://blog.naver.com/2014wlsdud/224524416967",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "code": "WORLDCHAMPIONSHIP26",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-22",
-      "sourceUrl": "https://blog.naver.com/2014wlsdud/224524416967",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-22",
-      "status": "active"
-    },
     {
       "code": "PENTACAMPEAO",
       "reward": "",
@@ -34,7 +14,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
@@ -44,7 +24,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
@@ -54,7 +34,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
@@ -64,7 +44,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
@@ -74,7 +54,7 @@
       "postedAt": "2026-12-20",
       "sourceUrl": "https://blog.naver.com/jonges_/224523960113",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
@@ -84,7 +64,7 @@
       "postedAt": "2026-12-20",
       "sourceUrl": "https://blog.naver.com/jonges_/224523960113",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "status": "active"
     },
     {
@@ -96,6 +76,26 @@
       "firstSeen": "2026-10-07",
       "lastSeen": "2026-10-12",
       "status": "active"
+    },
+    {
+      "code": "ELTRAFICO",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224524416967",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "status": "expired"
+    },
+    {
+      "code": "WORLDCHAMPIONSHIP26",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224524416967",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "status": "expired"
     },
     {
       "code": "풍성한추석에더해지는업데이트",
