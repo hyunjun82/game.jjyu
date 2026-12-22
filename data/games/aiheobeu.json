@@ -5,8 +5,38 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-22T18:17:59.372Z",
+  "updatedAt": "2026-12-22T23:06:00.614Z",
   "codes": [
+    {
+      "code": "DECSUP20",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/3512979/224527381226",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "code": "DEC26HB",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/3512979/224527381226",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "code": "WIB239",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/3512979/224527381226",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
     {
       "code": "PYQ9934",
       "reward": "",
@@ -31,8 +61,8 @@
       "code": "HAMA20",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-12",
-      "sourceUrl": "https://blog.naver.com/3512979/224513168044",
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/3512979/224527381226",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-23",
       "status": "active"
