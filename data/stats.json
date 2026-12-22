@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T03:37:48.633Z",
+  "generatedAt": "2026-12-22T11:05:27.509Z",
   "today": "2026-12-22",
-  "todayNew": 12,
+  "todayNew": 21,
   "totals": {
     "games": 538,
-    "codes": 7831,
-    "active": 1168,
+    "codes": 7840,
+    "active": 1177,
     "expired": 6663,
-    "withExpiry": 4512
+    "withExpiry": 4519
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-22",
-      "count": 12
+      "count": 21
     }
   ],
   "expiringSoon": [
@@ -451,24 +451,24 @@
       "total": 23
     },
     {
+      "slug": "three-kingdoms-go",
+      "active": 12,
+      "total": 13
+    },
+    {
       "slug": "doomsday-warrior",
       "active": 11,
       "total": 54
     },
     {
+      "slug": "dragon-traveler",
+      "active": 11,
+      "total": 110
+    },
+    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
-    },
-    {
-      "slug": "sabuk-ice-kingdom",
-      "active": 11,
-      "total": 18
-    },
-    {
-      "slug": "sijak-jeon-pildok",
-      "active": 11,
-      "total": 11
     }
   ],
   "noImage": 162

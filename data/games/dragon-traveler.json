@@ -2,14 +2,23 @@
   "slug": "dragon-traveler",
   "titleEn": "Dragon Traveler",
   "titleKo": "그놈은 드래곤",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfOCAg/MDAxNzk2Njk0OTYxNjY4.dEWqOOzDfAtR5Jw_as0lyVVbgoCPZGw0NMunagdCBdcg.6N1n6tEQpGH6pc1b2AxNWLWYcED0RD1fF7SW6pRA7HEg.PNG/2_%EB%8C%80%ED%91%9C_%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8_%EC%95%88%EB%82%B4.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMjQ4/MDAxNzk3OTMwMDYxMDQ1.C9iHMy_ehS4jK4RPSPPP1yVtz-NtAi4iku7Usf6f5_kg.RiLYooAZXw4I7Wk3nRTsbJ9LJTV43ko9P1iHg6Zcfvgg.PNG/2_%EB%8C%80%ED%91%9C_%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8_%EC%95%88%EB%82%B4.png",
   "source": "naver-lounge",
   "loungeId": "Dragon_Traveler",
-  "sourceUrl": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8598149",
+  "sourceUrl": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8613465",
   "howTo": "",
   "postCount": 71,
-  "updatedAt": "2026-12-22T03:10:16.825Z",
+  "updatedAt": "2026-12-22T10:38:54.878Z",
   "codes": [
+    {
+      "code": "GXGGS12JLBM",
+      "reward": "",
+      "expiry": "2027-01-06",
+      "postedAt": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
     {
       "code": "lovelycoser",
       "reward": "",
@@ -389,15 +398,6 @@
       "status": "expired"
     },
     {
-      "code": "GXGGSalome",
-      "reward": "",
-      "expiry": "2026-11-07",
-      "postedAt": "2026-09-29",
-      "firstSeen": "2026-10-01",
-      "lastSeen": "2026-12-22",
-      "status": "expired"
-    },
-    {
       "code": "BUFFet",
       "reward": "",
       "expiry": "2026-09-06",
@@ -627,6 +627,15 @@
       "reward": "",
       "expiry": "2026-10-17",
       "postedAt": "2026-09-08",
+      "firstSeen": "2026-10-01",
+      "lastSeen": "2026-12-22",
+      "status": "expired"
+    },
+    {
+      "code": "GXGGSalome",
+      "reward": "",
+      "expiry": "2026-11-07",
+      "postedAt": "2026-09-29",
       "firstSeen": "2026-10-01",
       "lastSeen": "2026-12-22",
       "status": "expired"
