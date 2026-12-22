@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-21T05:34:16.052Z",
+  "updatedAt": "2026-12-22T00:28:03.768Z",
   "codes": [
+    {
+      "code": "HelloDecember",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
     {
       "code": "4EmrNaz4a",
       "reward": "",
@@ -14,7 +24,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/dorngenie/224523005857",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -24,7 +34,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -34,7 +44,17 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "WOS27TGS",
+      "reward": "",
+      "expiry": "2026-12-22",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -44,17 +64,17 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
-      "code": "WOS27TGS",
+      "code": "OFFICIALSTORE",
       "reward": "",
-      "expiry": "2026-12-22",
-      "postedAt": "2026-12-19",
-      "sourceUrl": "https://blog.naver.com/dorngenie/224523005857",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-21",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -64,7 +84,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -74,7 +94,47 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "gogoWOS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "GuDokYTKOR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
+      "firstSeen": "2026-11-05",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "2ndYoutubeKR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
+      "firstSeen": "2026-09-24",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "1stYoutubeKR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
+      "firstSeen": "2026-09-24",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -99,16 +159,6 @@
     },
     {
       "code": "WORKERSTHANKS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
-      "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-19",
-      "status": "expired"
-    },
-    {
-      "code": "OFFICIALSTORE",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-24",
@@ -185,26 +235,6 @@
       "sourceUrl": "https://blog.naver.com/seungchuny2/224481015367",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-08",
-      "status": "expired"
-    },
-    {
-      "code": "GuDokYTKOR",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224490202558",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-19",
-      "status": "expired"
-    },
-    {
-      "code": "gogoWOS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224499034222",
-      "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-18",
       "status": "expired"
     },
     {
@@ -298,16 +328,6 @@
       "status": "expired"
     },
     {
-      "code": "2ndYoutubeKR",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-10-16",
-      "sourceUrl": "https://blog.naver.com/whitelink224/224443662770",
-      "firstSeen": "2026-09-24",
-      "lastSeen": "2026-11-04",
-      "status": "expired"
-    },
-    {
       "code": "WOS0919",
       "reward": "",
       "expiry": "2026-09-28",
@@ -319,16 +339,6 @@
     },
     {
       "code": "JPsilverweek26",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-09-24",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224421216382",
-      "firstSeen": "2026-09-24",
-      "lastSeen": "2026-10-24",
-      "status": "expired"
-    },
-    {
-      "code": "1stYoutubeKR",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-09-24",

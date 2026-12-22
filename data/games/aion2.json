@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-21T05:35:22.797Z",
+  "updatedAt": "2026-12-22T00:29:14.235Z",
   "codes": [
     {
       "code": "AION2WITHYOU",
       "reward": "",
       "expiry": "2027-03-03",
-      "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/thdbdlaeo/224521602108",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/greedady/224525175140",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/yunssupick/224524461540",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-18",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -44,7 +44,17 @@
       "postedAt": "2026-12-18",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "AION2TOGETHER",
+      "reward": "",
+      "expiry": "2027-01-13",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/namuragemao/224525181678",
+      "firstSeen": "2026-11-17",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -54,7 +64,7 @@
       "postedAt": "2026-12-18",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -76,16 +86,6 @@
       "firstSeen": "2026-11-09",
       "lastSeen": "2026-11-09",
       "status": "active"
-    },
-    {
-      "code": "AION2TOGETHER",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-17",
-      "sourceUrl": "https://blog.naver.com/naakey/224480282663",
-      "firstSeen": "2026-11-17",
-      "lastSeen": "2026-12-17",
-      "status": "expired"
     },
     {
       "code": "HAPPYDAEVAYEAR",

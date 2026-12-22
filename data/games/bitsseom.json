@@ -5,38 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-21T05:41:34.210Z",
+  "updatedAt": "2026-12-22T00:36:35.476Z",
   "codes": [
-    {
-      "code": "S3TP36M59J",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-15",
-      "sourceUrl": "https://blog.naver.com/wid0013/224516831528",
-      "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-21",
-      "status": "active"
-    },
-    {
-      "code": "REONEPNI",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-07",
-      "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-21",
-      "status": "active"
-    },
-    {
-      "code": "FJ45NZYSB1",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-21",
-      "sourceUrl": "https://blog.naver.com/app_peng/224524126828",
-      "firstSeen": "2026-11-04",
-      "lastSeen": "2026-12-21",
-      "status": "active"
-    },
     {
       "code": "ASDFG10101",
       "reward": "",
@@ -48,6 +18,16 @@
       "status": "expired"
     },
     {
+      "code": "S3TP36M59J",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-15",
+      "sourceUrl": "https://blog.naver.com/wid0013/224516831528",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-21",
+      "status": "expired"
+    },
+    {
       "code": "SAY90",
       "reward": "",
       "expiry": null,
@@ -55,6 +35,16 @@
       "sourceUrl": "https://blog.naver.com/vely912/224519244500",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-19",
+      "status": "expired"
+    },
+    {
+      "code": "REONEPNI",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-07",
+      "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -265,6 +255,16 @@
       "sourceUrl": "https://blog.naver.com/sunflower-lab/224524213695",
       "firstSeen": "2026-11-05",
       "lastSeen": "2026-12-20",
+      "status": "expired"
+    },
+    {
+      "code": "FJ45NZYSB1",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-21",
+      "sourceUrl": "https://blog.naver.com/app_peng/224524126828",
+      "firstSeen": "2026-11-04",
+      "lastSeen": "2026-12-21",
       "status": "expired"
     },
     {

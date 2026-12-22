@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-21T05:38:00.423Z",
+  "updatedAt": "2026-12-22T00:32:46.046Z",
   "codes": [
+    {
+      "code": "ELTRAFICO",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224524416967",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "WORLDCHAMPIONSHIP26",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224524416967",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
     {
       "code": "PENTACAMPEAO",
       "reward": "",
@@ -14,7 +34,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -24,7 +44,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -34,37 +54,37 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
       "code": "ELMINUTO116",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-21",
-      "sourceUrl": "https://blog.naver.com/jonges_/224523960113",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
       "code": "WINTERWONDERFUL",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-21",
+      "postedAt": "2026-12-20",
       "sourceUrl": "https://blog.naver.com/jonges_/224523960113",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
       "code": "SNOWBALLFIGHT",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-21",
+      "postedAt": "2026-12-20",
       "sourceUrl": "https://blog.naver.com/jonges_/224523960113",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {

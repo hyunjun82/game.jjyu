@@ -5,46 +5,86 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-21T05:33:08.962Z",
+  "updatedAt": "2026-12-22T00:27:00.450Z",
   "codes": [
     {
-      "code": "PROTECTARKSTAR",
+      "code": "MEMORIESWITHYOU",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-19",
-      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-21",
+      "expiry": "2026-12-22",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/moon9977/224526034304",
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
-      "code": "ENCOUNTERONCEMORE",
+      "code": "4ANNIVVICTORY",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-19",
-      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-21",
+      "expiry": "2026-12-22",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/moon9977/224526034304",
+      "firstSeen": "2026-11-10",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
-      "code": "CHEERFORANIS",
+      "code": "NIKKE4EVER",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-19",
-      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
+      "expiry": "2026-12-22",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/moon9977/224526034304",
+      "firstSeen": "2026-10-25",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "NIKKE1104",
+      "reward": "",
+      "expiry": "2026-12-22",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/moon9977/224526034304",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
       "code": "COMMANDERLOVETRIAL",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-19",
-      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "PROTECTARKSTAR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "CHEERFORANIS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-22",
+      "status": "active"
+    },
+    {
+      "code": "ENCOUNTERONCEMORE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-22",
       "status": "active"
     },
     {
@@ -54,37 +94,7 @@
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/seungzin/224493075003",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-21",
-      "status": "expired"
-    },
-    {
-      "code": "MEMORIESWITHYOU",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-16",
-      "sourceUrl": "https://blog.naver.com/orin2611/224478871542",
-      "firstSeen": "2026-11-21",
-      "lastSeen": "2026-11-21",
-      "status": "expired"
-    },
-    {
-      "code": "4ANNIVVICTORY",
-      "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/seungzin/224493075003",
-      "firstSeen": "2026-11-10",
-      "lastSeen": "2026-12-21",
-      "status": "expired"
-    },
-    {
-      "code": "NIKKE4EVER",
-      "reward": "",
-      "expiry": "2026-11-24",
-      "postedAt": "2026-11-24",
-      "sourceUrl": "https://blog.naver.com/jonges_/224490199511",
-      "firstSeen": "2026-10-25",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
@@ -138,31 +148,21 @@
       "status": "expired"
     },
     {
-      "code": "2026HAPPYNEWYEAR",
-      "reward": "",
-      "expiry": "2026-10-15",
-      "postedAt": "2026-12-19",
-      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-21",
-      "status": "expired"
-    },
-    {
       "code": "NIKKEGIFT",
       "reward": "",
       "expiry": "2026-12-01",
       "postedAt": "2026-11-28",
       "sourceUrl": "https://blog.naver.com/seungzin/224493075003",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-21",
+      "lastSeen": "2026-12-22",
       "status": "expired"
     },
     {
-      "code": "NIKKE1104",
+      "code": "2026HAPPYNEWYEAR",
       "reward": "",
-      "expiry": "2026-12-01",
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/seungzin/224493075003",
+      "expiry": "2026-10-15",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/2014wlsdud/224522192155",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-21",
       "status": "expired"
