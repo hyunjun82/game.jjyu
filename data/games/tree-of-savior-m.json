@@ -2,14 +2,23 @@
   "slug": "tree-of-savior-m",
   "titleEn": "Tree of Savior M",
   "titleKo": "트리 오브 세이비어 M",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMTZfMTky/MDAxNzk0ODIxMDI2NDI3.-IJ9OLGHqGUL0kfzRcLpML2oDdRzLNhplXavH6Le4mQg.H7-B0rcsPpDJDf0vUOkj6ByvPEjnkFH0E0fk0_WhGtgg.PNG/TOSM_WELLDONE_1000x563.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjFfMTI3/MDAxNzk3ODM1MjI1NTg5.vlQK5oTxNBDVbUZu54Q0YEoMgmma3k_OssuX3hRuSPQg.9bZoK28aUn_s6lSHINLp3eVgcU3WH2ZGjeWgmgfQK3Mg.PNG/TOSM_Monk_Launch_Coupon_1000x563.png",
   "source": "naver-lounge",
   "loungeId": "tosm",
-  "sourceUrl": "https://game.naver.com/lounge/tosm/board/detail/8484988",
-  "howTo": "게임 내 [메뉴] - [옵션] - [계정] - 오른쪽 아래 [쿠폰입력] 란에서 쿠폰 번호 입력 🎁쿠폰 구성품 지급 보상 개수 족보의 정석 교과서",
-  "postCount": 7,
-  "updatedAt": "2026-12-23T03:08:31.285Z",
+  "sourceUrl": "https://game.naver.com/lounge/tosm/board/detail/8616297",
+  "howTo": "게임 내 [메뉴] - [옵션] - [계정] - 오른쪽 아래 [쿠폰입력] 란에서 쿠폰 번호 입력 🎁쿠폰 구성품 지급 보상 개수",
+  "postCount": 8,
+  "updatedAt": "2026-12-23T06:26:54.177Z",
   "codes": [
+    {
+      "code": "BLAST",
+      "reward": "",
+      "expiry": "2027-02-17",
+      "postedAt": "2026-12-23",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
     {
       "code": "WELLDONE",
       "reward": "",
