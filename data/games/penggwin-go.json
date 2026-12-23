@@ -5,24 +5,24 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T03:34:18.499Z",
+  "updatedAt": "2026-12-23T14:06:07.060Z",
   "codes": [
-    {
-      "code": "ThanksLords",
-      "reward": "",
-      "expiry": "2026-12-21",
-      "postedAt": "2026-12-20",
-      "sourceUrl": "https://blog.naver.com/jonges_/224523958246",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-23",
-      "status": "expired"
-    },
     {
       "code": "FGKUPX",
       "reward": "",
       "expiry": "2026-12-21",
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224522891185",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-23",
+      "status": "expired"
+    },
+    {
+      "code": "ThanksLords",
+      "reward": "",
+      "expiry": "2026-12-21",
+      "postedAt": "2026-12-20",
+      "sourceUrl": "https://blog.naver.com/jonges_/224523958246",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-23",
       "status": "expired"

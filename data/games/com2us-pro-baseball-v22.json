@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T03:22:06.053Z",
+  "updatedAt": "2026-12-23T13:55:14.508Z",
   "codes": [
+    {
+      "code": "VETERANVSRISING26",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224528399404",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
     {
       "code": "GIANTSFANMATCH26",
       "reward": "",
@@ -20,9 +30,9 @@
     {
       "code": "V26A8K3P9X2Q",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/7538518/224514382818",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224528399404",
       "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-23",
       "status": "active"

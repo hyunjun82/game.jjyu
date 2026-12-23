@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T03:17:49.869Z",
+  "updatedAt": "2026-12-23T13:51:36.137Z",
   "codes": [
+    {
+      "code": "GIFT300",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "code": "NO1MAPLEIDLE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
     {
       "code": "1STANN1V",
       "reward": "",
@@ -21,8 +41,8 @@
       "code": "30LVCOUPON",
       "reward": "",
       "expiry": "2027-01-06",
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/mastermyth/224526970563",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-23",
       "status": "active"
@@ -31,8 +51,8 @@
       "code": "60LVCOUPON",
       "reward": "",
       "expiry": "2027-01-06",
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/mastermyth/224526970563",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-23",
       "status": "active"
@@ -41,8 +61,8 @@
       "code": "80LVCOUPON",
       "reward": "",
       "expiry": "2027-01-06",
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/mastermyth/224526970563",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-23",
       "status": "active"
@@ -51,8 +71,8 @@
       "code": "98LVCOUPON",
       "reward": "",
       "expiry": "2027-01-06",
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/mastermyth/224526970563",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
       "lastSeen": "2026-12-23",
       "status": "active"
@@ -60,10 +80,20 @@
     {
       "code": "100LVCOUPON",
       "reward": "",
-      "expiry": "2027-01-06",
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/mastermyth/224526970563",
+      "expiry": "2027-02-04",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
+      "lastSeen": "2026-12-23",
+      "status": "active"
+    },
+    {
+      "code": "MAPLEFESTA",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
+      "firstSeen": "2026-10-30",
       "lastSeen": "2026-12-23",
       "status": "active"
     },
@@ -148,16 +178,6 @@
       "status": "expired"
     },
     {
-      "code": "no1mapleidle",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-23",
-      "sourceUrl": "https://blog.naver.com/doumy13/224487404145",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-11-23",
-      "status": "expired"
-    },
-    {
       "code": "ANNIV",
       "reward": "",
       "expiry": null,
@@ -172,7 +192,7 @@
       "reward": "",
       "expiry": "2026-12-15",
       "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/starandpick/224517568405",
+      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
       "firstSeen": "2026-11-18",
       "lastSeen": "2026-12-23",
       "status": "expired"
@@ -199,16 +219,6 @@
     },
     {
       "code": "MI100DAYS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-10-30",
-      "sourceUrl": "https://blog.naver.com/villainnote/224458791013",
-      "firstSeen": "2026-10-30",
-      "lastSeen": "2026-10-30",
-      "status": "expired"
-    },
-    {
-      "code": "MAPLEFESTA",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-10-30",

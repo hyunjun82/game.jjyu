@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T11:03:12.010Z",
+  "generatedAt": "2026-12-23T14:13:43.794Z",
   "today": "2026-12-23",
-  "todayNew": 35,
+  "todayNew": 46,
   "totals": {
-    "games": 541,
-    "codes": 7900,
-    "active": 1214,
-    "expired": 6686,
-    "withExpiry": 4546
+    "games": 544,
+    "codes": 7911,
+    "active": 1226,
+    "expired": 6685,
+    "withExpiry": 4554
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 35
+      "count": 46
     }
   ],
   "expiringSoon": [
@@ -398,7 +398,7 @@
     {
       "slug": "changsulsa-kiugix",
       "active": 17,
-      "total": 36
+      "total": 38
     },
     {
       "slug": "wwm",
@@ -471,5 +471,5 @@
       "total": 14
     }
   ],
-  "noImage": 162
+  "noImage": 164
 }
