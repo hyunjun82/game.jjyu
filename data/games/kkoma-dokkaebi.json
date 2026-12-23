@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Kkoma_Dokkaebi/board/detail/8585259",
   "howTo": "※ 아이폰·안드로이드 모두 사용할 수 있어요! ✨ 안드로이드와 똑같아요 - 같은 서버, 같은 랭킹, 같은 이벤트에서 함께 놀아요 - 매일 선물(08시·13시·21시)도 그대로 받아요 📢 참고해 주세요",
   "postCount": 5,
-  "updatedAt": "2026-12-23T14:12:59.147Z",
+  "updatedAt": "2026-12-23T17:44:15.750Z",
   "codes": [
     {
       "code": "APPLEKKOMA",
@@ -16,7 +16,7 @@
       "expiry": null,
       "postedAt": "2026-12-15",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "expiry": null,
       "postedAt": "2026-12-13",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-13",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -43,16 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-11",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-23",
-      "status": "active"
-    },
-    {
-      "code": "DOKKAEBIFRIEND",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-09",
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -61,7 +52,7 @@
       "expiry": "2027-01-06",
       "postedAt": "2026-12-07",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -70,7 +61,7 @@
       "expiry": "2027-01-06",
       "postedAt": "2026-12-07",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -79,7 +70,7 @@
       "expiry": "2027-01-06",
       "postedAt": "2026-12-07",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -88,8 +79,17 @@
       "expiry": "2027-01-06",
       "postedAt": "2026-12-07",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
+    },
+    {
+      "code": "DOKKAEBIFRIEND",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-09",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     }
   ]
 }
