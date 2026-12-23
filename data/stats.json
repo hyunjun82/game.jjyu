@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-22T23:47:32.521Z",
+  "generatedAt": "2026-12-23T03:35:18.160Z",
   "today": "2026-12-23",
-  "todayNew": 4,
+  "todayNew": 23,
   "totals": {
     "games": 540,
-    "codes": 7869,
-    "active": 1185,
-    "expired": 6684,
-    "withExpiry": 4531
+    "codes": 7888,
+    "active": 1202,
+    "expired": 6686,
+    "withExpiry": 4535
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-23",
-      "count": 4
+      "count": 23
     }
   ],
   "expiringSoon": [
