@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-24T14:09:47.727Z",
+  "updatedAt": "2026-12-24T17:22:25.945Z",
   "codes": [
     {
       "code": "VENUS199PLUS1",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/naakey/224518459879",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/naakey/224518459879",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/naakey/224518459879",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -42,10 +42,20 @@
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/game-changgo/224512155573",
+      "sourceUrl": "https://blog.naver.com/gamerworld/224512431489",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
+    },
+    {
+      "code": "TH261205WFDED",
+      "reward": "",
+      "expiry": "2026-12-18",
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/skdud9360/224512666286",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-25",
+      "status": "expired"
     },
     {
       "code": "MOAYONG",
@@ -59,16 +69,6 @@
     },
     {
       "code": "HEROES",
-      "reward": "",
-      "expiry": "2026-12-18",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "TH261205WFDED",
       "reward": "",
       "expiry": "2026-12-18",
       "postedAt": "2026-12-08",

@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Undead_War_Minion_Pop/board/detail/8608635",
   "howTo": "",
   "postCount": 9,
-  "updatedAt": "2026-12-24T14:19:32.657Z",
+  "updatedAt": "2026-12-24T17:06:50.129Z",
   "codes": [
     {
       "code": "GAMESTART",
@@ -16,7 +16,7 @@
       "expiry": "2027-06-30",
       "postedAt": "2026-12-21",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -25,7 +25,7 @@
       "expiry": "2027-06-30",
       "postedAt": "2026-12-21",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "expiry": "2027-06-30",
       "postedAt": "2026-12-19",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -43,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-15",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -52,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-12-15",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -61,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-12-15",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -70,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-12-14",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -79,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-12-13",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -88,16 +88,7 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-24",
-      "status": "active"
-    },
-    {
-      "code": "FUNGAME",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-10",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -106,8 +97,17 @@
       "expiry": null,
       "postedAt": "2026-12-11",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
+    },
+    {
+      "code": "FUNGAME",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-10",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-25",
+      "status": "expired"
     }
   ]
 }

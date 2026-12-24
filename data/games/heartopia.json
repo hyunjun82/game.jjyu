@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Heartopia/board/detail/8613428",
   "howTo": "",
   "postCount": 1,
-  "updatedAt": "2026-12-24T14:18:24.896Z",
+  "updatedAt": "2026-12-24T17:05:50.864Z",
   "codes": [
     {
       "code": "FULLHOUSE",
@@ -16,7 +16,7 @@
       "expiry": "2027-02-01",
       "postedAt": "2026-12-22",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -65,21 +65,21 @@
       "status": "active"
     },
     {
-      "code": "GRATEFUL11",
-      "reward": "",
-      "expiry": "2026-12-24",
-      "postedAt": "2026-11-26",
-      "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-05",
-      "status": "active"
-    },
-    {
       "code": "r6q1m9a3n7k5",
       "reward": "",
       "expiry": "2026-12-04",
       "postedAt": "2026-11-30",
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-12-06",
+      "status": "expired"
+    },
+    {
+      "code": "GRATEFUL11",
+      "reward": "",
+      "expiry": "2026-12-24",
+      "postedAt": "2026-11-26",
+      "firstSeen": "2026-11-26",
+      "lastSeen": "2026-12-05",
       "status": "expired"
     },
     {
