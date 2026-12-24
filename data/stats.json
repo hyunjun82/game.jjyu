@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T06:38:37.548Z",
+  "generatedAt": "2026-12-24T10:08:18.175Z",
   "today": "2026-12-24",
-  "todayNew": 66,
+  "todayNew": 85,
   "totals": {
-    "games": 545,
-    "codes": 7977,
-    "active": 1259,
+    "games": 546,
+    "codes": 7996,
+    "active": 1278,
     "expired": 6718,
-    "withExpiry": 4590
+    "withExpiry": 4600
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 66
+      "count": 85
     }
   ],
   "expiringSoon": [
@@ -401,14 +401,19 @@
       "total": 38
     },
     {
+      "slug": "idle-berserker",
+      "active": 17,
+      "total": 66
+    },
+    {
+      "slug": "soul-hunter-idle",
+      "active": 17,
+      "total": 50
+    },
+    {
       "slug": "wwm",
       "active": 17,
       "total": 17
-    },
-    {
-      "slug": "idle-berserker",
-      "active": 16,
-      "total": 65
     },
     {
       "slug": "raas",
@@ -416,14 +421,9 @@
       "total": 21
     },
     {
-      "slug": "soul-hunter-idle",
-      "active": 16,
-      "total": 49
-    },
-    {
       "slug": "whoa-adventurers",
-      "active": 14,
-      "total": 14
+      "active": 15,
+      "total": 15
     },
     {
       "slug": "busy-savior",

@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjA0MzBfMjUg/MDAxNzc3NTM3MDQ3MzIx.41iuIPRnVALPHPp0AZsh6Af21A260BlsSCaSUPSv3kEg.cXrIgnusUlXLrLBXoKMjWaTBPM7CuzUnOoTseYEdlg8g.JPEG/GM_1130x300_%EC%97%90%EB%A9%A7.jpg",
   "source": "naver-lounge",
   "loungeId": "darktower",
-  "sourceUrl": "https://game.naver.com/lounge/darktower/board/detail/8188981",
+  "sourceUrl": "https://game.naver.com/lounge/darktower/board/detail/8623044",
   "howTo": "우상단 메뉴 선택 설정 선택 쿠폰 입력 번호 입력후 메세지함에서 수령",
-  "postCount": 7,
-  "updatedAt": "2026-12-24T06:34:48.147Z",
+  "postCount": 8,
+  "updatedAt": "2026-12-24T09:40:12.392Z",
   "codes": [
+    {
+      "code": "2026XMAS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
     {
       "code": "darktower1hbd",
       "reward": "",

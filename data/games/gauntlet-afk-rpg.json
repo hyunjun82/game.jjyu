@@ -2,14 +2,23 @@
   "slug": "gauntlet-afk-rpg",
   "titleEn": "Gauntlet AFK RPG",
   "titleKo": "건틀렛: 방치형 액션 RPG",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDNfMjcg/MDAxNzk2MjcxMjIwMTcy.PIRJOb6HbdtA5znV6z2J3niBguq1qIsJu4OcLWqbZWYg.JO_VrhvCbP4kqi-LJKdQMqDjjRXYje8WWFIjO2DiTlQg.PNG/GSL_C.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMzkg/MDAxNzk4MTAxMzI3MTgw.hICXqyoIvvwT1vWSRWmgximkqnHDRPpD1pTB85UU7wkg.Pq5_NjlUI6d6Yvd7Zu13y6E9tsJ7glkIkZKuv_jp_2Qg.PNG/image.png",
   "source": "naver-lounge",
   "loungeId": "Gauntlet_AFKRPG",
-  "sourceUrl": "https://game.naver.com/lounge/Gauntlet_AFKRPG/board/detail/8542316",
-  "howTo": "게임 내 [우측 상단 메뉴 → 설정 → 쿠폰 등록] 메뉴에서 쿠폰 코드를 입력해 주세요. 쿠폰 코드는 대소문자를 구분하지 않습니다. 쿠폰 보상은 우편함으로 지급됩니다. 기존 쿠폰 사용 종료 안내 일부 기존 기념 쿠폰의 사용 기간이 종료될 예정입니다.",
-  "postCount": 27,
-  "updatedAt": "2026-12-24T06:32:54.335Z",
+  "sourceUrl": "https://game.naver.com/lounge/Gauntlet_AFKRPG/board/detail/8623363",
+  "howTo": "게임 내 [우측 상단 메뉴 → 설정 → 쿠폰 등록] 메뉴에서 쿠폰 코드를 입력해 주세요. 대소문자는 구분하지 않습니다. 보상은 우편함으로 지급됩니다.",
+  "postCount": 29,
+  "updatedAt": "2026-12-24T09:38:20.943Z",
   "codes": [
+    {
+      "code": "2026CHRISTMAS",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
     {
       "code": "SOFTLAUNCH",
       "reward": "",

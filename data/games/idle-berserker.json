@@ -2,14 +2,23 @@
   "slug": "idle-berserker",
   "titleEn": "Idle Berserker",
   "titleKo": "광전사 키우기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjAxMDJfMTA2/MDAxNzY3MzM5MjMzNzIw.z4EGjI0NmOfgQVnE1JneHO8BmuAjLn9--LOLYBATzp4g.lzGuv7j0T79zOMoOPP0YjJlj31x831M7XOGHVsJ9eb4g.PNG/image.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMzgg/MDAxNzk3OTExOTI3NDQy.QScWz0koemY24r-gEcbp_9d9E3jE-GV4Xjn3WYhU3Zkg.C-nZpOezOyld6OfGlzjmm97RDtufAdRBilnQ1kVyu2Ag.PNG/SE-4136fcbd-ba94-4ada-810e-98cb89857ad6.png",
   "source": "naver-lounge",
   "loungeId": "IDLE_Berserker",
-  "sourceUrl": "https://game.naver.com/lounge/IDLE_Berserker/board/detail/8599548",
-  "howTo": "] ※ 참고사항 쿠폰은 계정당 1회만 사용 가능합니다. 쿠폰별 사용 기간이 다르니 꼭 확인해 주세요.",
-  "postCount": 186,
-  "updatedAt": "2026-12-24T06:33:59.592Z",
+  "sourceUrl": "https://game.naver.com/lounge/IDLE_Berserker/board/detail/8623206",
+  "howTo": "인게임 크리스마스 이벤트에서도 장식을 달고 축제의 즐거움을 이어가 보세요! 이벤트 패키지와 배틀패스의 상세 혜택은 인게임에서 확인하실 수 있습니다. ※ 참고사항 이벤트 참여 여부와 관계없이 모든 전사님이 쿠폰을 사용하실 수 있습니다. 쿠폰은 계정당 1회만 사용 가능합니다.",
+  "postCount": 187,
+  "updatedAt": "2026-12-24T09:39:25.196Z",
   "codes": [
+    {
+      "code": "BERXMAS26",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
     {
       "code": "DECDEC8529",
       "reward": "",
