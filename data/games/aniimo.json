@@ -3,16 +3,18 @@
   "titleEn": "Aniimo",
   "titleKo": "애니모",
   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDhfMjQ1/MDAxNzk2Njk1MzUwNTQw.Tmt1pHv23ZX2FM4l6VnUARJyI-PwiBpkjD6S1IE0d6Ag.2df1koFGSRMmMLevy__985FGfx_qJ5YWSfdQzD-DO20g.JPEG/%E5%AE%98%E6%96%B9%E5%85%AC%E5%91%8A(%E6%AD%A3%E5%B8%B8%E5%85%AC%E5%91%8A%E7%94%A8)-1600x300.jpg",
-  "source": "naver-search",
+  "source": "naver-lounge",
+  "loungeId": "Aniimo",
+  "sourceUrl": "https://game.naver.com/lounge/Aniimo/board/detail/8559342",
   "howTo": "",
-  "updatedAt": "2026-12-24T21:58:49.696Z",
+  "postCount": 1,
+  "updatedAt": "2026-12-24T23:31:35.548Z",
   "codes": [
     {
       "code": "aniimoseason2",
       "reward": "",
       "expiry": "2027-01-22",
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/riwen/224512371975",
+      "postedAt": "2026-12-08",
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-25",
       "status": "active"
