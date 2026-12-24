@@ -2,14 +2,23 @@
   "slug": "kingdomssiege",
   "titleEn": "Kingdomssiege",
   "titleKo": "삼국지 공성판",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjFfNzAg/MDAxNzkyNTc0MDk0NTI0.yn1C4YY-DbKlwiWPZc1Dm0f1WjJRaBr1j9OXyXxmLfog.YzEl2eAFSCGRxCiBP3lwUmy8xn0mdlpYgdlLBWyL4kEg.JPEG/kingdomskr_lounge_preview_event_all.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTFfMTQ5/MDAxNzk2OTY1NDQ0Njc2.xItsI31vaRajUxD6b1XsT0tJFuN8kLm_YHIU5nZKXt0g.b1u6pm2ZwB3yBfjX4nR77aKMiPyOiOf99cKHpZjXczwg.JPEG/kingdomskr_lounge_preview_event_all.jpg",
   "source": "naver-lounge",
   "loungeId": "kingdomssiege",
-  "sourceUrl": "https://game.naver.com/lounge/kingdomssiege/board/detail/8385861",
-  "howTo": "📌 공용 쿠폰 코드 쿠폰 코드 halloween ※ 본 쿠폰은 2026년 11월 27일(금)까지만 사용할 수 있습니다.",
-  "postCount": 151,
-  "updatedAt": "2026-12-24T02:55:01.765Z",
+  "sourceUrl": "https://game.naver.com/lounge/kingdomssiege/board/detail/8621719",
+  "howTo": "📌 공용 쿠폰 코드 쿠폰 코드 thankyou ※ 본 쿠폰은 2027년 12월 31일(금)까지만 사용할 수 있습니다.",
+  "postCount": 152,
+  "updatedAt": "2026-12-24T06:34:06.229Z",
   "codes": [
+    {
+      "code": "thankyou",
+      "reward": "",
+      "expiry": "2027-12-31",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
     {
       "code": "present",
       "reward": "",

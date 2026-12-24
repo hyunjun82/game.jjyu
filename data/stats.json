@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T03:24:47.564Z",
+  "generatedAt": "2026-12-24T06:38:37.548Z",
   "today": "2026-12-24",
-  "todayNew": 18,
+  "todayNew": 66,
   "totals": {
     "games": 545,
-    "codes": 7929,
-    "active": 1211,
+    "codes": 7977,
+    "active": 1259,
     "expired": 6718,
-    "withExpiry": 4562
+    "withExpiry": 4590
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 18
+      "count": 66
     }
   ],
   "expiringSoon": [
@@ -243,6 +243,12 @@
       "days": 1
     },
     {
+      "slug": "top-heroes",
+      "code": "GB48B26AA6E",
+      "expiry": "2026-12-25",
+      "days": 1
+    },
+    {
       "slug": "afk-journey",
       "code": "LeaveItToHolmes",
       "expiry": "2026-12-26",
@@ -361,12 +367,6 @@
       "code": "MUMULOVE",
       "expiry": "2026-12-27",
       "days": 3
-    },
-    {
-      "slug": "potatozombie",
-      "code": "0X9YNKC8R639D3",
-      "expiry": "2026-12-27",
-      "days": 3
     }
   ],
   "topGames": [
@@ -386,14 +386,14 @@
       "total": 24
     },
     {
+      "slug": "apex-girls",
+      "active": 19,
+      "total": 81
+    },
+    {
       "slug": "aniimo",
       "active": 18,
       "total": 20
-    },
-    {
-      "slug": "apex-girls",
-      "active": 18,
-      "total": 80
     },
     {
       "slug": "changsulsa-kiugix",
@@ -426,6 +426,11 @@
       "total": 14
     },
     {
+      "slug": "busy-savior",
+      "active": 13,
+      "total": 48
+    },
+    {
       "slug": "byeolbyeol-hero",
       "active": 13,
       "total": 16
@@ -434,11 +439,6 @@
       "slug": "kingshot",
       "active": 13,
       "total": 28
-    },
-    {
-      "slug": "busy-savior",
-      "active": 12,
-      "total": 47
     },
     {
       "slug": "dungeon-hunter6-awakening",
@@ -456,6 +456,11 @@
       "total": 22
     },
     {
+      "slug": "dragon-traveler",
+      "active": 11,
+      "total": 111
+    },
+    {
       "slug": "gray-saga",
       "active": 11,
       "total": 14
@@ -464,11 +469,6 @@
       "slug": "inferno-nine",
       "active": 11,
       "total": 14
-    },
-    {
-      "slug": "maple-idle",
-      "active": 11,
-      "total": 26
     }
   ],
   "noImage": 164

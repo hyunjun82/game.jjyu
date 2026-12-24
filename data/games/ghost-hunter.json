@@ -5,11 +5,38 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNTA4MjBfMTA5/MDAxNzU1NjYzNzI3ODMz.ichpLe3bwT6Ky6RRk-RHuuboYktzAjlqiT5XLuFWxgIg.lp70tvlUXxwmdmNEexL5knqOHJRxGvaNQCX1hO0Y4Jcg.PNG/icon150.png",
   "source": "naver-lounge",
   "loungeId": "Ghost_Hunter",
-  "sourceUrl": "https://game.naver.com/lounge/Ghost_Hunter/board/detail/8594811",
+  "sourceUrl": "https://game.naver.com/lounge/Ghost_Hunter/board/detail/8621778",
   "howTo": "",
-  "postCount": 474,
-  "updatedAt": "2026-12-24T02:55:27.389Z",
+  "postCount": 475,
+  "updatedAt": "2026-12-24T06:34:30.308Z",
   "codes": [
+    {
+      "code": "1225hjk",
+      "reward": "",
+      "expiry": "2026-12-28",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "code": "1226hjk",
+      "reward": "",
+      "expiry": "2026-12-28",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "code": "1227hjk",
+      "reward": "",
+      "expiry": "2026-12-28",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
     {
       "code": "1219qwe",
       "reward": "",
@@ -551,24 +578,6 @@
       "status": "expired"
     },
     {
-      "code": "530tsz",
-      "reward": "",
-      "expiry": "2026-06-01",
-      "postedAt": "2026-05-30",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "531udf",
-      "reward": "",
-      "expiry": "2026-06-01",
-      "postedAt": "2026-05-30",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
       "code": "1114bfre",
       "reward": "",
       "expiry": "2025-11-17",
@@ -600,6 +609,24 @@
       "reward": "",
       "expiry": "2025-12-01",
       "postedAt": "2025-11-28",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-24",
+      "status": "expired"
+    },
+    {
+      "code": "530tsz",
+      "reward": "",
+      "expiry": "2026-06-01",
+      "postedAt": "2026-05-30",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-24",
+      "status": "expired"
+    },
+    {
+      "code": "531udf",
+      "reward": "",
+      "expiry": "2026-06-01",
+      "postedAt": "2026-05-30",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-24",
       "status": "expired"
