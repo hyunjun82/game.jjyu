@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T10:08:18.175Z",
+  "generatedAt": "2026-12-24T14:19:46.695Z",
   "today": "2026-12-24",
-  "todayNew": 85,
+  "todayNew": 138,
   "totals": {
-    "games": 546,
-    "codes": 7996,
-    "active": 1278,
-    "expired": 6718,
-    "withExpiry": 4600
+    "games": 548,
+    "codes": 8049,
+    "active": 1309,
+    "expired": 6740,
+    "withExpiry": 4620
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 85
+      "count": 138
     }
   ],
   "expiringSoon": [
@@ -201,6 +201,18 @@
       "days": 1
     },
     {
+      "slug": "maple-planet",
+      "code": "HAPPYCHRISTMASEVE",
+      "expiry": "2026-12-25",
+      "days": 1
+    },
+    {
+      "slug": "maple-planet",
+      "code": "PLANETWITHXMAS",
+      "expiry": "2026-12-25",
+      "days": 1
+    },
+    {
       "slug": "nostalgic-corner-store",
       "code": "GIFTFbuGJW",
       "expiry": "2026-12-25",
@@ -249,18 +261,6 @@
       "days": 1
     },
     {
-      "slug": "afk-journey",
-      "code": "LeaveItToHolmes",
-      "expiry": "2026-12-26",
-      "days": 2
-    },
-    {
-      "slug": "afk-journey",
-      "code": "BadenWithThane",
-      "expiry": "2026-12-26",
-      "days": 2
-    },
-    {
       "slug": "demon-sorceress",
       "code": "20261126UPDATE",
       "expiry": "2026-12-26",
@@ -285,6 +285,12 @@
       "days": 2
     },
     {
+      "slug": "raising-souls",
+      "code": "SOUL-GOLD",
+      "expiry": "2026-12-26",
+      "days": 2
+    },
+    {
       "slug": "rise-of-kingdoms",
       "code": "ROKTALENTS",
       "expiry": "2026-12-26",
@@ -299,6 +305,12 @@
     {
       "slug": "rise-of-kingdoms",
       "code": "ROKTHX2026",
+      "expiry": "2026-12-26",
+      "days": 2
+    },
+    {
+      "slug": "slime-legion",
+      "code": "SLIMEXMAS26",
       "expiry": "2026-12-26",
       "days": 2
     },
@@ -327,6 +339,12 @@
       "days": 3
     },
     {
+      "slug": "gear-paw-defenders",
+      "code": "PAWNOEL26",
+      "expiry": "2026-12-27",
+      "days": 3
+    },
+    {
       "slug": "ghostvengers",
       "code": "G8FQ1SQL",
       "expiry": "2026-12-27",
@@ -349,24 +367,6 @@
       "code": "icejourney",
       "expiry": "2026-12-27",
       "days": 3
-    },
-    {
-      "slug": "nyangachi",
-      "code": "SNOWNYANG",
-      "expiry": "2026-12-27",
-      "days": 3
-    },
-    {
-      "slug": "palmon-survival",
-      "code": "2026THANKSGIVING",
-      "expiry": "2026-12-27",
-      "days": 3
-    },
-    {
-      "slug": "peachland",
-      "code": "MUMULOVE",
-      "expiry": "2026-12-27",
-      "days": 3
     }
   ],
   "topGames": [
@@ -376,8 +376,13 @@
       "total": 47
     },
     {
+      "slug": "cheonma",
+      "active": 29,
+      "total": 30
+    },
+    {
       "slug": "genshin-impact",
-      "active": 28,
+      "active": 27,
       "total": 70
     },
     {
@@ -451,9 +456,9 @@
       "total": 13
     },
     {
-      "slug": "afk-journey",
+      "slug": "aiheobeu",
       "active": 11,
-      "total": 22
+      "total": 21
     },
     {
       "slug": "dragon-traveler",
@@ -464,12 +469,7 @@
       "slug": "gray-saga",
       "active": 11,
       "total": 14
-    },
-    {
-      "slug": "inferno-nine",
-      "active": 11,
-      "total": 14
     }
   ],
-  "noImage": 164
+  "noImage": 166
 }

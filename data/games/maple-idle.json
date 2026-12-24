@@ -5,36 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T13:51:36.137Z",
+  "updatedAt": "2026-12-24T13:57:56.165Z",
   "codes": [
-    {
-      "code": "GIFT300",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
-      "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-23",
-      "status": "active"
-    },
-    {
-      "code": "NO1MAPLEIDLE",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-23",
-      "status": "active"
-    },
     {
       "code": "1STANN1V",
       "reward": "",
       "expiry": "2027-02-04",
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224526950853",
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/qorgusdo3339/224529029226",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -44,7 +24,7 @@
       "postedAt": "2026-12-22",
       "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -54,7 +34,7 @@
       "postedAt": "2026-12-22",
       "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -64,7 +44,7 @@
       "postedAt": "2026-12-22",
       "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -74,7 +54,7 @@
       "postedAt": "2026-12-22",
       "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -84,17 +64,7 @@
       "postedAt": "2026-12-22",
       "sourceUrl": "https://blog.naver.com/gametube123/224526313876",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-23",
-      "status": "active"
-    },
-    {
-      "code": "MAPLEFESTA",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
-      "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -118,6 +88,16 @@
       "status": "active"
     },
     {
+      "code": "GIFT300",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-23",
+      "status": "expired"
+    },
+    {
       "code": "ULBBS93Q1I7R",
       "reward": "",
       "expiry": "2026-12-21",
@@ -135,6 +115,16 @@
       "sourceUrl": "https://blog.naver.com/jonghapedia/224521236922",
       "firstSeen": "2026-12-18",
       "lastSeen": "2026-12-19",
+      "status": "expired"
+    },
+    {
+      "code": "NO1MAPLEIDLE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-12-23",
       "status": "expired"
     },
     {
@@ -215,6 +205,16 @@
       "sourceUrl": "https://blog.naver.com/os321so/224485461183",
       "firstSeen": "2026-11-10",
       "lastSeen": "2026-11-21",
+      "status": "expired"
+    },
+    {
+      "code": "MAPLEFESTA",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "sourceUrl": "https://blog.naver.com/vspark365/224528144062",
+      "firstSeen": "2026-10-30",
+      "lastSeen": "2026-12-23",
       "status": "expired"
     },
     {

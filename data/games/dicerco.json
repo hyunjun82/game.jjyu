@@ -2,14 +2,23 @@
   "slug": "dicerco",
   "titleEn": "Dicerco",
   "titleKo": "딸깍 다이스",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDdfMjY4/MDAxNzk2NjI2Mjk5NTg1.8FL_ZfdrDBD4t2poMlmc6JktIgnVVUeYQRep_SfF5RQg.VIql3iR5fwx2aUzjJGcP2hpzTiwcg4OB3FmE6RfiS4Ag.PNG/event.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMjg1/MDAxNzk4MDk1OTkzNjIz.qwTKcOIzm7FtGmZ_TGnI1N-0YeB_KzaLkDBrfd4KOZog.h68F13bsIgl12JUxKBvSM7NgVDG5xMkwJErqATWkE6cg.PNG/event.png",
   "source": "naver-lounge",
   "loungeId": "dicerco",
-  "sourceUrl": "https://game.naver.com/lounge/dicerco/board/detail/8557468",
+  "sourceUrl": "https://game.naver.com/lounge/dicerco/board/detail/8623949",
   "howTo": "아래 링크를 통해 교환 페이지에 접속한 후, 기프트코드( majorsnow26 )를 입력하시면 보상을 수령하실 수 있습니다! 🌐 공식 교환 페이지: 🔔 【주의사항】",
-  "postCount": 12,
-  "updatedAt": "2026-12-24T09:41:00.180Z",
+  "postCount": 13,
+  "updatedAt": "2026-12-24T14:16:47.397Z",
   "codes": [
+    {
+      "code": "christmas26",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
     {
       "code": "majorsnow26",
       "reward": "",

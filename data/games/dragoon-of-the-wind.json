@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T13:53:30.300Z",
+  "updatedAt": "2026-12-24T13:59:34.433Z",
   "codes": [
     {
       "code": "SUMMEROFDRG",
@@ -14,8 +14,8 @@
       "postedAt": "2026-12-09",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224509442579",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23",
-      "status": "active"
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     },
     {
       "code": "DRG2026HC",
@@ -24,8 +24,8 @@
       "postedAt": "2026-12-09",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224509442579",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23",
-      "status": "active"
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     },
     {
       "code": "CHILD2026",
@@ -34,8 +34,8 @@
       "postedAt": "2026-12-09",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224509442579",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23",
-      "status": "active"
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     },
     {
       "code": "FAMILY2026",
@@ -44,8 +44,8 @@
       "postedAt": "2026-12-09",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224509442579",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23",
-      "status": "active"
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     },
     {
       "code": "WINDDRG26",
@@ -54,8 +54,8 @@
       "postedAt": "2026-12-09",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224509442579",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23",
-      "status": "active"
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     },
     {
       "code": "2026WDRG",
@@ -64,8 +64,8 @@
       "postedAt": "2026-12-09",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224509442579",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-23",
-      "status": "active"
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     },
     {
       "code": "HappyXmas",
@@ -75,7 +75,7 @@
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224509442579",
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-23",
-      "status": "active"
+      "status": "expired"
     }
   ]
 }

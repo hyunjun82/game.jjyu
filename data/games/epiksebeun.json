@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T14:03:28.782Z",
+  "updatedAt": "2026-12-24T14:09:26.277Z",
   "codes": [
     {
       "code": "STEAM",
@@ -14,17 +14,17 @@
       "postedAt": "2026-12-11",
       "sourceUrl": "https://blog.naver.com/rlaals1510/224512367383",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
       "code": "E7_12PSYKE10",
       "reward": "",
       "expiry": "2027-02-11",
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/jonges_/224520429497",
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/jonges_/224529581208",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-02",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224500249825",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "expired"
     }
   ]

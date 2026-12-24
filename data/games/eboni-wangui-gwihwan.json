@@ -5,18 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T14:06:12.440Z",
+  "updatedAt": "2026-12-24T14:12:14.801Z",
   "codes": [
-    {
-      "code": "XMASGIFT26",
-      "reward": "",
-      "expiry": "2026-12-23",
-      "postedAt": "2026-12-19",
-      "sourceUrl": "https://blog.naver.com/jonges_/224522898839",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-23",
-      "status": "expired"
-    },
     {
       "code": "CHRISTMAS2026",
       "reward": "",
@@ -26,6 +16,16 @@
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-23",
       "status": "active"
+    },
+    {
+      "code": "XMASGIFT26",
+      "reward": "",
+      "expiry": "2026-12-23",
+      "postedAt": "2026-12-19",
+      "sourceUrl": "https://blog.naver.com/jonges_/224522898839",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-24",
+      "status": "expired"
     }
   ]
 }

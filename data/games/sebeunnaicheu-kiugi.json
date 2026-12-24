@@ -5,36 +5,36 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-22T00:35:49.635Z",
+  "updatedAt": "2026-12-24T14:03:47.844Z",
   "codes": [
     {
       "code": "SKI3RDYEARS1",
       "reward": "",
       "expiry": "2027-09-17",
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/7538518/224487237620",
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/jonges_/224529580079",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-22",
-      "status": "active"
-    },
-    {
-      "code": "SKI3RDYEARS2",
-      "reward": "",
-      "expiry": "2027-09-22",
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/7538518/224487237620",
-      "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
       "code": "SKI3RDYEARS3",
       "reward": "",
       "expiry": "2027-09-27",
-      "postedAt": "2026-11-22",
-      "sourceUrl": "https://blog.naver.com/7538518/224487237620",
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/jonges_/224529580079",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
+    {
+      "code": "SKI3RDYEARS2",
+      "reward": "",
+      "expiry": "2027-09-22",
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/jonges_/224529580079",
+      "firstSeen": "2026-10-29",
+      "lastSeen": "2026-12-24",
       "status": "active"
     }
   ]

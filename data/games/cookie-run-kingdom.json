@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-23T13:52:12.493Z",
+  "updatedAt": "2026-12-24T13:58:23.702Z",
   "codes": [
     {
       "code": "CRLOYLOYKRATHONG",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/audogns/224527508445",
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224529588045",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -44,27 +44,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
       "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-23",
-      "status": "active"
-    },
-    {
-      "code": "BACK2BASICS2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224519384014",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-23",
-      "status": "active"
-    },
-    {
-      "code": "CRKKPDHCOLLABNOW",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/seungchuny2/224519384014",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -74,7 +54,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-23",
+      "lastSeen": "2026-12-24",
       "status": "active"
     },
     {
@@ -85,6 +65,26 @@
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-11-15",
       "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "BACK2BASICS2026",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224519384014",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-23",
+      "status": "expired"
+    },
+    {
+      "code": "CRKKPDHCOLLABNOW",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/seungchuny2/224519384014",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-23",
       "status": "expired"
     },
     {
