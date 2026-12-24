@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-23T23:45:12.155Z",
+  "generatedAt": "2026-12-24T03:24:47.564Z",
   "today": "2026-12-24",
-  "todayNew": 5,
+  "todayNew": 18,
   "totals": {
-    "games": 544,
-    "codes": 7916,
-    "active": 1198,
+    "games": 545,
+    "codes": 7929,
+    "active": 1211,
     "expired": 6718,
-    "withExpiry": 4556
+    "withExpiry": 4562
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-24",
-      "count": 5
+      "count": 18
     }
   ],
   "expiringSoon": [
@@ -461,14 +461,14 @@
       "total": 14
     },
     {
+      "slug": "inferno-nine",
+      "active": 11,
+      "total": 14
+    },
+    {
       "slug": "maple-idle",
       "active": 11,
       "total": 26
-    },
-    {
-      "slug": "sabuk-ice-kingdom",
-      "active": 11,
-      "total": 18
     }
   ],
   "noImage": 164

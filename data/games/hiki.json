@@ -2,14 +2,23 @@
   "slug": "hiki",
   "titleEn": "Hiki",
   "titleKo": "히어로즈 키우기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfNzAg/MDAxNzk2Mzc3NjY2NDE0.Oq6qaG_MnDG7N--KjA0QubtINN8KCWRwXWZnug7qSwcg.afo1P7Y78oJVHVtk6OKxQkQ5AEVctUg-F2ttIIC0Pxsg.PNG/12-24_%ED%94%BC%EB%A6%AC%EC%95%84.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMThfNjUg/MDAxNzk3NTgxMjk5Njk5.ge3EHrpPc_HF7VD5LcKiWRog0bcxfRX8CEDhPRJ3F_gg.HgiNCsWOc4rxkAG6tcKzVfIadjuE8mqxn6bZY3ej4MUg.PNG/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4_%EC%84%A0%EB%AC%BC_%EC%BF%A0%ED%8F%B0_%EC%9D%B4%EB%B2%A4%ED%8A%B8.png",
   "source": "naver-lounge",
   "loungeId": "hiki",
-  "sourceUrl": "https://game.naver.com/lounge/hiki/board/detail/8619988",
+  "sourceUrl": "https://game.naver.com/lounge/hiki/board/detail/8621171",
   "howTo": "메인 화면 좌측 상단의 [프로필] - [교환코드]에서 보유하신 쿠폰 코드를 입력 하실 수 있습니다.",
   "postCount": null,
-  "updatedAt": "2026-12-23T23:44:08.780Z",
+  "updatedAt": "2026-12-24T02:58:37.025Z",
   "codes": [
+    {
+      "code": "MERRY2026",
+      "reward": "",
+      "expiry": "2026-12-29",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-24",
+      "status": "active"
+    },
     {
       "code": "PR261224",
       "reward": "",

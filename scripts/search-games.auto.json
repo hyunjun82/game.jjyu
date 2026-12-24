@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-23T22:24:58.881Z",
+  "generatedAt": "2026-12-24T02:53:03.409Z",
   "games": [
     {
       "slug": "cheonma",
@@ -45,124 +45,22 @@
       "titleEn": "Three Kingdoms Senkiban"
     },
     {
+      "slug": "stone-three-kingdoms",
+      "loungeId": "StoneThreeKingdoms",
+      "titleKo": "석기삼국: 타임리프 삼국지",
+      "titleEn": "Stone Three Kingdoms"
+    },
+    {
       "slug": "oops-tomb-raid",
       "loungeId": "Oops_Tomb_Raid",
       "titleKo": "어쩌다 도굴",
       "titleEn": "Oops Tomb Raid"
     },
     {
-      "slug": "7tharcher",
-      "loungeId": "7tharcher",
-      "titleKo": "7번째 신의 궁수 키우기",
-      "titleEn": "7tharcher"
-    },
-    {
-      "slug": "abyss-infinite-realm",
-      "loungeId": "Abyss_Infinite_Realm",
-      "titleKo": "어비스: 무한계",
-      "titleEn": "Abyss Infinite Realm"
-    },
-    {
-      "slug": "abyssdestiny",
-      "loungeId": "abyssdestiny",
-      "titleKo": "어비스: 데스티니",
-      "titleEn": "Abyssdestiny"
-    },
-    {
-      "slug": "acadia-m",
-      "loungeId": "AcadiaM",
-      "titleKo": "아카디아M",
-      "titleEn": "Acadia M"
-    },
-    {
-      "slug": "aether-gazer",
-      "loungeId": "AetherGazer",
-      "titleKo": "에테르 게이저",
-      "titleEn": "Aether Gazer"
-    },
-    {
-      "slug": "afk-mercenary",
-      "loungeId": "AFK_Mercenary",
-      "titleKo": "우리 단장 뭐함?!",
-      "titleEn": "Afk Mercenary"
-    },
-    {
-      "slug": "alterego",
-      "loungeId": "Alterego",
-      "titleKo": "분신 캐 키우기",
-      "titleEn": "Alterego"
-    },
-    {
-      "slug": "loadto-ninza",
-      "loungeId": "loadtoNINZA",
-      "titleKo": "로드 투 닌자-K닌자의 귀환",
-      "titleEn": "Loadto Ninza"
-    },
-    {
-      "slug": "amber-guard",
-      "loungeId": "AmberGuard",
-      "titleKo": "앰버가드",
-      "titleEn": "Amber Guard"
-    },
-    {
-      "slug": "ananta",
-      "loungeId": "Ananta",
-      "titleKo": "무한대ANANTA",
-      "titleEn": "Ananta"
-    },
-    {
-      "slug": "angel-knights",
-      "loungeId": "Angel_Knights",
-      "titleKo": "엔젤나이츠",
-      "titleEn": "Angel Knights"
-    },
-    {
-      "slug": "animal-quest",
-      "loungeId": "Animal_Quest",
-      "titleKo": "애니멀 퀘스트",
-      "titleEn": "Animal Quest"
-    },
-    {
-      "slug": "aof",
-      "loungeId": "aof",
-      "titleKo": "에테르 오브 판타지",
-      "titleEn": "Aof"
-    },
-    {
-      "slug": "arisen-ants",
-      "loungeId": "Arisen_Ants",
-      "titleKo": "어리즌 앤츠 - 1%로 앤츠왕국 건설",
-      "titleEn": "Arisen Ants"
-    },
-    {
-      "slug": "armored-girls",
-      "loungeId": "Armored_Girls",
-      "titleKo": "삼국무장소녀",
-      "titleEn": "Armored Girls"
-    },
-    {
-      "slug": "asap-arena",
-      "loungeId": "ASAP_ARENA",
-      "titleKo": "ASAP 아레나",
-      "titleEn": "Asap Arena"
-    },
-    {
-      "slug": "ash-n-veil",
-      "loungeId": "AshNVeil",
-      "titleKo": "애쉬앤베일",
-      "titleEn": "Ash N Veil"
-    },
-    {
-      "slug": "assetonline",
-      "loungeId": "assetonline",
-      "titleKo": "에셋온라인",
-      "titleEn": "Assetonline"
-    },
-    {
-      "slug": "blade-m",
-      "loungeId": "BladeM",
-      "titleKo": "블레이드M",
-      "titleEn": "Blade M"
+      "slug": "bum-the-age-of-romance",
+      "loungeId": "BUM_The_age_of_Romance",
+      "titleKo": "범:낭만의 시대",
+      "titleEn": "Bum The Age Of Romance"
     },
     {
       "slug": "dokkaebi-girl",
@@ -189,6 +87,12 @@
       "titleEn": "Dragoon Of The Wind"
     },
     {
+      "slug": "dungeonand-breaker",
+      "loungeId": "DungeonandBreaker",
+      "titleKo": "던전앤브레이커",
+      "titleEn": "Dungeonand Breaker"
+    },
+    {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
@@ -211,6 +115,78 @@
       "loungeId": "kungfuchaos",
       "titleKo": "문파존망겜",
       "titleEn": "Kungfuchaos"
+    },
+    {
+      "slug": "magical-ink",
+      "loungeId": "Magical_Ink",
+      "titleKo": "마법의 잉크",
+      "titleEn": "Magical Ink"
+    },
+    {
+      "slug": "marvel-rivals",
+      "loungeId": "Marvel_Rivals",
+      "titleKo": "마블 라이벌즈",
+      "titleEn": "Marvel Rivals"
+    },
+    {
+      "slug": "metempsychosis",
+      "loungeId": "metempsychosis",
+      "titleKo": "메템사이코시스",
+      "titleEn": "Metempsychosis"
+    },
+    {
+      "slug": "mir2-bounty",
+      "loungeId": "Mir2_Bounty",
+      "titleKo": "묵청대도: 바운티",
+      "titleEn": "Mir2 Bounty"
+    },
+    {
+      "slug": "mnlkr",
+      "loungeId": "mnlkr",
+      "titleKo": "머지데이 나잇 라이브",
+      "titleEn": "Mnlkr"
+    },
+    {
+      "slug": "moeverse-live",
+      "loungeId": "MOEVERSE_LIVE",
+      "titleKo": "모에버스:라이브",
+      "titleEn": "Moeverse Live"
+    },
+    {
+      "slug": "monstage",
+      "loungeId": "Monstage",
+      "titleKo": "몬스테이지",
+      "titleEn": "Monstage"
+    },
+    {
+      "slug": "monster-never-cry",
+      "loungeId": "Monster_Never_Cry",
+      "titleKo": "마왕만만세",
+      "titleEn": "Monster Never Cry"
+    },
+    {
+      "slug": "fellow-moon",
+      "loungeId": "FellowMoon",
+      "titleKo": "신월동행",
+      "titleEn": "Fellow Moon"
+    },
+    {
+      "slug": "moris-nightmare-hide-and-seek-multi",
+      "loungeId": "Moris_Nightmare_Hide_and_seek_Multi",
+      "titleKo": "공포의 술래잡기",
+      "titleEn": "Moris Nightmare Hide And Seek Multi"
+    },
+    {
+      "slug": "mushroom-hero",
+      "loungeId": "mushroom_hero",
+      "titleKo": "버섯 키우기: 머쉬룸 히어로",
+      "titleEn": "Mushroom Hero"
+    },
+    {
+      "slug": "my-little-paradise",
+      "loungeId": "MY_LITTLE_PARADISE",
+      "titleKo": "마이 리틀 파라다이스",
+      "titleEn": "My Little Paradise"
     },
     {
       "slug": "play-together",
@@ -261,34 +237,16 @@
       "titleEn": "Star Of The Overlord"
     },
     {
-      "slug": "stone-three-kingdoms",
-      "loungeId": "StoneThreeKingdoms",
-      "titleKo": "석기삼국: 타임리프 삼국지",
-      "titleEn": "Stone Three Kingdoms"
-    },
-    {
-      "slug": "survivor-warriors",
-      "loungeId": "Survivor_Warriors",
-      "titleKo": "서바이버 워리어즈",
-      "titleEn": "Survivor Warriors"
-    },
-    {
-      "slug": "swordgirl-hero",
-      "loungeId": "swordgirl_hero",
-      "titleKo": "칼잽이소녀",
-      "titleEn": "Swordgirl Hero"
-    },
-    {
       "slug": "wtbk",
       "loungeId": "wtbk",
       "titleKo": "왓더뼈킹",
       "titleEn": "wtbk"
     },
     {
-      "slug": "big-guy-idle-rpg",
-      "loungeId": "Big_Guy_Idle_RPG",
-      "titleKo": "빅가이 키우기",
-      "titleEn": "Big Guy Idle Rpg"
+      "slug": "myria-sands",
+      "loungeId": "MyriaSands",
+      "titleKo": "미리아샌즈",
+      "titleEn": "Myria Sands"
     },
     {
       "slug": "tree-world",
@@ -307,6 +265,12 @@
       "loungeId": "Ice_Run",
       "titleKo": "다함께 돔황챠",
       "titleEn": "Ice_Run"
+    },
+    {
+      "slug": "king-challenge",
+      "loungeId": "KingChallenge",
+      "titleKo": "킹챌린지",
+      "titleEn": "King Challenge"
     }
   ]
 }
