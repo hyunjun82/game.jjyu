@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T17:26:06.788Z",
+  "generatedAt": "2026-12-24T22:15:55.186Z",
   "today": "2026-12-25",
   "todayNew": 14,
   "totals": {
     "games": 549,
     "codes": 8063,
-    "active": 1287,
-    "expired": 6776,
+    "active": 1289,
+    "expired": 6774,
     "withExpiry": 4628
   },
   "newByDate": [
@@ -195,6 +195,18 @@
       "days": 0
     },
     {
+      "slug": "afk-journey",
+      "code": "BadenWithThane",
+      "expiry": "2026-12-26",
+      "days": 1
+    },
+    {
+      "slug": "afk-journey",
+      "code": "LeaveItToHolmes",
+      "expiry": "2026-12-26",
+      "days": 1
+    },
+    {
       "slug": "demon-sorceress",
       "code": "20261126UPDATE",
       "expiry": "2026-12-26",
@@ -355,18 +367,6 @@
       "code": "RQPFXHD",
       "expiry": "2026-12-28",
       "days": 3
-    },
-    {
-      "slug": "eboni-wangui-gwihwan",
-      "code": "CHRISTMAS2026",
-      "expiry": "2026-12-28",
-      "days": 3
-    },
-    {
-      "slug": "ehrpis",
-      "code": "26XMAS1225",
-      "expiry": "2026-12-28",
-      "days": 3
     }
   ],
   "topGames": [
@@ -451,6 +451,11 @@
       "total": 13
     },
     {
+      "slug": "afk-journey",
+      "active": 11,
+      "total": 22
+    },
+    {
       "slug": "aiheobeu",
       "active": 11,
       "total": 21
@@ -464,11 +469,6 @@
       "slug": "inferno-nine",
       "active": 11,
       "total": 14
-    },
-    {
-      "slug": "sabuk-ice-kingdom",
-      "active": 11,
-      "total": 18
     }
   ],
   "noImage": 165
