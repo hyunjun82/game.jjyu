@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-25T06:13:53.752Z",
+  "updatedAt": "2026-12-25T14:02:57.275Z",
   "codes": [
     {
       "code": "VENUS199PLUS1",
@@ -42,20 +42,10 @@
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/gamerworld/224512431489",
+      "sourceUrl": "https://blog.naver.com/game-changgo/224512155573",
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-25",
       "status": "active"
-    },
-    {
-      "code": "TH261205WFDED",
-      "reward": "",
-      "expiry": "2026-12-18",
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/skdud9360/224512666286",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-25",
-      "status": "expired"
     },
     {
       "code": "MOAYONG",
@@ -64,7 +54,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "expired"
     },
     {
@@ -74,7 +64,17 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "expired"
+    },
+    {
+      "code": "TH261205WFDED",
+      "reward": "",
+      "expiry": "2026-12-18",
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-25",
       "status": "expired"
     }
   ]

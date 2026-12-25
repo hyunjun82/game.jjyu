@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T09:52:54.426Z",
+  "generatedAt": "2026-12-25T14:14:42.842Z",
   "today": "2026-12-25",
-  "todayNew": 100,
+  "todayNew": 111,
   "totals": {
     "games": 552,
-    "codes": 8149,
-    "active": 1375,
-    "expired": 6774,
-    "withExpiry": 4679
+    "codes": 8160,
+    "active": 1397,
+    "expired": 6763,
+    "withExpiry": 4687
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 100
+      "count": 111
     }
   ],
   "expiringSoon": [
@@ -381,6 +381,11 @@
       "total": 70
     },
     {
+      "slug": "cheonma",
+      "active": 25,
+      "total": 32
+    },
+    {
       "slug": "apex-girls",
       "active": 21,
       "total": 83
@@ -401,6 +406,11 @@
       "total": 38
     },
     {
+      "slug": "idle-berserker",
+      "active": 17,
+      "total": 67
+    },
+    {
       "slug": "raas",
       "active": 17,
       "total": 22
@@ -414,11 +424,6 @@
       "slug": "wwm",
       "active": 17,
       "total": 17
-    },
-    {
-      "slug": "idle-berserker",
-      "active": 16,
-      "total": 66
     },
     {
       "slug": "whoa-adventurers",
@@ -449,11 +454,6 @@
       "slug": "three-kingdoms-go",
       "active": 13,
       "total": 14
-    },
-    {
-      "slug": "cheonma",
-      "active": 12,
-      "total": 32
     },
     {
       "slug": "eternal-evolution",

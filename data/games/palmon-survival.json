@@ -2,14 +2,23 @@
   "slug": "palmon-survival",
   "titleEn": "Palmon Survival",
   "titleKo": "팰몬: 서바이벌",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMjZfMjQ2/MDAxNzk1NjY0MzM3MDA0.BgPald3Tz4PIKmGfr8jLFTksnmhXvGtFXpg138EzZecg.0PPEgZH2cX40mBV2s69BbJ6DtEGgbgfdkwq6TnALL3Eg.PNG/a6ec227255f5e5d8ce55afe1dc1ac90eced2d07d4e392e59a52efd0717f06bc6.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMTE2/MDAxNzk4MTgzODE4OTg3.aQxlb8NMVKZkIoy5LN6mu9qbmbXdPNg20pWvdSJXR2cg.YPuBj7waC8rlp7rAUr0D1Ki11iY-UeV_00tgFNEis90g.PNG/PTSLG%E3%80%90%E6%AC%A7%E7%BE%8E%E3%80%91_%E5%9C%A3%E8%AF%9E%E8%8A%82%E7%A4%BC%E5%8C%85%E7%A0%81_1223%EF%BC%88%E9%9F%A9%E8%AF%AD%EF%BC%89.png",
   "source": "naver-lounge",
   "loungeId": "PalmonSurvival",
-  "sourceUrl": "https://game.naver.com/lounge/PalmonSurvival/board/detail/8512353",
-  "howTo": "아바타 → 설정 → 선물 코드 → 【2026THANKSGIVING】 입력 맛있는 음식과 소중한 사람들, 그리고 즐거운 모험이 함께하는 따뜻한 추수감사절 보내세요!",
-  "postCount": 68,
-  "updatedAt": "2026-12-25T09:23:35.099Z",
+  "sourceUrl": "https://game.naver.com/lounge/PalmonSurvival/board/detail/8627198",
+  "howTo": "아바타 → 설정 → 선물 코드 → 【2026MERRYCHRISTMAS】 입력 따뜻하고 포근한 순간과 호기심 가득한 팰몬이 함께하는 크리스마스 보내세요! ✨",
+  "postCount": 69,
+  "updatedAt": "2026-12-25T14:10:07.392Z",
   "codes": [
+    {
+      "code": "2026MERRYCHRISTMAS",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
     {
       "code": "2026THANKSGIVING",
       "reward": "",

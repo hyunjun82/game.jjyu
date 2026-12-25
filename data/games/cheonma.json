@@ -2,14 +2,23 @@
   "slug": "cheonma",
   "titleEn": "Cheonma",
   "titleKo": "천마: 복수자들",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMjc1/MDAxNzk4MTc0MjE5MzMz.aUh9Hee94JMnpWiq0QK7AmO6Z5PLrCklTIdXOy1Cli0g.3ZIwiVQUpVqPf0CHaI1escuW4xbJ6tBZSMUFj7Z8g6Ig.PNG/f9b28724c86a1402cc5fba5338844c744f293b62cf0631069bd4b01710ca3d48.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjExMDRfMTA3/MDAxNzkzNzYwMTQwMzY1.djC8J81Mj7G9mLvN3--F1IuddXb-jkl4TZEI9cpUCL8g.tqkbms8lCNlFwCPNRwIi9hnE5jaHJsvdn_GgWIj5jaEg.PNG/icon.png",
   "source": "naver-lounge",
   "loungeId": "CHEONMA",
-  "sourceUrl": "https://game.naver.com/lounge/CHEONMA/board/detail/8626704",
-  "howTo": "메인 화면 우측 상단 [보너스] → [패키지 코드 교환]에서 쿠폰 번호를 입력하고",
-  "postCount": 3192,
-  "updatedAt": "2026-12-25T09:27:04.644Z",
+  "sourceUrl": "https://game.naver.com/lounge/CHEONMA/board/detail/8625857",
+  "howTo": "🎁 쿠폰 코드 모음 CHEONMA CHEONMA2027 CHEONMA2027GO NEXTGENMMO",
+  "postCount": 3190,
+  "updatedAt": "2026-12-25T14:13:36.614Z",
   "codes": [
+    {
+      "code": "WOLBRU",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
     {
       "code": "NPFNVK",
       "reward": "",
@@ -20,11 +29,119 @@
       "status": "active"
     },
     {
-      "code": "WOLBRU",
+      "code": "CHEONMA",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-25",
-      "firstSeen": "2026-12-25",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "CHEONMA2027GO",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "MMO777",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "MMO888",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "CHEONMA666",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "CHEONMA888",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "Seollal2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "murim2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "PLAYCM2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "PVPGAME2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "CHEONMAPK100",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "SEASONRUSH27",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "NORULESCM",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-25",
       "status": "active"
     },
@@ -62,19 +179,8 @@
       "reward": "",
       "expiry": "2027-12-31",
       "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-24",
-      "status": "active"
-    },
-    {
-      "code": "CHEONMA777",
-      "reward": "",
-      "expiry": "2027-12-31",
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -82,9 +188,8 @@
       "reward": "",
       "expiry": "2027-12-31",
       "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -92,9 +197,17 @@
       "reward": "",
       "expiry": "2027-12-31",
       "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-24",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "CHEONMA777",
+      "reward": "",
+      "expiry": "2027-12-31",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-25",
       "status": "active"
     },
     {
@@ -126,136 +239,6 @@
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-24",
       "status": "active"
-    },
-    {
-      "code": "CHEONMA",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "MMO777",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "Seollal2027",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "MMO888",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "murim2027",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "CHEONMA666",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "PLAYCM2027",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "CHEONMA2027GO",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "CHEONMA888",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "PVPGAME2027",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "NORULESCM",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "SEASONRUSH27",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
-    },
-    {
-      "code": "CHEONMAPK100",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/juble93/224529735762",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-24",
-      "status": "expired"
     },
     {
       "code": "SJS777",
