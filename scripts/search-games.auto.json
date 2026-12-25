@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-24T21:50:04.671Z",
+  "generatedAt": "2026-12-25T02:05:51.948Z",
   "games": [
     {
       "slug": "silver-palace",
@@ -39,16 +39,10 @@
       "titleEn": "Tales Runner Rpg"
     },
     {
-      "slug": "game-of-money",
-      "loungeId": "Game_Of_Money",
-      "titleKo": "대표님을 부탁해",
-      "titleEn": "Game Of Money"
-    },
-    {
-      "slug": "dungeon-dungeon",
-      "loungeId": "DungeonDungeon",
-      "titleKo": "던전던전",
-      "titleEn": "Dungeon Dungeon"
+      "slug": "dragonblade-grow",
+      "loungeId": "Dragonblade_Grow",
+      "titleKo": "용칼이 키우기",
+      "titleEn": "Dragonblade Grow"
     },
     {
       "slug": "oops-tomb-raid",
@@ -57,58 +51,28 @@
       "titleEn": "Oops Tomb Raid"
     },
     {
-      "slug": "break3-k",
-      "loungeId": "Break3K",
-      "titleKo": "돌파 삼국지",
-      "titleEn": "Break3 K"
+      "slug": "anotherthreekingdoms",
+      "loungeId": "anotherthreekingdoms",
+      "titleKo": "이세계 삼국지",
+      "titleEn": "Anotherthreekingdoms"
     },
     {
-      "slug": "catoutdoor",
-      "loungeId": "catoutdoor",
-      "titleKo": "숲속 고양이마을",
-      "titleEn": "Catoutdoor"
+      "slug": "bang-bang",
+      "loungeId": "BangBang",
+      "titleKo": "빵야빵야",
+      "titleEn": "Bang Bang"
     },
     {
-      "slug": "clash-summoners",
-      "loungeId": "Clash_Summoners",
-      "titleKo": "클래시 서머너즈",
-      "titleEn": "Clash Summoners"
-    },
-    {
-      "slug": "disgaea-rpg",
-      "loungeId": "DISGAEA_RPG",
-      "titleKo": "마계전기 DISGAEA RPG",
-      "titleEn": "Disgaea Rpg"
-    },
-    {
-      "slug": "disney-realm-breakers",
-      "loungeId": "Disney_Realm_Breakers",
-      "titleKo": "디즈니 렐름 브레이커스",
-      "titleEn": "Disney Realm Breakers"
+      "slug": "cabal-red",
+      "loungeId": "CABAL_RED",
+      "titleKo": "카발RED",
+      "titleEn": "Cabal Red"
     },
     {
       "slug": "dokkaebi-girl",
       "loungeId": "Dokkaebi_Girl",
       "titleKo": "도깨비 소녀와 함께",
       "titleEn": "Dokkaebi Girl"
-    },
-    {
-      "slug": "dothero",
-      "loungeId": "dothero",
-      "titleKo": "도트 공주들 구하기",
-      "titleEn": "Dothero"
-    },
-    {
-      "slug": "dragon-rider-idle",
-      "loungeId": "Dragon_Rider_Idle",
-      "titleKo": "드래곤 라이더 키우기",
-      "titleEn": "Dragon Rider Idle"
-    },
-    {
-      "slug": "dragonblade-grow",
-      "loungeId": "Dragonblade_Grow",
-      "titleKo": "용칼이 키우기",
-      "titleEn": "Dragonblade Grow"
     },
     {
       "slug": "dragonheir-silent-gods",
@@ -123,10 +87,70 @@
       "titleEn": "Dragoon Of The Wind"
     },
     {
+      "slug": "dwarfidlerpg",
+      "loungeId": "Dwarfidlerpg",
+      "titleKo": "드워프 키우기 : 방치형RPG",
+      "titleEn": "Dwarfidlerpg"
+    },
+    {
+      "slug": "dx-awaken",
+      "loungeId": "dx_awaken",
+      "titleKo": "DX: 각성자들",
+      "titleEn": "Dx Awaken"
+    },
+    {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
       "titleEn": "Echocalypse Scarlet Covenant"
+    },
+    {
+      "slug": "eggmon",
+      "loungeId": "eggmon",
+      "titleKo": "에그몬 월드:저니",
+      "titleEn": "Eggmon"
+    },
+    {
+      "slug": "elfidle",
+      "loungeId": "elfidle",
+      "titleKo": "엘프키우기",
+      "titleEn": "Elfidle"
+    },
+    {
+      "slug": "eternal-three-kingdoms",
+      "loungeId": "Eternal_Three_Kingdoms",
+      "titleKo": "이터널삼국지",
+      "titleEn": "Eternal Three Kingdoms"
+    },
+    {
+      "slug": "fantasysamgook",
+      "loungeId": "fantasysamgook",
+      "titleKo": "판타지 삼국",
+      "titleEn": "Fantasysamgook"
+    },
+    {
+      "slug": "finalhunter",
+      "loungeId": "finalhunter",
+      "titleKo": "파이널 헌터",
+      "titleEn": "Finalhunter"
+    },
+    {
+      "slug": "fishclush",
+      "loungeId": "Fishclush",
+      "titleKo": "먹텐물꼬기",
+      "titleEn": "Fishclush"
+    },
+    {
+      "slug": "football-top-manager",
+      "loungeId": "Football_Top_Manager",
+      "titleKo": "풋볼 탑 매니저",
+      "titleEn": "Football Top Manager"
+    },
+    {
+      "slug": "fresh-rpg",
+      "loungeId": "FreshRPG",
+      "titleKo": "싱싱한RPG : 강남상어 키우기",
+      "titleEn": "Fresh Rpg"
     },
     {
       "slug": "weapon-master",
@@ -145,6 +169,12 @@
       "loungeId": "kungfuchaos",
       "titleKo": "문파존망겜",
       "titleEn": "Kungfuchaos"
+    },
+    {
+      "slug": "pirate",
+      "loungeId": "pirate",
+      "titleKo": "우당탕탕 해적단",
+      "titleEn": "Pirate"
     },
     {
       "slug": "play-together",
@@ -201,18 +231,6 @@
       "titleEn": "Stone Three Kingdoms"
     },
     {
-      "slug": "vahns-quest-idlerpg",
-      "loungeId": "Vahns_Quest_IDLERPG",
-      "titleKo": "반의모험 : IDLE RPG",
-      "titleEn": "Vahns Quest Idlerpg"
-    },
-    {
-      "slug": "w-cross-world",
-      "loungeId": "W_CROSS_WORLD",
-      "titleKo": "더블유: 크로스월드",
-      "titleEn": "W Cross World"
-    },
-    {
       "slug": "wtbk",
       "loungeId": "wtbk",
       "titleKo": "왓더뼈킹",
@@ -231,10 +249,22 @@
       "titleEn": "Arcaine"
     },
     {
+      "slug": "gfllc-kr",
+      "loungeId": "GFLLC_KR",
+      "titleKo": "소녀전선: 블루코버넌트",
+      "titleEn": "Gfllc Kr"
+    },
+    {
       "slug": "ice-run",
       "loungeId": "Ice_Run",
       "titleKo": "다함께 돔황챠",
       "titleEn": "Ice_Run"
+    },
+    {
+      "slug": "lastarks",
+      "loungeId": "lastarks",
+      "titleKo": "라스트 아크: S",
+      "titleEn": "Lastarks"
     }
   ]
 }

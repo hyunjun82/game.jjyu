@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-24T23:32:04.594Z",
+  "generatedAt": "2026-12-25T02:32:50.960Z",
   "today": "2026-12-25",
-  "todayNew": 16,
+  "todayNew": 46,
   "totals": {
     "games": 549,
-    "codes": 8065,
-    "active": 1291,
+    "codes": 8095,
+    "active": 1321,
     "expired": 6774,
-    "withExpiry": 4629
+    "withExpiry": 4646
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 16
+      "count": 46
     }
   ],
   "expiringSoon": [
@@ -274,6 +274,12 @@
     },
     {
       "slug": "top-heroes",
+      "code": "GB05AD66DD34",
+      "expiry": "2026-12-26",
+      "days": 1
+    },
+    {
+      "slug": "top-heroes",
       "code": "GB9577DE8E",
       "expiry": "2026-12-26",
       "days": 1
@@ -287,6 +293,12 @@
     {
       "slug": "beast-lord-the-new-land",
       "code": "BL8KDJA8L",
+      "expiry": "2026-12-27",
+      "days": 2
+    },
+    {
+      "slug": "dragonnest-world",
+      "code": "HAPPYWEEKLY1225W",
       "expiry": "2026-12-27",
       "days": 2
     },
@@ -355,25 +367,13 @@
       "code": "denjg1221",
       "expiry": "2026-12-28",
       "days": 3
-    },
-    {
-      "slug": "dragon-traveler",
-      "code": "Tohka",
-      "expiry": "2026-12-28",
-      "days": 3
-    },
-    {
-      "slug": "dream-samguk",
-      "code": "RQPFXHD",
-      "expiry": "2026-12-28",
-      "days": 3
     }
   ],
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 47,
-      "total": 47
+      "active": 48,
+      "total": 48
     },
     {
       "slug": "genshin-impact",
@@ -401,6 +401,11 @@
       "total": 38
     },
     {
+      "slug": "raas",
+      "active": 17,
+      "total": 22
+    },
+    {
       "slug": "soul-hunter-idle",
       "active": 17,
       "total": 50
@@ -416,14 +421,14 @@
       "total": 66
     },
     {
-      "slug": "raas",
-      "active": 16,
-      "total": 21
-    },
-    {
       "slug": "whoa-adventurers",
       "active": 15,
       "total": 15
+    },
+    {
+      "slug": "byeolbyeol-hero",
+      "active": 14,
+      "total": 17
     },
     {
       "slug": "busy-savior",
@@ -431,9 +436,9 @@
       "total": 48
     },
     {
-      "slug": "byeolbyeol-hero",
+      "slug": "dungeon-hunter6-awakening",
       "active": 13,
-      "total": 16
+      "total": 56
     },
     {
       "slug": "kingshot",
@@ -441,14 +446,14 @@
       "total": 28
     },
     {
-      "slug": "dungeon-hunter6-awakening",
-      "active": 12,
-      "total": 55
+      "slug": "three-kingdoms-go",
+      "active": 13,
+      "total": 14
     },
     {
-      "slug": "three-kingdoms-go",
+      "slug": "sword-frontier",
       "active": 12,
-      "total": 13
+      "total": 31
     },
     {
       "slug": "afk-journey",
@@ -461,14 +466,9 @@
       "total": 21
     },
     {
-      "slug": "gray-saga",
+      "slug": "cheonma",
       "active": 11,
-      "total": 14
-    },
-    {
-      "slug": "inferno-nine",
-      "active": 11,
-      "total": 14
+      "total": 31
     }
   ],
   "noImage": 165
