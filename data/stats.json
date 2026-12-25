@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T17:18:51.953Z",
+  "generatedAt": "2026-12-25T23:25:26.691Z",
   "today": "2026-12-26",
-  "todayNew": 8,
+  "todayNew": 10,
   "totals": {
     "games": 551,
-    "codes": 8160,
-    "active": 1348,
-    "expired": 6812,
-    "withExpiry": 4690
+    "codes": 8162,
+    "active": 1351,
+    "expired": 6811,
+    "withExpiry": 4691
   },
   "newByDate": [
     {
@@ -64,19 +64,13 @@
     },
     {
       "date": "2026-12-26",
-      "count": 8
+      "count": 10
     }
   ],
   "expiringSoon": [
     {
       "slug": "afk-journey",
       "code": "LeaveItToHolmes",
-      "expiry": "2026-12-26",
-      "days": 0
-    },
-    {
-      "slug": "afk-journey",
-      "code": "BadenWithThane",
       "expiry": "2026-12-26",
       "days": 0
     },
@@ -363,8 +357,14 @@
       "days": 3
     },
     {
-      "slug": "genshin-impact",
-      "code": "ANASTASYA",
+      "slug": "hiki",
+      "code": "MERRY2026",
+      "expiry": "2026-12-29",
+      "days": 3
+    },
+    {
+      "slug": "immortal-adventure",
+      "code": "cherry1228",
       "expiry": "2026-12-29",
       "days": 3
     }
@@ -461,14 +461,14 @@
       "total": 29
     },
     {
-      "slug": "afk-journey",
-      "active": 11,
-      "total": 22
-    },
-    {
       "slug": "aiheobeu",
       "active": 11,
       "total": 21
+    },
+    {
+      "slug": "dragon-traveler",
+      "active": 11,
+      "total": 112
     }
   ],
   "noImage": 162
