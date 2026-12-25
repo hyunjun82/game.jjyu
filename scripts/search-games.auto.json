@@ -1,7 +1,13 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-25T02:05:51.948Z",
+  "generatedAt": "2026-12-25T09:20:27.586Z",
   "games": [
+    {
+      "slug": "gundeulji-maso",
+      "loungeId": "GundeuljiMaso",
+      "titleKo": "건들지 마소",
+      "titleEn": "Gundeulji Maso"
+    },
     {
       "slug": "silver-palace",
       "loungeId": "Silver_Palace",
@@ -27,10 +33,10 @@
       "titleEn": "Three Kingdoms Senkiban"
     },
     {
-      "slug": "monsterhunteroutlanders",
+      "slug": "monsterhunteroutlanders-kr",
       "loungeId": "monsterhunteroutlanders",
       "titleKo": "몬스터헌터 아웃랜더스",
-      "titleEn": "Monsterhunteroutlanders"
+      "titleEn": "monsterhunteroutlanders"
     },
     {
       "slug": "tales-runner-rpg",
@@ -39,10 +45,10 @@
       "titleEn": "Tales Runner Rpg"
     },
     {
-      "slug": "dragonblade-grow",
-      "loungeId": "Dragonblade_Grow",
-      "titleKo": "용칼이 키우기",
-      "titleEn": "Dragonblade Grow"
+      "slug": "survivor-warriors",
+      "loungeId": "Survivor_Warriors",
+      "titleKo": "서바이버 워리어즈",
+      "titleEn": "Survivor Warriors"
     },
     {
       "slug": "oops-tomb-raid",
@@ -51,28 +57,16 @@
       "titleEn": "Oops Tomb Raid"
     },
     {
-      "slug": "anotherthreekingdoms",
-      "loungeId": "anotherthreekingdoms",
-      "titleKo": "이세계 삼국지",
-      "titleEn": "Anotherthreekingdoms"
-    },
-    {
-      "slug": "bang-bang",
-      "loungeId": "BangBang",
-      "titleKo": "빵야빵야",
-      "titleEn": "Bang Bang"
-    },
-    {
-      "slug": "cabal-red",
-      "loungeId": "CABAL_RED",
-      "titleKo": "카발RED",
-      "titleEn": "Cabal Red"
-    },
-    {
       "slug": "dokkaebi-girl",
       "loungeId": "Dokkaebi_Girl",
       "titleKo": "도깨비 소녀와 함께",
       "titleEn": "Dokkaebi Girl"
+    },
+    {
+      "slug": "dragonblade-grow",
+      "loungeId": "Dragonblade_Grow",
+      "titleKo": "용칼이 키우기",
+      "titleEn": "Dragonblade Grow"
     },
     {
       "slug": "dragonheir-silent-gods",
@@ -87,70 +81,16 @@
       "titleEn": "Dragoon Of The Wind"
     },
     {
-      "slug": "dwarfidlerpg",
-      "loungeId": "Dwarfidlerpg",
-      "titleKo": "드워프 키우기 : 방치형RPG",
-      "titleEn": "Dwarfidlerpg"
-    },
-    {
-      "slug": "dx-awaken",
-      "loungeId": "dx_awaken",
-      "titleKo": "DX: 각성자들",
-      "titleEn": "Dx Awaken"
-    },
-    {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
       "titleEn": "Echocalypse Scarlet Covenant"
     },
     {
-      "slug": "eggmon",
-      "loungeId": "eggmon",
-      "titleKo": "에그몬 월드:저니",
-      "titleEn": "Eggmon"
-    },
-    {
-      "slug": "elfidle",
-      "loungeId": "elfidle",
-      "titleKo": "엘프키우기",
-      "titleEn": "Elfidle"
-    },
-    {
-      "slug": "eternal-three-kingdoms",
-      "loungeId": "Eternal_Three_Kingdoms",
-      "titleKo": "이터널삼국지",
-      "titleEn": "Eternal Three Kingdoms"
-    },
-    {
-      "slug": "fantasysamgook",
-      "loungeId": "fantasysamgook",
-      "titleKo": "판타지 삼국",
-      "titleEn": "Fantasysamgook"
-    },
-    {
-      "slug": "finalhunter",
-      "loungeId": "finalhunter",
-      "titleKo": "파이널 헌터",
-      "titleEn": "Finalhunter"
-    },
-    {
-      "slug": "fishclush",
-      "loungeId": "Fishclush",
-      "titleKo": "먹텐물꼬기",
-      "titleEn": "Fishclush"
-    },
-    {
-      "slug": "football-top-manager",
-      "loungeId": "Football_Top_Manager",
-      "titleKo": "풋볼 탑 매니저",
-      "titleEn": "Football Top Manager"
-    },
-    {
-      "slug": "fresh-rpg",
-      "loungeId": "FreshRPG",
-      "titleKo": "싱싱한RPG : 강남상어 키우기",
-      "titleEn": "Fresh Rpg"
+      "slug": "gaiam",
+      "loungeId": "GAIAM",
+      "titleKo": "가이아M",
+      "titleEn": "Gaiam"
     },
     {
       "slug": "weapon-master",
@@ -159,10 +99,40 @@
       "titleEn": "Weapon Master"
     },
     {
+      "slug": "goblin-slayer",
+      "loungeId": "Goblin_Slayer",
+      "titleKo": "고블린 슬레이어 키우기",
+      "titleEn": "Goblin Slayer"
+    },
+    {
+      "slug": "god-slayer",
+      "loungeId": "God_Slayer",
+      "titleKo": "갓 슬레이어",
+      "titleEn": "God Slayer"
+    },
+    {
+      "slug": "grim-soul",
+      "loungeId": "Grim_Soul",
+      "titleKo": "그림소울",
+      "titleEn": "Grim Soul"
+    },
+    {
+      "slug": "gumihomobile",
+      "loungeId": "gumihomobile",
+      "titleKo": "요신:구미호뎐",
+      "titleEn": "Gumihomobile"
+    },
+    {
       "slug": "idle-king",
       "loungeId": "IdleKing",
       "titleKo": "킹방치: 빵지의 제왕",
       "titleEn": "Idle King"
+    },
+    {
+      "slug": "jingyeok",
+      "loungeId": "Jingyeok",
+      "titleKo": "군주의 전쟁: 진격",
+      "titleEn": "Jingyeok"
     },
     {
       "slug": "kungfuchaos",
@@ -171,10 +141,16 @@
       "titleEn": "Kungfuchaos"
     },
     {
-      "slug": "pirate",
-      "loungeId": "pirate",
-      "titleKo": "우당탕탕 해적단",
-      "titleEn": "Pirate"
+      "slug": "overlord-the-lord-of-nazarick",
+      "loungeId": "OVERLORD_The_Lord_of_Nazarick",
+      "titleKo": "오버로드: 나자릭의 왕",
+      "titleEn": "Overlord The Lord Of Nazarick"
+    },
+    {
+      "slug": "pixel-heroes-adventure",
+      "loungeId": "PixelHeroesAdventure",
+      "titleKo": "픽셀 히어로즈 어드벤처: MMORPG",
+      "titleEn": "Pixel Heroes Adventure"
     },
     {
       "slug": "play-together",
@@ -249,22 +225,16 @@
       "titleEn": "Arcaine"
     },
     {
-      "slug": "gfllc-kr",
-      "loungeId": "GFLLC_KR",
-      "titleKo": "소녀전선: 블루코버넌트",
-      "titleEn": "Gfllc Kr"
+      "slug": "neo-goddess-whispers-of-goddess",
+      "loungeId": "Neo_Goddess_Whispers_of_Goddess",
+      "titleKo": "네오 가디스: 여신의 속삭임",
+      "titleEn": "Neo Goddess Whispers Of Goddess"
     },
     {
       "slug": "ice-run",
       "loungeId": "Ice_Run",
       "titleKo": "다함께 돔황챠",
       "titleEn": "Ice_Run"
-    },
-    {
-      "slug": "lastarks",
-      "loungeId": "lastarks",
-      "titleKo": "라스트 아크: S",
-      "titleEn": "Lastarks"
     }
   ]
 }

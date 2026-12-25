@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T06:24:56.109Z",
+  "generatedAt": "2026-12-25T09:52:54.426Z",
   "today": "2026-12-25",
-  "todayNew": 82,
+  "todayNew": 100,
   "totals": {
     "games": 552,
-    "codes": 8131,
-    "active": 1357,
+    "codes": 8149,
+    "active": 1375,
     "expired": 6774,
-    "withExpiry": 4670
+    "withExpiry": 4679
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 82
+      "count": 100
     }
   ],
   "expiringSoon": [
@@ -327,6 +327,12 @@
       "days": 2
     },
     {
+      "slug": "horde-war-avengers-summon",
+      "code": "67ybhvcc",
+      "expiry": "2026-12-27",
+      "days": 2
+    },
+    {
       "slug": "kurobas-sr",
       "code": "1221WNRKSZNVHS",
       "expiry": "2026-12-27",
@@ -345,6 +351,12 @@
       "days": 2
     },
     {
+      "slug": "omg-goddess",
+      "code": "ftbhawqf",
+      "expiry": "2026-12-27",
+      "days": 2
+    },
+    {
       "slug": "palmon-survival",
       "code": "2026THANKSGIVING",
       "expiry": "2026-12-27",
@@ -353,18 +365,6 @@
     {
       "slug": "peachland",
       "code": "MUMULOVE",
-      "expiry": "2026-12-27",
-      "days": 2
-    },
-    {
-      "slug": "potatozombie",
-      "code": "0X9YNKC8R639D3",
-      "expiry": "2026-12-27",
-      "days": 2
-    },
-    {
-      "slug": "soul-strike",
-      "code": "SS26XMAS",
       "expiry": "2026-12-27",
       "days": 2
     }
@@ -381,14 +381,14 @@
       "total": 70
     },
     {
+      "slug": "apex-girls",
+      "active": 21,
+      "total": 83
+    },
+    {
       "slug": "sonyeojeonseon2-mangmyeong",
       "active": 20,
       "total": 24
-    },
-    {
-      "slug": "apex-girls",
-      "active": 19,
-      "total": 81
     },
     {
       "slug": "aniimo",
@@ -451,6 +451,11 @@
       "total": 14
     },
     {
+      "slug": "cheonma",
+      "active": 12,
+      "total": 32
+    },
+    {
       "slug": "eternal-evolution",
       "active": 12,
       "total": 80
@@ -464,11 +469,6 @@
       "slug": "yep-raising-feet-up",
       "active": 12,
       "total": 29
-    },
-    {
-      "slug": "afk-journey",
-      "active": 11,
-      "total": 22
     }
   ],
   "noImage": 165
