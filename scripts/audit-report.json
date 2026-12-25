@@ -1,48 +1,85 @@
 {
- "generatedAt": "2026-12-24T22:44:08.196Z",
+ "generatedAt": "2026-12-25T05:43:27.666Z",
  "window": "20261223~20261225",
  "lounges": 2473,
- "posts": 983,
- "couponPosts": 89,
+ "posts": 1122,
+ "couponPosts": 132,
  "fixedTracked": [
-  "삼국지: 킹덤 | Christmas777 | 🎄 메리 크리스마스! 산타 초선이 준비한 선물 코드 🎁"
+  "궁수의 전설2 | xmas2026 | [기프트코드]🧦 딩동! 크리스마스 기프트코드 배달이에요~ 🎅",
+  "그놈은 드래곤 | MerryChristmas | 크리스마스 특별 이벤트 - 반지의 소유자님, 어느 환령의 품에서 잠들고 ",
+  "진 삼국무쌍 오버로드 | 3KXMAS2026 | 크리스마스 선물",
+  "이터널 에볼루션 | EE12259GRE | 주간 선물 코드",
+  "이터널 에볼루션 | CHRISTMAS2026 | 크리스마스 특별 선물 코드",
+  "히어로 랜드M | mxUDUT7k | 주간 혜택（26/12/25~27/1/1）",
+  "미르의 전설2: 레볼루션 | mirstom99 | [쿠폰]🎄 메리 크리스마스! 용사님께 전하는 따뜻한 선물 🎁",
+  "미르의 전설2: 레볼루션 | Christmas26 | 🎁미르 크리스마스 깜짝 위크 정식 오픈! 크리스마스 선물 증정 🎄",
+  "천지겁 | Version1230 | 「병장기의 선율」 버전 업데이트 정보!✨(깜짝 선물 포함🎁)",
+  "천지겁 | 2026Christmas | 천명자 여러분만을 위한 크리스마스 산타 등장!🎅🎄크리스마스 인증 이벤",
+  "천지겁 | SKILLUPGRADE1230 | 병장기의 선율 버전 신규 무공 각성 미리보기! 💪(깜짝 선물 포함🎁)",
+  "나 혼자 만렙 키우기 | MAXMASBIGGIFT | [쿠폰] 크리스마스 깜짝 선물 쿠폰",
+  "나 혼자 만렙 키우기 | SEASONDECCHRI2 | [쿠폰] 크리스마스 시즌 이벤트 쿠폰 ②",
+  "NBA 바스켓볼 월드 2026 | HOOPXMAS | 🎄크리스마스 카니발! 기간 한정 이벤트 오픈!",
+  "퍼즐 오브 Z | PNSXMS26 | 🎄 메리 크리스마스!",
+  "영혼 인도자：신의 이름으로 | CHRISTMAS | 🎄크리스마스 기념 특별 쿠폰",
+  "트릭컬 리바이브 | SANTACUAYO | [쿠폰] 크리스마스 기념 쿠폰 안내(~12월 31일)",
+  "언데드 워: 쫄병팡팡 | GIFT5H7M | 🎅 크리스마스 선물이 도착했어요!",
+  "웨이스트 건스타 : Idle RPG | Christmas2026 | 🎁메리 크리스마스 | 거센 눈보라도 막지 못하는 보급",
+  "응발로키우기 | YEPXMASBIGGIFT | [쿠폰] 크리스마스 깜짝 선물 쿠폰",
+  "응발로키우기 | YEPSEASONDECAN4 | [쿠폰] 시즈널 이벤트 : 1.5주년 크리스마스 축제 쿠폰 ④"
  ],
- "addedLounges": [],
+ "addedLounges": [
+  "헌터W (Hunter_World) → /hunter-world/ | CHRISTMAS26",
+  "몬스터헌터 아웃랜더스 (monsterhunteroutlanders) → /monsterhunteroutlanders-kr/ | mhos1go",
+  "워라인: 스나이퍼 (warline) → /warline-kr/ | MERRYXMAS"
+ ],
  "labelOnly": [
   "이사만루26 | 2026-12-23 | [이벤트] 키워드 쿠폰 이벤트 안내",
   "도토리 원정대 | 2026-12-24 | [공지] 0.1.9 업데이트 미리보기: 사과 말씀과 달라지는 점",
+  "아크: 오리진 | 2026-12-25 | 🎄 메리 크리스마스! 산타가 준비한 특별한 선물 🎁",
   "바이오하자드 서바이벌 유닛 | 2026-12-24 | ◤　쿠폰 코드 배포　◢",
   "이터널 리턴 | 2026-12-24 | 샌디스크 옵티머스배 슈퍼 마스터즈 시즌13 페이즈1 : 1주 차 방송 안내",
   "천마: 복수자들 | 2026-12-24 | 🎨최강 천마 크리에이터 이벤트 안내",
   "천마: 복수자들 | 2026-12-24 | 정식 출시 기념 이벤트 안내",
   "천마: 복수자들 | 2026-12-23 | 🎮다운로드 인증 이벤트 안내",
   "조조의 꿈: 디펜스의 서막 | 2026-12-24 | 🎅 조조의 꿈, 메리 크리스마스! 🎄",
+  "라스트 소녀 전사 | 2026-12-25 | 🎄 새해! 새 서버! 새 콘텐츠! 100연뽑부터 시작!",
   "라스트 소녀 전사 | 2026-12-24 | [공지] 「꿈나라 별나라」 오류 수정 및 아이템 반환·보상 지급 안내",
   "라스트 소녀 전사 | 2026-12-23 | [점검 보상] 12월 23일(수) 서버 점검 완료 및 보상 안내",
   "라스트 소녀 전사 | 2026-12-23 | [점검 안내] 12월 23일(수) 서버 점검 사전 안내",
   "라스트 소녀 전사 | 2026-12-23 | [보상 지급 완료]💌 수상한 재회 이벤트 2차 보상",
+  "라스트 소녀 전사 | 2026-12-25 | 🕶️ [신규 코스튬] 비서관에서 마피아 보스로! 「마피아 마담」",
   "드래곤빌리지3 | 2026-12-24 | [콘텐츠] 2027 드래곤빌리지3 캘린더 판매 안내",
+  "드림 가든: 추억의 힐링 경영 | 2026-12-25 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
   "포트리스3 BLUE | 2026-12-23 | ADIEU 2026 🎁 연말연시 이벤트 4종 안내",
   "언니네 산지부엌 | 2026-12-24 | [공지] 아이폰에서도 언니네 산지부엌을 만나요",
+  "귀문: 퇴마록 | 2026-12-25 | 🎄 메리 크리스마스! 산타가 준비한 특별한 선물 🎁",
+  "I9: 인페르노 나인 | 2026-12-25 | 🚨 긴급 속보! 🎅 산타가 I9에 나타났다!",
   "주술회전 팬텀 퍼레이드 | 2026-12-24 | [2nd 애니버서리 뽑기 -제 1회- 티켓 선물] 오픈!",
   "주술회전 팬텀 퍼레이드 | 2026-12-23 | [2nd 애니버서리 뽑기 -제 1회- 티켓 선물] 지급 예고!",
   "죠죠의 기묘한 모험: 골든 스피릿 | 2026-12-25 | ⭐7일간의 특별 이벤트⭐【 DAY 1 】",
   "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-23 | [이벤트]🔔2026년을 돌아보며 남기는 한마디!",
   "네오 가디스: 여신의 속삭임 | 2026-12-23 | 📢 공명자님, 아직 사전예약 안 하셨나요? 특별한 만남이 기다리고 있어요! ❤️",
+  "네메시스: 나인 | 2026-12-25 | 🎄 메리 크리스마스! 산타가 준비한 특별한 선물 🎁",
+  "닌자 머스트 다이 | 2026-12-25 | 크리스마스ㅣ교환코드 포함",
   "오피스 퀸 키우기 | 2026-12-24 | [이벤트] 「오피스 퀸 키우기」 다시 돌아온 오피스 퀸 👑 복귀 인증하고 전용 보상 받자",
   "페르소나5: 더 팬텀 X | 2026-12-23 | (점검 완료) 12월 24일(목) 점검 업데이트 안내",
+  "프로젝트 오리진 : X | 2026-12-25 | 🎄 메리 크리스마스! 산타가 준비한 특별한 선물 🎁",
   "전생했더니 검 한 자루 | 2026-12-24 | ✨내 주변의 크리스마스! 🎄",
   "라이징 삼국지 | 2026-12-23 | 구글 플레이 스토어 사전 예약 진행 안내",
   "라이징 삼국지 | 2026-12-23 | 원스토어 사전 예약 진행 안내",
   "삼국지: 킹덤 | 2026-12-23 | [이벤트] OX 퀴즈 | 주유의 아내는 초선이다?",
   "세븐나이츠 리버스 | 2026-12-23 | 2026 세븐나이츠 페스티벌 쿠폰 이벤트 안내",
   "슬라임 군단 | 2026-12-24 | [이벤트] 행운의 크리스마스 보물상자는 어디에?",
+  "스틱맨: 선 넘네 | 2026-12-25 | 🎄 메리 크리스마스! 산타가 준비한 특별한 선물 🎁",
   "소드 앤 프론티아 | 2026-12-24 | 🎄모험가님들의 크리스마스 추천곡 대공개 🎧",
   "잔불의 기사 키우기: 방치형 RPG | 2026-12-23 | [공지] 🎄 1.0.136 업데이트 예고 (크리스마스 이벤트 · 크리스마스 토벌전 · 신",
+  "Total Football - 25/26 시즌 | 2026-12-25 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (12/28 ~ 1/3)",
   "숲의 소환단:방치형 판타지 수집 RPG | 2026-12-23 | 🎄 숲의 소환단 크리스마스 특별 선물 안내",
   "트리 오브 세이비어 M | 2026-12-23 | [쿠폰] 크리스마스 기념 쿠폰",
   "트리 오브 세이비어: 네버랜드 | 2026-12-24 | 🎄 크리스마스 & 연말 변장 쇼 공유 이벤트 🎄",
-  "이 용병단 머지: 디펜스 | 2026-12-24 | [이벤트] 크리스마스 트리 꾸미기 🎄 (12/24~12/31)"
+  "이 용병단 머지: 디펜스 | 2026-12-24 | [이벤트] 크리스마스 트리 꾸미기 🎄 (12/24~12/31)",
+  "열혈강호: 넥스트 | 2026-12-25 | 【열혈 크리스마스④】크리스마스 기념 쿠폰——특별한 선물을 받아 가세요!",
+  "젠레스 존 제로 | 2026-12-25 | 〈젠레스 존 제로〉 3.5 버전 「우리들의 시대에」 특별 방송 예고"
  ],
  "imageOnly": [
   {
@@ -80,6 +117,16 @@
    ]
   },
   {
+   "game": "DoE: 던전앤엑자일",
+   "loungeId": "DoE_Dungeon_of_Exile",
+   "feedId": 8625995,
+   "date": "2026-12-25",
+   "title": "🎄2026 크리스마스 한정 기프트 코드",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjVfNTMg/MDAxNzk4MTY2NjY3NDc0.VSk1fbxD0it1_qKNj1BjqY_pmVZvK7UZ-Np0PG8qMJ4g.KdUKdRM0Otgns_IUBVqWRDoYxHdYliivLgWkUgFb9Wkg.JPEG/img_v3_0218l_5c1bd167-3088-40b8-8ca8-03e9e958633g.jpg?type=w1678"
+   ]
+  },
+  {
    "game": "나 혼자 만렙 키우기",
    "loungeId": "Max_Level_Idle",
    "feedId": 8616677,
@@ -87,6 +134,16 @@
    "title": "[공지사항] 비공식 사이트 쿠폰 및 공략 정보 이용 주의 안내",
    "images": [
     "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMjY2/MDAxNzk3OTk2MzgzNDg4.m2WAMHGulBK3f4zjHFiXe_mO5nl3OURK8VSBE5zKf5Ug.xwduhDe4PRoK45jCgAaVH-gbi85vs1UC2tZhPOyKsAYg.PNG/image.png?type=w1678"
+   ]
+  },
+  {
+   "game": "닌자 머스트 다이",
+   "loungeId": "Ninja_Must_Die",
+   "feedId": 8625834,
+   "date": "2026-12-25",
+   "title": "크리스마스ㅣ교환코드 포함",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMTYg/MDAxNzk4MDI2NjYwMTg5.tI8rSuJVX0BP816rHspmwT_tIOZfgQ4L3DYoITSlkgYg.xYE5_Dw43of4ZynbAmGLSgr_0g8fIQZLLdyN3Qd7jvEg.PNG/No.png?type=w1678"
    ]
   },
   {
@@ -156,6 +213,28 @@
    "images": [
     "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMjg3/MDAxNzk4MDkzNDQwMzg1.Ps0JZ8JosMYsydXjAGJ7jbniM5UUZ1O-SANFpnOBVkcg.Csd-QZlm4CAH7cGpSMekkl7cCj0X6567fZ2sD9QJU4Eg.GIF/%E5%85%AC%E5%91%8A.gif?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMjIy/MDAxNzk4MDkzNDcwNjc1.qSzEBTupo80fwh5Y5lhZsSPdwRxh7fa8yQg1hdtLgBIg.PtHzl2tUcSJQjvQCI1EhPC-yZf8LCzfTSsKZ0ScWP6Mg.PNG/%E5%85%AC%E5%91%8A.png?type=w1678"
+   ]
+  },
+  {
+   "game": "이 용병단 머지: 디펜스",
+   "loungeId": "YBD_Merge",
+   "feedId": 8625511,
+   "date": "2026-12-25",
+   "title": "[이벤트] 메리 크리스마스! 특별 교환 코드 공개! 🎅",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMjMg/MDAxNzk4MDExNDQ0ODA2.Wnk47mTsFKWVx5cWErV2mVOJYsGVcIr9EeGsZmWqMEAg.2v2bTIDEiGdg56UiGnCu_JEb0Px6ZPXg45TPhtIRHgIg.GIF/%E6%B4%BB%E5%8A%A8.gif?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMjcg/MDAxNzk4MDE3MDg0NTQ1.A2ojasynl3t1ag48-0AYwxSMhaJ72AZCGebO5xzQ-ucg.oplbDilzNU2BBoprci4mfYX6BpTNExW_yzKKAEvg96kg.JPEG/%E5%9C%A3%E8%AF%9E%E8%8A%82%E6%B4%BB%E5%8A%A8-700-154.jpg?type=w1678"
+   ]
+  },
+  {
+   "game": "열혈강호: 넥스트",
+   "loungeId": "yulgang_next",
+   "feedId": 8625832,
+   "date": "2026-12-25",
+   "title": "【열혈 크리스마스④】크리스마스 기념 쿠폰——특별한 선물을 받아 가세요!",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMjc0/MDAxNzk4MDIxNTk0ODY5.lOHGvTNYbt8rFKegLFZujiAMBDk5fojqOnQSl4eX978g.oqZloTJbDxs5jNQ3bdbRaPiIDlDY1F-3eJYItqcz2dcg.PNG/%E5%85%AC%E5%91%8A%E5%9B%BE-800x160.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMTQ1/MDAxNzk4MDc2NTA4NTE3.Geqz7-AhMbFTAD-aSpYyrYbBHS_vABXsZJi68C2C9K8g.zJvkDzt8aZYEbsLDLdIQ_Tn02fomHmMgf2IKpkdHELgg.PNG/original_9.png?type=w1678"
    ]
   }
  ]

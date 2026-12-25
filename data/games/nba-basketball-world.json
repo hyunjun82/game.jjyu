@@ -2,14 +2,23 @@
   "slug": "nba-basketball-world",
   "titleEn": "NBA Basketball World 2026",
   "titleKo": "NBA 바스켓볼 월드 2026",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjA1MTFfMTY5/MDAxNzc4NDg2NDMwMjY3.8PTva8HV_yLyDQFGoiGbHzJWHIaXymbtNGNfHf3NUEMg.HXKD4NKM1YfoHKJuAZhIeoQsV-FTj2DnWYULfPkrlLAg.PNG/2.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMTg2/MDAxNzk4MTY2MzAzNjI1.suhIbXvaQOAjFzT6Xp0twiEtfq-gP2g7ofuKBIgKd2sg.UuOMUHSMd0hY3mw6OkF5sRaFj2zoS1B1gYALOPAHwOwg.PNG/image.png",
   "source": "naver-lounge",
   "loungeId": "NBABW2026",
-  "sourceUrl": "https://game.naver.com/lounge/NBABW2026/board/detail/8589951",
+  "sourceUrl": "https://game.naver.com/lounge/NBABW2026/board/detail/8625981",
   "howTo": "게임 접속 후 활성화 코드 입력 메뉴 에서 쿠폰 코드를 입력하시면 보상을 수령하실 수 있습니다. ⚠️ 유의사항 쿠폰은 계정당 1회만 사용할 수 있습니다.",
-  "postCount": 5,
-  "updatedAt": "2026-12-25T02:07:40.553Z",
+  "postCount": 6,
+  "updatedAt": "2026-12-25T06:19:24.543Z",
   "codes": [
+    {
+      "code": "HOOPXMAS",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
     {
       "code": "HUSTLE26",
       "reward": "",

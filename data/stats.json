@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T02:32:50.960Z",
+  "generatedAt": "2026-12-25T06:24:56.109Z",
   "today": "2026-12-25",
-  "todayNew": 46,
+  "todayNew": 82,
   "totals": {
-    "games": 549,
-    "codes": 8095,
-    "active": 1321,
+    "games": 552,
+    "codes": 8131,
+    "active": 1357,
     "expired": 6774,
-    "withExpiry": 4646
+    "withExpiry": 4670
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-25",
-      "count": 46
+      "count": 82
     }
   ],
   "expiringSoon": [
@@ -113,6 +113,12 @@
     {
       "slug": "kalpa-of-universe",
       "code": "HEROSKILL1219",
+      "expiry": "2026-12-25",
+      "days": 0
+    },
+    {
+      "slug": "kingshipfight",
+      "code": "Christmas26",
       "expiry": "2026-12-25",
       "days": 0
     },
@@ -361,12 +367,6 @@
       "code": "SS26XMAS",
       "expiry": "2026-12-27",
       "days": 2
-    },
-    {
-      "slug": "devil-2m",
-      "code": "denjg1221",
-      "expiry": "2026-12-28",
-      "days": 3
     }
   ],
   "topGames": [
@@ -451,24 +451,24 @@
       "total": 14
     },
     {
+      "slug": "eternal-evolution",
+      "active": 12,
+      "total": 80
+    },
+    {
       "slug": "sword-frontier",
       "active": 12,
       "total": 31
     },
     {
+      "slug": "yep-raising-feet-up",
+      "active": 12,
+      "total": 29
+    },
+    {
       "slug": "afk-journey",
       "active": 11,
       "total": 22
-    },
-    {
-      "slug": "aiheobeu",
-      "active": 11,
-      "total": 21
-    },
-    {
-      "slug": "cheonma",
-      "active": 11,
-      "total": 31
     }
   ],
   "noImage": 165

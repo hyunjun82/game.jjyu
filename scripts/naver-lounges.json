@@ -2733,6 +2733,30 @@
       "titleKo": "천마: 복수자들",
       "titleEn": "Cheonma",
       "auto": "2026-12-25"
+    },
+    {
+      "slug": "hunter-world",
+      "loungeId": "Hunter_World",
+      "titleKo": "헌터W",
+      "titleEn": "Hunter_World",
+      "auto": "2026-12-25",
+      "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "monsterhunteroutlanders-kr",
+      "loungeId": "monsterhunteroutlanders",
+      "titleKo": "몬스터헌터 아웃랜더스",
+      "titleEn": "monsterhunteroutlanders",
+      "auto": "2026-12-25",
+      "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "warline-kr",
+      "loungeId": "warline",
+      "titleKo": "워라인: 스나이퍼",
+      "titleEn": "warline",
+      "auto": "2026-12-25",
+      "note": "자가 점검(audit-naver)에서 발견"
     }
   ],
   "_출처": "네이버 게임 라운지 1,195곳 전수 조사. 전용 쿠폰 게시판뿐 아니라 공지·이벤트 게시판의 쿠폰 글까지 확인해, 실제로 코드가 나오는 곳만 넣었다. 2026-09-18 실측."

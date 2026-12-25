@@ -1,0 +1,32 @@
+{
+  "slug": "hunter-world",
+  "titleEn": "Hunter_World",
+  "titleKo": "헌터W",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMjU2/MDAxNzk4MDkyODg1Nzky.zUfJVT9l1NyWuMlJZHYdch3nYM3wJtHZje9abwHAmZgg.X2qIycaNaEwmnmLRsYe8FLaEYc3oqpzrX3RyefpxqQwg.JPEG/1225_%E5%9C%A3%E8%AF%9E%E8%8A%82%E8%B4%BA%E5%9B%BE.jpg",
+  "source": "naver-lounge",
+  "loungeId": "Hunter_World",
+  "sourceUrl": "https://game.naver.com/lounge/Hunter_World/board/detail/8626048",
+  "howTo": "",
+  "postCount": 2,
+  "updatedAt": "2026-12-25T06:24:00.321Z",
+  "codes": [
+    {
+      "code": "CHRISTMAS26",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "status": "active"
+    },
+    {
+      "code": "NAVER07",
+      "reward": "",
+      "expiry": "2023-07-31",
+      "postedAt": "2023-07-01",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "status": "expired"
+    }
+  ]
+}
