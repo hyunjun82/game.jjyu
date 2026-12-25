@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-25T09:20:27.586Z",
+  "generatedAt": "2026-12-25T16:53:23.210Z",
   "games": [
     {
       "slug": "gundeulji-maso",
@@ -15,6 +15,12 @@
       "titleEn": "Silver Palace"
     },
     {
+      "slug": "tales-runner-rpg",
+      "loungeId": "TalesRunnerRPG",
+      "titleKo": "테일즈런너RPG",
+      "titleEn": "Tales Runner Rpg"
+    },
+    {
       "slug": "arknights-endfield",
       "loungeId": "Arknights_Endfield",
       "titleKo": "명일방주: 엔드필드",
@@ -27,28 +33,10 @@
       "titleEn": "Torchlight_Infinite"
     },
     {
-      "slug": "three-kingdoms-senkiban",
-      "loungeId": "THREE_KINGDOMS_SENKIBAN",
-      "titleKo": "삼국지 전기판",
-      "titleEn": "Three Kingdoms Senkiban"
-    },
-    {
       "slug": "monsterhunteroutlanders-kr",
       "loungeId": "monsterhunteroutlanders",
       "titleKo": "몬스터헌터 아웃랜더스",
       "titleEn": "monsterhunteroutlanders"
-    },
-    {
-      "slug": "tales-runner-rpg",
-      "loungeId": "TalesRunnerRPG",
-      "titleKo": "테일즈런너RPG",
-      "titleEn": "Tales Runner Rpg"
-    },
-    {
-      "slug": "survivor-warriors",
-      "loungeId": "Survivor_Warriors",
-      "titleKo": "서바이버 워리어즈",
-      "titleEn": "Survivor Warriors"
     },
     {
       "slug": "oops-tomb-raid",
@@ -87,40 +75,10 @@
       "titleEn": "Echocalypse Scarlet Covenant"
     },
     {
-      "slug": "gaiam",
-      "loungeId": "GAIAM",
-      "titleKo": "가이아M",
-      "titleEn": "Gaiam"
-    },
-    {
       "slug": "weapon-master",
       "loungeId": "WeaponMaster",
       "titleKo": "웨폰마스터 키우기",
       "titleEn": "Weapon Master"
-    },
-    {
-      "slug": "goblin-slayer",
-      "loungeId": "Goblin_Slayer",
-      "titleKo": "고블린 슬레이어 키우기",
-      "titleEn": "Goblin Slayer"
-    },
-    {
-      "slug": "god-slayer",
-      "loungeId": "God_Slayer",
-      "titleKo": "갓 슬레이어",
-      "titleEn": "God Slayer"
-    },
-    {
-      "slug": "grim-soul",
-      "loungeId": "Grim_Soul",
-      "titleKo": "그림소울",
-      "titleEn": "Grim Soul"
-    },
-    {
-      "slug": "gumihomobile",
-      "loungeId": "gumihomobile",
-      "titleKo": "요신:구미호뎐",
-      "titleEn": "Gumihomobile"
     },
     {
       "slug": "idle-king",
@@ -129,28 +87,10 @@
       "titleEn": "Idle King"
     },
     {
-      "slug": "jingyeok",
-      "loungeId": "Jingyeok",
-      "titleKo": "군주의 전쟁: 진격",
-      "titleEn": "Jingyeok"
-    },
-    {
       "slug": "kungfuchaos",
       "loungeId": "kungfuchaos",
       "titleKo": "문파존망겜",
       "titleEn": "Kungfuchaos"
-    },
-    {
-      "slug": "overlord-the-lord-of-nazarick",
-      "loungeId": "OVERLORD_The_Lord_of_Nazarick",
-      "titleKo": "오버로드: 나자릭의 왕",
-      "titleEn": "Overlord The Lord Of Nazarick"
-    },
-    {
-      "slug": "pixel-heroes-adventure",
-      "loungeId": "PixelHeroesAdventure",
-      "titleKo": "픽셀 히어로즈 어드벤처: MMORPG",
-      "titleEn": "Pixel Heroes Adventure"
     },
     {
       "slug": "play-together",
@@ -165,16 +105,28 @@
       "titleEn": "Pmang New Matgo"
     },
     {
+      "slug": "puppy-three-kingdoms",
+      "loungeId": "puppy_three_kingdoms",
+      "titleKo": "멍멍삼국",
+      "titleEn": "Puppy Three Kingdoms"
+    },
+    {
       "slug": "redmythnezha",
       "loungeId": "redmythnezha",
       "titleKo": "붉은 신화 : 나타",
       "titleEn": "Redmythnezha"
     },
     {
-      "slug": "res",
-      "loungeId": "RES",
-      "titleKo": "레조넌스",
-      "titleEn": "Res"
+      "slug": "rookie-witch-rpg",
+      "loungeId": "rookie_witch_RPG",
+      "titleKo": "신입마녀 키우기 : 방치형 RPG",
+      "titleEn": "Rookie Witch Rpg"
+    },
+    {
+      "slug": "running-three-kingdoms",
+      "loungeId": "RunningThreeKingdoms",
+      "titleKo": "런닝 삼국",
+      "titleEn": "Running Three Kingdoms"
     },
     {
       "slug": "rush-three-kingdom",
@@ -195,6 +147,12 @@
       "titleEn": "Samgukji_Kingdom"
     },
     {
+      "slug": "skull-defense",
+      "loungeId": "Skull_Defense",
+      "titleKo": "스컬디펜스",
+      "titleEn": "Skull Defense"
+    },
+    {
       "slug": "star-of-the-overlord",
       "loungeId": "Star_of_the_Overlord",
       "titleKo": "패왕의별M",
@@ -205,6 +163,30 @@
       "loungeId": "StoneThreeKingdoms",
       "titleKo": "석기삼국: 타임리프 삼국지",
       "titleEn": "Stone Three Kingdoms"
+    },
+    {
+      "slug": "sweethome",
+      "loungeId": "sweethome",
+      "titleKo": "스위트홈 : 욕망의 파편",
+      "titleEn": "Sweethome"
+    },
+    {
+      "slug": "the-pixel-ark",
+      "loungeId": "THE_PIXEL_ARK",
+      "titleKo": "픽셀방주",
+      "titleEn": "The Pixel Ark"
+    },
+    {
+      "slug": "undergroundz",
+      "loungeId": "undergroundz",
+      "titleKo": "이번역은 좀비입니다",
+      "titleEn": "Undergroundz"
+    },
+    {
+      "slug": "wandering-mercenary-force",
+      "loungeId": "wandering_mercenary_force",
+      "titleKo": "방랑용병단",
+      "titleEn": "Wandering Mercenary Force"
     },
     {
       "slug": "wtbk",
@@ -223,12 +205,6 @@
       "loungeId": "Arcaine",
       "titleKo": "아르케인 온라인",
       "titleEn": "Arcaine"
-    },
-    {
-      "slug": "neo-goddess-whispers-of-goddess",
-      "loungeId": "Neo_Goddess_Whispers_of_Goddess",
-      "titleKo": "네오 가디스: 여신의 속삭임",
-      "titleEn": "Neo Goddess Whispers Of Goddess"
     },
     {
       "slug": "ice-run",

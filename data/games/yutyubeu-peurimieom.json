@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-25T14:02:16.976Z",
+  "updatedAt": "2026-12-25T17:14:37.600Z",
   "codes": [
     {
       "code": "PRRKF",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-25",
+      "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/rywls92/224530338623",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-24",
       "sourceUrl": "https://blog.naver.com/jjong322_/224529340347",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-24",
       "sourceUrl": "https://blog.naver.com/jjong322_/224529340347",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "status": "active"
     },
     {
@@ -45,7 +45,7 @@
       "sourceUrl": "https://blog.naver.com/kimcoco1/224515872684",
       "firstSeen": "2026-12-23",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "WKS2E",

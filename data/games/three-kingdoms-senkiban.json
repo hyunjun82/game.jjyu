@@ -2,11 +2,23 @@
   "slug": "three-kingdoms-senkiban",
   "titleEn": "Three Kingdoms Senkiban",
   "titleKo": "삼국지 전기판",
-  "image": null,
-  "source": "naver-search",
-  "howTo": "",
-  "updatedAt": "2026-12-25T13:51:04.048Z",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMjE3/MDAxNzk4MTcxNzIyMTk2.iiw9wA9-Jgc_-r76Lcktg65X5kDj-j4y1C1A_jtYtoEg.CJOLz6SzYY4j2p6Jk7khfEdDvZvS4RohAWz4Qpa4ZaUg.PNG/lQLPJxB3W0D0w1nNBDjNBDiw4Fb5slwzcwAK_HFPArnfAA_1080_1080.png",
+  "source": "naver-lounge",
+  "loungeId": "THREE_KINGDOMS_SENKIBAN",
+  "sourceUrl": "https://game.naver.com/lounge/THREE_KINGDOMS_SENKIBAN/board/detail/8626268",
+  "howTo": "게임 내 [설정] > [교환 코드]에서 입력해 주세요. 주군님의 크리스마스가 반짝이는 트리의 불빛처럼 행복한 순간들로 가득하시길 바랍니다. 🎄메리 크리스마스! 🎄",
+  "postCount": null,
+  "updatedAt": "2026-12-25T17:00:25.674Z",
   "codes": [
+    {
+      "code": "XMASSGS",
+      "reward": "",
+      "expiry": "2026-12-26",
+      "postedAt": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "status": "active"
+    },
     {
       "code": "NMHSENMA",
       "reward": "",
@@ -15,7 +27,7 @@
       "sourceUrl": "https://blog.naver.com/yolofnc/224512205372",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sgs123",
@@ -25,7 +37,7 @@
       "sourceUrl": "https://blog.naver.com/yolofnc/224512205372",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sgs777",
@@ -35,7 +47,7 @@
       "sourceUrl": "https://blog.naver.com/yolofnc/224512205372",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "gold100",
@@ -45,7 +57,7 @@
       "sourceUrl": "https://blog.naver.com/yolofnc/224512205372",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sgs4649",
@@ -55,7 +67,7 @@
       "sourceUrl": "https://blog.naver.com/yolofnc/224512205372",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "sangoku1",
@@ -65,7 +77,7 @@
       "sourceUrl": "https://blog.naver.com/yolofnc/224512205372",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "TACHIBANA",
@@ -75,7 +87,7 @@
       "sourceUrl": "https://blog.naver.com/yolofnc/224512205372",
       "firstSeen": "2026-12-05",
       "lastSeen": "2026-12-25",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "NMHSZNRW",

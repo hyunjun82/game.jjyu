@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/wuxia/board/detail/8623261",
   "howTo": "",
   "postCount": 2,
-  "updatedAt": "2026-12-25T14:13:17.995Z",
+  "updatedAt": "2026-12-25T16:59:28.648Z",
   "codes": [
     {
       "code": "XMAS2026",
@@ -16,7 +16,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "status": "active"
     },
     {
@@ -25,16 +25,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-14",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-25",
-      "status": "active"
-    },
-    {
-      "code": "WUXIA1211",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-11",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-26",
       "status": "active"
     },
     {
@@ -55,6 +46,15 @@
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-22",
       "status": "active"
+    },
+    {
+      "code": "WUXIA1211",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-11",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-25",
+      "status": "expired"
     }
   ]
 }

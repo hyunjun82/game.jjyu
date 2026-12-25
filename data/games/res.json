@@ -2,11 +2,23 @@
   "slug": "res",
   "titleEn": "Res",
   "titleKo": "레조넌스",
-  "image": null,
-  "source": "naver-search",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMTEz/MDAxNzk4MDk4MzYwNTY0.WU2tje1M-yoMI1kM7e1FLPDyLZFGhK8DOruX7mG__SMg.Yxs-0wZQewYV0iBdt44p4YSkwRfY20MqOpUw2LQmab4g.PNG/img_v3_0218m_c69aa864-bef5-49c7-9a4d-ca8ec60b596g.png",
+  "source": "naver-lounge",
+  "loungeId": "RES",
+  "sourceUrl": "https://game.naver.com/lounge/RES/board/detail/8624819",
   "howTo": "",
-  "updatedAt": "2026-12-25T13:52:48.480Z",
+  "postCount": null,
+  "updatedAt": "2026-12-25T17:00:01.315Z",
   "codes": [
+    {
+      "code": "2026ChristmasCode",
+      "reward": "",
+      "expiry": "2027-01-08",
+      "postedAt": "2026-12-25",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "status": "active"
+    },
     {
       "code": "EXPERT",
       "reward": "",
