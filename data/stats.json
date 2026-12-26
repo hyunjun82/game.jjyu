@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-25T23:25:26.691Z",
+  "generatedAt": "2026-12-26T02:27:44.236Z",
   "today": "2026-12-26",
-  "todayNew": 10,
+  "todayNew": 23,
   "totals": {
     "games": 551,
-    "codes": 8162,
-    "active": 1351,
-    "expired": 6811,
-    "withExpiry": 4691
+    "codes": 8175,
+    "active": 1366,
+    "expired": 6809,
+    "withExpiry": 4700
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 10
+      "count": 23
     }
   ],
   "expiringSoon": [
@@ -237,6 +237,12 @@
       "days": 1
     },
     {
+      "slug": "plantis-zombie-gangsters",
+      "code": "FQ2QZX",
+      "expiry": "2026-12-27",
+      "days": 1
+    },
+    {
       "slug": "potatozombie",
       "code": "0X9YNKC8R639D3",
       "expiry": "2026-12-27",
@@ -327,8 +333,20 @@
       "days": 2
     },
     {
+      "slug": "boneagain",
+      "code": "V9JTHF",
+      "expiry": "2026-12-29",
+      "days": 3
+    },
+    {
       "slug": "bunggoe3rd",
       "code": "L3SRL2HW5K",
+      "expiry": "2026-12-29",
+      "days": 3
+    },
+    {
+      "slug": "dunjeonpang",
+      "code": "YV4R6F",
       "expiry": "2026-12-29",
       "days": 3
     },
@@ -349,31 +367,13 @@
       "code": "gachafeed",
       "expiry": "2026-12-29",
       "days": 3
-    },
-    {
-      "slug": "genshin-impact",
-      "code": "GS73XIABBB",
-      "expiry": "2026-12-29",
-      "days": 3
-    },
-    {
-      "slug": "hiki",
-      "code": "MERRY2026",
-      "expiry": "2026-12-29",
-      "days": 3
-    },
-    {
-      "slug": "immortal-adventure",
-      "code": "cherry1228",
-      "expiry": "2026-12-29",
-      "days": 3
     }
   ],
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 48,
-      "total": 48
+      "active": 49,
+      "total": 49
     },
     {
       "slug": "genshin-impact",
@@ -436,14 +436,14 @@
       "total": 17
     },
     {
+      "slug": "dungeon-hunter6-awakening",
+      "active": 14,
+      "total": 57
+    },
+    {
       "slug": "busy-savior",
       "active": 13,
       "total": 48
-    },
-    {
-      "slug": "dungeon-hunter6-awakening",
-      "active": 13,
-      "total": 56
     },
     {
       "slug": "kingshot",
@@ -456,6 +456,11 @@
       "total": 14
     },
     {
+      "slug": "dragon-w",
+      "active": 12,
+      "total": 12
+    },
+    {
       "slug": "yep-raising-feet-up",
       "active": 12,
       "total": 29
@@ -464,11 +469,6 @@
       "slug": "aiheobeu",
       "active": 11,
       "total": 21
-    },
-    {
-      "slug": "dragon-traveler",
-      "active": 11,
-      "total": 112
     }
   ],
   "noImage": 162

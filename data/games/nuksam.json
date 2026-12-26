@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjA1MTRfNCAg/MDAxNzc4NzM5MTE2NjIx.StdYbz26pduc2sZLE2yxH6mimpV4m1bUkawbgnrUGx8g.iSOhb3YZGCzGMH357-kVYEL9jaAoLHz_gQEBLO1PEcwg.JPEG/%E9%80%9A%E7%94%A8%E8%B4%B4%E6%96%87%E5%9B%BE-%E7%A6%8F%E5%88%A9%E6%94%BE%E9%80%81-%ED%98%9C%ED%83%9D_%EB%8C%80%EB%B0%A9%EC%86%A1.jpg",
   "source": "naver-lounge",
   "loungeId": "nuksam",
-  "sourceUrl": "https://game.naver.com/lounge/nuksam/board/detail/8601660",
+  "sourceUrl": "https://game.naver.com/lounge/nuksam/board/detail/8628665",
   "howTo": "① 게임 메인 화면에서 프로필 클릭 ② [쿠폰 번호 입력] 클릭 ③ 쿠폰 번호를 입력한 후 [수령] 클릭",
-  "postCount": 39,
-  "updatedAt": "2026-12-25T23:18:17.573Z",
+  "postCount": 40,
+  "updatedAt": "2026-12-26T02:00:37.408Z",
   "codes": [
+    {
+      "code": "TUD2F8",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "postedAt": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "status": "active"
+    },
     {
       "code": "GKDBCM",
       "reward": "",
@@ -272,15 +281,6 @@
       "status": "expired"
     },
     {
-      "code": "1MONTH",
-      "reward": "",
-      "expiry": "2026-06-19",
-      "postedAt": "2026-06-13",
-      "firstSeen": "2026-09-08",
-      "lastSeen": "2026-12-26",
-      "status": "expired"
-    },
-    {
       "code": "WELCOME",
       "reward": "",
       "expiry": null,
@@ -295,6 +295,15 @@
       "expiry": null,
       "tag": "사전예약",
       "postedAt": "2026-05-11",
+      "firstSeen": "2026-09-08",
+      "lastSeen": "2026-12-26",
+      "status": "expired"
+    },
+    {
+      "code": "1MONTH",
+      "reward": "",
+      "expiry": "2026-06-19",
+      "postedAt": "2026-06-13",
       "firstSeen": "2026-09-08",
       "lastSeen": "2026-12-26",
       "status": "expired"
