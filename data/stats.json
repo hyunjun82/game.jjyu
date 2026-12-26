@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T15:04:10.816Z",
+  "generatedAt": "2026-12-26T19:43:04.536Z",
   "today": "2026-12-27",
-  "todayNew": 25,
+  "todayNew": 36,
   "totals": {
-    "games": 556,
-    "codes": 8228,
-    "active": 1414,
-    "expired": 6814,
+    "games": 557,
+    "codes": 8239,
+    "active": 1400,
+    "expired": 6839,
     "withExpiry": 4731
   },
   "newByDate": [
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 25
+      "count": 36
     }
   ],
   "expiringSoon": [
@@ -286,13 +286,13 @@
     },
     {
       "slug": "genshin-impact",
-      "code": "AMONGSNEZHNAYA",
+      "code": "TSARITSASCALLTOARMS",
       "expiry": "2026-12-29",
       "days": 2
     },
     {
       "slug": "genshin-impact",
-      "code": "TSARITSASCALLTOARMS",
+      "code": "AMONGSNEZHNAYA",
       "expiry": "2026-12-29",
       "days": 2
     },
@@ -382,12 +382,12 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 28,
+      "active": 25,
       "total": 71
     },
     {
       "slug": "cheonma",
-      "active": 24,
+      "active": 23,
       "total": 32
     },
     {
