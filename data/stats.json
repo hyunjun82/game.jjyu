@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T02:27:44.236Z",
+  "generatedAt": "2026-12-26T06:21:15.267Z",
   "today": "2026-12-26",
-  "todayNew": 23,
+  "todayNew": 48,
   "totals": {
-    "games": 551,
-    "codes": 8175,
-    "active": 1366,
-    "expired": 6809,
-    "withExpiry": 4700
+    "games": 552,
+    "codes": 8200,
+    "active": 1390,
+    "expired": 6810,
+    "withExpiry": 4706
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-26",
-      "count": 23
+      "count": 48
     }
   ],
   "expiringSoon": [
@@ -255,6 +255,12 @@
       "days": 1
     },
     {
+      "slug": "top-heroes",
+      "code": "GBB927F327BE",
+      "expiry": "2026-12-27",
+      "days": 1
+    },
+    {
       "slug": "devil-2m",
       "code": "denjg1221",
       "expiry": "2026-12-28",
@@ -361,12 +367,6 @@
       "code": "SUMMERSALE2ND",
       "expiry": "2026-12-29",
       "days": 3
-    },
-    {
-      "slug": "genshin-impact",
-      "code": "gachafeed",
-      "expiry": "2026-12-29",
-      "days": 3
     }
   ],
   "topGames": [
@@ -377,8 +377,8 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 27,
-      "total": 70
+      "active": 28,
+      "total": 71
     },
     {
       "slug": "cheonma",
@@ -426,6 +426,11 @@
       "total": 17
     },
     {
+      "slug": "acorn-expedition",
+      "active": 16,
+      "total": 16
+    },
+    {
       "slug": "whoa-adventurers",
       "active": 15,
       "total": 15
@@ -456,19 +461,14 @@
       "total": 14
     },
     {
+      "slug": "dragon-traveler",
+      "active": 12,
+      "total": 113
+    },
+    {
       "slug": "dragon-w",
       "active": 12,
       "total": 12
-    },
-    {
-      "slug": "yep-raising-feet-up",
-      "active": 12,
-      "total": 29
-    },
-    {
-      "slug": "aiheobeu",
-      "active": 11,
-      "total": 21
     }
   ],
   "noImage": 162
