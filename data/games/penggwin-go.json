@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-26T08:26:35.625Z",
+  "updatedAt": "2026-12-26T15:02:29.621Z",
   "codes": [
+    {
+      "code": "WJVUYU",
+      "reward": "",
+      "expiry": "2026-12-28",
+      "postedAt": "2026-12-27",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224531846214",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "status": "active"
+    },
+    {
+      "code": "XmasPenguin",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-27",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224531846214",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "status": "active"
+    },
     {
       "code": "ThanksLords",
       "reward": "",
@@ -14,7 +34,7 @@
       "postedAt": "2026-12-20",
       "sourceUrl": "https://blog.naver.com/jonges_/224523958246",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "status": "expired"
     },
     {
@@ -24,7 +44,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224522891185",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "status": "expired"
     }
   ]

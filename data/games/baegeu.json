@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-26T08:24:57.097Z",
+  "updatedAt": "2026-12-26T15:00:40.202Z",
   "codes": [
     {
       "code": "RENEGADE",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-20",
       "sourceUrl": "https://blog.naver.com/kindrain12/224524026639",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
       "status": "active"
     },
     {
@@ -24,8 +24,8 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/khj0604_/224513852229",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
-      "status": "active"
+      "lastSeen": "2026-12-27",
+      "status": "expired"
     },
     {
       "code": "PUBGUNITEDPGC2026",
@@ -34,8 +34,8 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/khj0604_/224513852229",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
-      "status": "active"
+      "lastSeen": "2026-12-27",
+      "status": "expired"
     },
     {
       "code": "PUBGUNITED1211-13",
@@ -44,8 +44,8 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/khj0604_/224513852229",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
-      "status": "active"
+      "lastSeen": "2026-12-27",
+      "status": "expired"
     },
     {
       "code": "PUBGUNITED2026BETHE1",
@@ -54,8 +54,8 @@
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/khj0604_/224513852229",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-26",
-      "status": "active"
+      "lastSeen": "2026-12-27",
+      "status": "expired"
     }
   ]
 }

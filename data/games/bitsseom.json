@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-26T08:17:58.186Z",
+  "updatedAt": "2026-12-26T14:54:17.061Z",
   "codes": [
     {
       "code": "NMQGCOQKUA",
@@ -14,16 +14,6 @@
       "postedAt": "2026-12-23",
       "sourceUrl": "https://blog.naver.com/sw0574/224527821190",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-26",
-      "status": "active"
-    },
-    {
-      "code": "REONEPNI",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/vitamin2230/224528275199",
-      "firstSeen": "2026-12-07",
       "lastSeen": "2026-12-26",
       "status": "active"
     },
@@ -75,6 +65,16 @@
       "sourceUrl": "https://blog.naver.com/vely912/224519244500",
       "firstSeen": "2026-12-14",
       "lastSeen": "2026-12-19",
+      "status": "expired"
+    },
+    {
+      "code": "REONEPNI",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-07",
+      "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-26",
       "status": "expired"
     },
     {
