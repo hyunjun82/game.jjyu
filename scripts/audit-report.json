@@ -1,19 +1,13 @@
 {
- "generatedAt": "2026-12-26T05:38:25.909Z",
+ "generatedAt": "2026-12-26T12:49:33.357Z",
  "window": "20261224~20261226",
  "lounges": 2473,
- "posts": 853,
- "couponPosts": 151,
+ "posts": 915,
+ "couponPosts": 167,
  "fixedTracked": [
-  "그놈은 드래곤 | ArseneLupin | [아르센 뤼팽] 정의롭고 깜찍한 괴도 신사의 등장! (교환 코드 포함!!",
-  "진 삼국무쌍 오버로드 | WXY2572gL | 주말 선물 쿠폰",
-  "천지겁 | HEROINTRO1226 | 묘익 | 눈에 띄지 않는 춤사위에도 칼날은 숨겨져 있지요. (깜짝 선물 ",
-  "탑 히어로즈 | GBB927F327BE | DAY 3| ❄️ 주말엔 결정석 쌓기!",
-  "언데드 워: 쫄병팡팡 | WEEK9G5S | 12.26교환 코드🎁"
+  "각도와 바람의 전쟁 | XMASGIFT | 🎁 GIFTCODE: XMASGIFT"
  ],
- "addedLounges": [
-  "도토리 원정대 (Acorn_Expedition) → /acorn-expedition/ | ACORN1, UPDATE019A, UPDATE019B, NEWSUMMON, NEWSHARD, SHARDGIFT, ACORN2, ACORN3, ACORN4, THANKS5000A, THANKS5000B, SORRYWAIT, SORRYBUG, SORRYBOSS, SORRYINFO, SORRYFIX"
- ],
+ "addedLounges": [],
  "labelOnly": [
   "도토리 원정대 | 2026-12-26 | [공지] 구글 플레이에서 도토리 원정대가 열렸습니다",
   "도토리 원정대 | 2026-12-24 | [공지] 0.1.9 업데이트 미리보기: 사과 말씀과 달라지는 점",
@@ -45,6 +39,7 @@
   "슬라임 군단 | 2026-12-24 | [이벤트] 행운의 크리스마스 보물상자는 어디에?",
   "스틱맨: 선 넘네 | 2026-12-25 | 🎄 메리 크리스마스! 산타가 준비한 특별한 선물 🎁",
   "소드 앤 프론티아 | 2026-12-24 | 🎄모험가님들의 크리스마스 추천곡 대공개 🎧",
+  "삼국지 전기판 | 2026-12-26 | [이벤트 예고] 🔐 알파벳을 모아 새해 특별 쿠폰을 완성하라!",
   "Total Football - 25/26 시즌 | 2026-12-25 | [TF26] 깜짝 퀴즈와 함께하는 주간 이벤트 예고 (12/28 ~ 1/3)",
   "트리 오브 세이비어: 네버랜드 | 2026-12-24 | 🎄 크리스마스 & 연말 변장 쇼 공유 이벤트 🎄",
   "스카이 어비스(15) | 2026-12-25 | 👋가입 인사 이벤트 안내",
@@ -133,6 +128,17 @@
     "https://nng-phinf.pstatic.net/MjAyNjEyMjNfNjgg/MDAxNzk4MDA4NjQyNjA5.4wzM2E_M2rsKJLbJCJ6k5RfUjY238ptiSgqeQtBuoxkg.YZqEBRt_V1loW5QdnCSTidGHAoRF-MeemLstUc7Y9uwg.PNG/%EA%B7%B8%EB%A6%BC3.png?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMTY3/MDAxNzk4MDA4NjUwMjUx.ovUEieiC_ovwZF3ivXgCvTMp3Kx-fbwqfk7vHddlLRwg.uuM8xossue2JYHceP2OhrM058LkOdPy5jdHBOiNeEeAg.PNG/%EA%B7%B8%EB%A6%BC4.png?type=w1678",
     "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMTY0/MDAxNzk4MDA4NjYwMjgw.xkVv05r5MaOLbWUcY5WGwwO8rA-EdJ1Lj4hign4qOF8g.TVdOxdU4vSd48tbHzUbdFHygbS3b-_3Xl84pGi8oUx0g.PNG/%EA%B7%B8%EB%A6%BC5.png?type=w1678"
+   ]
+  },
+  {
+   "game": "삼국지 전기판",
+   "loungeId": "THREE_KINGDOMS_SENKIBAN",
+   "feedId": 8629572,
+   "date": "2026-12-26",
+   "title": "[이벤트 예고] 🔐 알파벳을 모아 새해 특별 쿠폰을 완성하라!",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEwMzFfMjY4/MDAxNzkzNDQzNTMyOTUy.WLuI-6IyTyr6BIZTegq5rskbzMfBmzciZrc7W_ptmlsg.UYGGoqio6R5dzhJkXi6E8kjoQa39slPsOyy1ghhRlCAg.PNG/%EC%9D%B4%EB%B2%A4%ED%8A%B8.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMTEz/MDAxNzk4MTk0NjI2MzMx.zt46ao__0or54yBK3sKXAGuS7eI5X-9iTdo7qYNqUYwg.GSbqkretcJ_xsQGvLO_LWdytrsD3p2bpbuSo6d_xYuMg.JPEG/%EC%95%8C%ED%8C%8C%EB%B2%B3-%EC%9D%B4%EB%B2%A4%ED%8A%B8.jpg?type=w1678"
    ]
   },
   {
