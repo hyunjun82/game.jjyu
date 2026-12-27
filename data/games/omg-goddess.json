@@ -8,24 +8,15 @@
   "sourceUrl": "https://game.naver.com/lounge/OMG_Goddess/board/detail/8626956",
   "howTo": "",
   "postCount": 153,
-  "updatedAt": "2026-12-27T13:46:10.017Z",
+  "updatedAt": "2026-12-27T16:36:37.421Z",
   "codes": [
-    {
-      "code": "ftbhawqf",
-      "reward": "",
-      "expiry": "2026-12-27",
-      "postedAt": "2026-12-25",
-      "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-27",
-      "status": "active"
-    },
     {
       "code": "christmas2026",
       "reward": "",
       "expiry": "2027-01-31",
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -34,7 +25,7 @@
       "expiry": "2027-01-31",
       "postedAt": "2026-12-22",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -43,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -52,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -61,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -70,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -79,8 +70,17 @@
       "expiry": null,
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
+    },
+    {
+      "code": "ftbhawqf",
+      "reward": "",
+      "expiry": "2026-12-27",
+      "postedAt": "2026-12-25",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-28",
+      "status": "expired"
     },
     {
       "code": "4tawsygs",
@@ -88,7 +88,7 @@
       "expiry": "2026-12-20",
       "postedAt": "2026-12-18",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "expired"
     }
   ]

@@ -5,18 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-27T13:17:13.778Z",
+  "updatedAt": "2026-12-27T16:39:31.038Z",
   "codes": [
-    {
-      "code": "NinjaDay",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-25",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224530752320",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-27",
-      "status": "active"
-    },
     {
       "code": "Winter26",
       "reward": "",
@@ -24,7 +14,7 @@
       "postedAt": "2026-12-24",
       "sourceUrl": "https://blog.naver.com/rumy97/224529739604",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -34,7 +24,7 @@
       "postedAt": "2026-12-25",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224530742158",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -44,7 +34,7 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -54,7 +44,7 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -64,7 +54,7 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -74,7 +64,7 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
       "firstSeen": "2026-11-05",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -84,7 +74,7 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
       "firstSeen": "2026-09-24",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -94,8 +84,18 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
       "firstSeen": "2026-09-24",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
+    },
+    {
+      "code": "NinjaDay",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-25",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224530752320",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-27",
+      "status": "expired"
     },
     {
       "code": "4EmrNaz4a",
@@ -114,7 +114,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "expired"
     },
     {
@@ -134,7 +134,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "expired"
     },
     {
@@ -144,7 +144,7 @@
       "postedAt": "2026-12-21",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224525141366",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "expired"
     },
     {
@@ -154,7 +154,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "expired"
     },
     {
@@ -254,7 +254,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "expired"
     },
     {
@@ -264,7 +264,7 @@
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/naakey/224509058249",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "expired"
     },
     {

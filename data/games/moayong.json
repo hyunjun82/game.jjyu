@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-27T09:33:51.985Z",
+  "updatedAt": "2026-12-27T16:51:31.615Z",
   "codes": [
     {
       "code": "VENUS199PLUS1",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/naakey/224518459879",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/naakey/224518459879",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
     },
     {
@@ -34,8 +34,18 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/naakey/224518459879",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-27",
+      "lastSeen": "2026-12-28",
       "status": "active"
+    },
+    {
+      "code": "OEDSAW1208QDE",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-11",
+      "sourceUrl": "https://blog.naver.com/gamerworld/224512431489",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-28",
+      "status": "expired"
     },
     {
       "code": "MOAYONG",
@@ -63,16 +73,6 @@
       "expiry": "2026-12-18",
       "postedAt": "2026-12-08",
       "sourceUrl": "https://blog.naver.com/game-changgo/224508223835",
-      "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-27",
-      "status": "expired"
-    },
-    {
-      "code": "OEDSAW1208QDE",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-11",
-      "sourceUrl": "https://blog.naver.com/game-changgo/224512155573",
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-27",
       "status": "expired"

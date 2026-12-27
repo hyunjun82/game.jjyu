@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-27T09:34:11.332Z",
+  "updatedAt": "2026-12-27T16:51:46.498Z",
   "codes": [
     {
       "code": "NEWFEDERATION",
@@ -14,8 +14,8 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-27",
-      "status": "active"
+      "lastSeen": "2026-12-28",
+      "status": "expired"
     },
     {
       "code": "CHAPTEROFTHEYEAR",
@@ -24,8 +24,8 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-27",
-      "status": "active"
+      "lastSeen": "2026-12-28",
+      "status": "expired"
     },
     {
       "code": "MECHREADY",
@@ -34,8 +34,8 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-27",
-      "status": "active"
+      "lastSeen": "2026-12-28",
+      "status": "expired"
     }
   ]
 }
