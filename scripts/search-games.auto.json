@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-27T02:09:35.257Z",
+  "generatedAt": "2026-12-27T09:08:24.635Z",
   "games": [
     {
       "slug": "gundeulji-maso",
@@ -45,12 +45,6 @@
       "titleEn": "Oops Tomb Raid"
     },
     {
-      "slug": "bum-the-age-of-romance",
-      "loungeId": "BUM_The_age_of_Romance",
-      "titleKo": "범:낭만의 시대",
-      "titleEn": "Bum The Age Of Romance"
-    },
-    {
       "slug": "dokkaebi-girl",
       "loungeId": "Dokkaebi_Girl",
       "titleKo": "도깨비 소녀와 함께",
@@ -73,12 +67,6 @@
       "loungeId": "Dragoon_Of_The_Wind",
       "titleKo": "바람의 드래군M",
       "titleEn": "Dragoon Of The Wind"
-    },
-    {
-      "slug": "dungeonand-breaker",
-      "loungeId": "DungeonandBreaker",
-      "titleKo": "던전앤브레이커",
-      "titleEn": "Dungeonand Breaker"
     },
     {
       "slug": "echocalypse-scarlet-covenant",
@@ -105,76 +93,34 @@
       "titleEn": "Kungfuchaos"
     },
     {
-      "slug": "magical-ink",
-      "loungeId": "Magical_Ink",
-      "titleKo": "마법의 잉크",
-      "titleEn": "Magical Ink"
+      "slug": "mzsamguk",
+      "loungeId": "MZSAMGUK",
+      "titleKo": "MZ삼국지",
+      "titleEn": "Mzsamguk"
     },
     {
-      "slug": "marvel-rivals",
-      "loungeId": "Marvel_Rivals",
-      "titleKo": "마블 라이벌즈",
-      "titleEn": "Marvel Rivals"
+      "slug": "neural-cloud",
+      "loungeId": "Neural_Cloud",
+      "titleKo": "뉴럴 클라우드",
+      "titleEn": "Neural Cloud"
     },
     {
-      "slug": "metempsychosis",
-      "loungeId": "metempsychosis",
-      "titleKo": "메템사이코시스",
-      "titleEn": "Metempsychosis"
+      "slug": "ninety-thousand-acres",
+      "loungeId": "NINETY_THOUSAND_ACRES",
+      "titleKo": "9만 에이커",
+      "titleEn": "Ninety Thousand Acres"
     },
     {
-      "slug": "mir2-bounty",
-      "loungeId": "Mir2_Bounty",
-      "titleKo": "묵청대도: 바운티",
-      "titleEn": "Mir2 Bounty"
+      "slug": "ninja-must-die",
+      "loungeId": "Ninja_Must_Die",
+      "titleKo": "닌자 머스트 다이",
+      "titleEn": "Ninja Must Die"
     },
     {
-      "slug": "mnlkr",
-      "loungeId": "mnlkr",
-      "titleKo": "머지데이 나잇 라이브",
-      "titleEn": "Mnlkr"
-    },
-    {
-      "slug": "moeverse-live",
-      "loungeId": "MOEVERSE_LIVE",
-      "titleKo": "모에버스:라이브",
-      "titleEn": "Moeverse Live"
-    },
-    {
-      "slug": "monstage",
-      "loungeId": "Monstage",
-      "titleKo": "몬스테이지",
-      "titleEn": "Monstage"
-    },
-    {
-      "slug": "monster-never-cry",
-      "loungeId": "Monster_Never_Cry",
-      "titleKo": "마왕만만세",
-      "titleEn": "Monster Never Cry"
-    },
-    {
-      "slug": "fellow-moon",
-      "loungeId": "FellowMoon",
-      "titleKo": "신월동행",
-      "titleEn": "Fellow Moon"
-    },
-    {
-      "slug": "moris-nightmare-hide-and-seek-multi",
-      "loungeId": "Moris_Nightmare_Hide_and_seek_Multi",
-      "titleKo": "공포의 술래잡기",
-      "titleEn": "Moris Nightmare Hide And Seek Multi"
-    },
-    {
-      "slug": "mushroom-hero",
-      "loungeId": "mushroom_hero",
-      "titleKo": "버섯 키우기: 머쉬룸 히어로",
-      "titleEn": "Mushroom Hero"
-    },
-    {
-      "slug": "my-little-paradise",
-      "loungeId": "MY_LITTLE_PARADISE",
-      "titleKo": "마이 리틀 파라다이스",
-      "titleEn": "My Little Paradise"
+      "slug": "pk-world",
+      "loungeId": "PkWorld",
+      "titleKo": "PK월드",
+      "titleEn": "Pk World"
     },
     {
       "slug": "play-together",
@@ -189,10 +135,52 @@
       "titleEn": "Pmang New Matgo"
     },
     {
+      "slug": "popucom",
+      "loungeId": "POPUCOM",
+      "titleKo": "팝유컴",
+      "titleEn": "Popucom"
+    },
+    {
+      "slug": "prime-football-manager",
+      "loungeId": "Prime_Football_Manager",
+      "titleKo": "프라임 풋볼 매니저",
+      "titleEn": "Prime Football Manager"
+    },
+    {
+      "slug": "pro-soccer-legend-eleven",
+      "loungeId": "Pro_Soccer_Legend_Eleven",
+      "titleKo": "프로사커: 레전드 일레븐",
+      "titleEn": "Pro Soccer Legend Eleven"
+    },
+    {
+      "slug": "promise-of-lingyun",
+      "loungeId": "Promise_of_Lingyun",
+      "titleKo": "능운낙",
+      "titleEn": "Promise Of Lingyun"
+    },
+    {
+      "slug": "promisekr",
+      "loungeId": "promisekr",
+      "titleKo": "궁과 약속",
+      "titleEn": "Promisekr"
+    },
+    {
       "slug": "redmythnezha",
       "loungeId": "redmythnezha",
       "titleKo": "붉은 신화 : 나타",
       "titleEn": "Redmythnezha"
+    },
+    {
+      "slug": "rin-m",
+      "loungeId": "RinM",
+      "titleKo": "린M:잊혀진 유산",
+      "titleEn": "Rin M"
+    },
+    {
+      "slug": "rise-god-idle",
+      "loungeId": "Rise_God_Idle",
+      "titleKo": "라이즈 신 키우기",
+      "titleEn": "Rise God Idle"
     },
     {
       "slug": "rush-three-kingdom",
@@ -213,6 +201,24 @@
       "titleEn": "Samgukji_Kingdom"
     },
     {
+      "slug": "san-hae-kyeong-sinsu-ui-jeonseol",
+      "loungeId": "SanHaeKyeong_Sinsu_ui_Jeonseol",
+      "titleKo": "신수의 전설",
+      "titleEn": "San Hae Kyeong Sinsu Ui Jeonseol"
+    },
+    {
+      "slug": "seollaesamguk",
+      "loungeId": "seollaesamguk",
+      "titleKo": "설레 삼국:미인계",
+      "titleEn": "Seollaesamguk"
+    },
+    {
+      "slug": "seraphim-saga",
+      "loungeId": "Seraphim_Saga",
+      "titleKo": "세라핌 사가: 날개소녀 키우기",
+      "titleEn": "Seraphim Saga"
+    },
+    {
       "slug": "star-of-the-overlord",
       "loungeId": "Star_of_the_Overlord",
       "titleKo": "패왕의별M",
@@ -231,12 +237,6 @@
       "titleEn": "wtbk"
     },
     {
-      "slug": "myria-sands",
-      "loungeId": "MyriaSands",
-      "titleKo": "미리아샌즈",
-      "titleEn": "Myria Sands"
-    },
-    {
       "slug": "tree-world",
       "loungeId": "Tree_World",
       "titleKo": "숲의 소환단:방치형 판타지 수집 RPG",
@@ -249,16 +249,16 @@
       "titleEn": "Arcaine"
     },
     {
+      "slug": "samgukwar2027",
+      "loungeId": "Samgukwar2027",
+      "titleKo": "삼국지: 난세격전",
+      "titleEn": "Samgukwar2027"
+    },
+    {
       "slug": "ice-run",
       "loungeId": "Ice_Run",
       "titleKo": "다함께 돔황챠",
       "titleEn": "Ice_Run"
-    },
-    {
-      "slug": "king-challenge",
-      "loungeId": "KingChallenge",
-      "titleKo": "킹챌린지",
-      "titleEn": "King Challenge"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T06:14:41.921Z",
+  "generatedAt": "2026-12-27T09:38:27.608Z",
   "today": "2026-12-27",
-  "todayNew": 46,
+  "todayNew": 52,
   "totals": {
-    "games": 557,
-    "codes": 8249,
-    "active": 1411,
+    "games": 558,
+    "codes": 8255,
+    "active": 1417,
     "expired": 6838,
-    "withExpiry": 4738
+    "withExpiry": 4743
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 46
+      "count": 52
     }
   ],
   "expiringSoon": [
@@ -351,6 +351,12 @@
       "days": 2
     },
     {
+      "slug": "rageunarokeu-aideul-eodeubencheo-peulreoseu",
+      "code": "MERRYMELODIES",
+      "expiry": "2026-12-29",
+      "days": 2
+    },
+    {
       "slug": "romantic-gangho",
       "code": "2ehdwl6",
       "expiry": "2026-12-29",
@@ -358,12 +364,6 @@
     },
     {
       "slug": "samguk-origin",
-      "code": "1772-c2a556d70-1",
-      "expiry": "2026-12-29",
-      "days": 2
-    },
-    {
-      "slug": "samgukji-lords-war",
       "code": "1772-c2a556d70-1",
       "expiry": "2026-12-29",
       "days": 2
@@ -471,5 +471,5 @@
       "total": 28
     }
   ],
-  "noImage": 166
+  "noImage": 167
 }

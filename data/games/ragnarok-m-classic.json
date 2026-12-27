@@ -2,14 +2,23 @@
   "slug": "ragnarok-m-classic",
   "titleEn": "Ragnarok M: Classic",
   "titleKo": "라그나로크M: Classic",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjExMDhfMTc2/MDAxNzk0MTM0MDAxMzU1.czPp-TWYXkFQlg81oM7ChQDIbpZwA2cbwWxU6qqozT0g.Fhb6VjU0xZJyUwcm5begzS4pH5rEYEN_seeoEBgBbjUg.JPEG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-270.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMjgy/MDAxNzk4MTA0NTMzNjEx.iMjw0zAUJbW8_K1p_tjX0wvm1Ubu9IfxjMCo62AgLA4g.sttLHuel9qAizJlrU9r_VvVuWrI3Eur7qqTQGR2argAg.JPEG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD-270.jpg",
   "source": "naver-lounge",
   "loungeId": "Ragnarok_M_Classic",
-  "sourceUrl": "https://game.naver.com/lounge/Ragnarok_M_Classic/board/detail/8430429",
+  "sourceUrl": "https://game.naver.com/lounge/Ragnarok_M_Classic/board/detail/8632320",
   "howTo": "- 선물 코드 사용 시 우편으로 지급된 보상은 14일 동안 보관됩니다. 기한 내에 받아 주시기 바랍니다. 마지막으로 이번 시즌컵의 보상을 함께 감상해 보시죠!",
-  "postCount": 2,
-  "updatedAt": "2026-12-27T06:08:23.066Z",
+  "postCount": 3,
+  "updatedAt": "2026-12-27T09:09:16.614Z",
   "codes": [
+    {
+      "code": "CLASSIC6V6S3",
+      "reward": "",
+      "expiry": "2027-01-03",
+      "postedAt": "2026-12-27",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "status": "active"
+    },
     {
       "code": "ROMC6V6S2",
       "reward": "",
