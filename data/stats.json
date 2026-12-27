@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T23:25:29.042Z",
+  "generatedAt": "2026-12-27T02:36:06.873Z",
   "today": "2026-12-27",
-  "todayNew": 38,
+  "todayNew": 41,
   "totals": {
     "games": 557,
-    "codes": 8241,
-    "active": 1402,
+    "codes": 8244,
+    "active": 1405,
     "expired": 6839,
-    "withExpiry": 4732
+    "withExpiry": 4734
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 38
+      "count": 41
     }
   ],
   "expiringSoon": [
@@ -436,6 +436,11 @@
       "total": 15
     },
     {
+      "slug": "busy-savior",
+      "active": 14,
+      "total": 49
+    },
+    {
       "slug": "byeolbyeol-hero",
       "active": 14,
       "total": 17
@@ -451,9 +456,9 @@
       "total": 22
     },
     {
-      "slug": "busy-savior",
+      "slug": "dragon-w",
       "active": 13,
-      "total": 48
+      "total": 13
     },
     {
       "slug": "kingshot",
@@ -464,11 +469,6 @@
       "slug": "three-kingdoms-go",
       "active": 13,
       "total": 14
-    },
-    {
-      "slug": "dragon-traveler",
-      "active": 12,
-      "total": 113
     }
   ],
   "noImage": 166
