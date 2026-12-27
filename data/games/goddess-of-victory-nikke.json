@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-27T16:38:29.193Z",
+  "updatedAt": "2026-12-27T22:21:21.659Z",
   "codes": [
     {
       "code": "DOROTHY2027GIFT",
@@ -91,8 +91,8 @@
       "code": "NIKKE4EVER",
       "reward": "",
       "expiry": "2026-12-22",
-      "postedAt": "2026-12-22",
-      "sourceUrl": "https://blog.naver.com/moon9977/224526034304",
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/audogns/224532387807",
       "firstSeen": "2026-10-25",
       "lastSeen": "2026-12-28",
       "status": "expired"
@@ -148,16 +148,6 @@
       "status": "expired"
     },
     {
-      "code": "NIKKE1104",
-      "reward": "",
-      "expiry": "2026-12-22",
-      "postedAt": "2026-12-22",
-      "sourceUrl": "https://blog.naver.com/moon9977/224526034304",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-28",
-      "status": "expired"
-    },
-    {
       "code": "COMMANDERLOVETRIAL",
       "reward": "",
       "expiry": null,
@@ -193,6 +183,16 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "sourceUrl": "https://blog.naver.com/seungchuny2/224511818011",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-28",
+      "status": "expired"
+    },
+    {
+      "code": "NIKKE1104",
+      "reward": "",
+      "expiry": "2026-12-22",
+      "postedAt": "2026-12-22",
+      "sourceUrl": "https://blog.naver.com/moon9977/224526034304",
       "firstSeen": "2026-09-19",
       "lastSeen": "2026-12-28",
       "status": "expired"
