@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T02:36:06.873Z",
+  "generatedAt": "2026-12-27T06:14:41.921Z",
   "today": "2026-12-27",
-  "todayNew": 41,
+  "todayNew": 46,
   "totals": {
     "games": 557,
-    "codes": 8244,
-    "active": 1405,
-    "expired": 6839,
-    "withExpiry": 4734
+    "codes": 8249,
+    "active": 1411,
+    "expired": 6838,
+    "withExpiry": 4738
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 41
+      "count": 46
     }
   ],
   "expiringSoon": [
@@ -231,6 +231,12 @@
       "days": 1
     },
     {
+      "slug": "top-heroes",
+      "code": "GBDBF6CAE99",
+      "expiry": "2026-12-28",
+      "days": 1
+    },
+    {
       "slug": "waste-gunstar-idle-rpg",
       "code": "TYFL5632",
       "expiry": "2026-12-28",
@@ -361,12 +367,6 @@
       "code": "1772-c2a556d70-1",
       "expiry": "2026-12-29",
       "days": 2
-    },
-    {
-      "slug": "what-the-bug",
-      "code": "VN85T5",
-      "expiry": "2026-12-29",
-      "days": 2
     }
   ],
   "topGames": [
@@ -382,7 +382,7 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 25,
+      "active": 26,
       "total": 71
     },
     {
@@ -456,6 +456,11 @@
       "total": 22
     },
     {
+      "slug": "dragon-traveler",
+      "active": 13,
+      "total": 114
+    },
+    {
       "slug": "dragon-w",
       "active": 13,
       "total": 13
@@ -464,11 +469,6 @@
       "slug": "kingshot",
       "active": 13,
       "total": 28
-    },
-    {
-      "slug": "three-kingdoms-go",
-      "active": 13,
-      "total": 14
     }
   ],
   "noImage": 166
