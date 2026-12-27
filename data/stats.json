@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T09:38:27.608Z",
+  "generatedAt": "2026-12-27T13:47:10.640Z",
   "today": "2026-12-27",
-  "todayNew": 52,
+  "todayNew": 121,
   "totals": {
-    "games": 558,
-    "codes": 8255,
-    "active": 1417,
-    "expired": 6838,
-    "withExpiry": 4743
+    "games": 563,
+    "codes": 8324,
+    "active": 1485,
+    "expired": 6839,
+    "withExpiry": 4750
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-27",
-      "count": 52
+      "count": 121
     }
   ],
   "expiringSoon": [
@@ -292,12 +292,6 @@
     },
     {
       "slug": "genshin-impact",
-      "code": "TSARITSASCALLTOARMS",
-      "expiry": "2026-12-29",
-      "days": 2
-    },
-    {
-      "slug": "genshin-impact",
       "code": "AMONGSNEZHNAYA",
       "expiry": "2026-12-29",
       "days": 2
@@ -367,6 +361,12 @@
       "code": "1772-c2a556d70-1",
       "expiry": "2026-12-29",
       "days": 2
+    },
+    {
+      "slug": "samgukji-lords-war",
+      "code": "1772-c2a556d70-1",
+      "expiry": "2026-12-29",
+      "days": 2
     }
   ],
   "topGames": [
@@ -374,6 +374,11 @@
       "slug": "rogw-remains-of-gods",
       "active": 49,
       "total": 49
+    },
+    {
+      "slug": "afk-arena",
+      "active": 35,
+      "total": 35
     },
     {
       "slug": "changsulsa-kiugix",
@@ -464,12 +469,7 @@
       "slug": "dragon-w",
       "active": 13,
       "total": 13
-    },
-    {
-      "slug": "kingshot",
-      "active": 13,
-      "total": 28
     }
   ],
-  "noImage": 167
+  "noImage": 172
 }

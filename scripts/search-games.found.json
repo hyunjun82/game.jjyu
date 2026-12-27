@@ -858,6 +858,38 @@
       "titleKo": "라그나로크 아이들 어드벤처 플러스",
       "titleEn": "rageunarokeu-aideul-eodeubencheo-peulreoseu",
       "found": "2026-12-27"
+    },
+    {
+      "slug": "langrisser-sea-of-sword",
+      "titleKo": "랑그릿사",
+      "titleEn": "Langrisser_Sea_of_Sword",
+      "loungeId": "Langrisser_Sea_of_Sword",
+      "found": "2026-12-27"
+    },
+    {
+      "slug": "afk-arena",
+      "titleKo": "AFK 아레나",
+      "titleEn": "AFK_Arena",
+      "loungeId": "AFK_Arena",
+      "found": "2026-12-27"
+    },
+    {
+      "slug": "mika-deonjeon-baekpaekeo",
+      "titleKo": "미카 던전 백패커",
+      "titleEn": "mika-deonjeon-baekpaekeo",
+      "found": "2026-12-27"
+    },
+    {
+      "slug": "isegye-seulrou-raipeu",
+      "titleKo": "이세계 슬로우 라이프",
+      "titleEn": "isegye-seulrou-raipeu",
+      "found": "2026-12-27"
+    },
+    {
+      "slug": "cheonma-deo-eobenjeoseu",
+      "titleKo": "천마: 더 어벤저스",
+      "titleEn": "cheonma-deo-eobenjeoseu",
+      "found": "2026-12-27"
     }
   ],
   "rejected": [
