@@ -2,14 +2,23 @@
   "slug": "soul-strike",
   "titleEn": "Soul Strike",
   "titleKo": "소울 스트라이크",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjFfNjIg/MDAxNzk3ODE1NzUzNDAz.2c15C-Mg6ZBMROSMlgHWD5uhU3KpZm_xEfzaTw1ZGHQg.Oo40Io44MeTWmDbxeXMahj6jo8JhvJeqNu5kNX9KAAwg.PNG/200x%EC%A3%BC%EA%B0%84%EC%BF%A0%ED%8F%B0.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfNjAg/MDAxNzk4MDk1NjY3NDMw._1c3isDVsu3BhAwB1uiZ2yvfpBQo1FMeHfARusMe-6gg.CEAqZSgFTVdQo7xwG20LVIoEbhmPmvaQ2sEQbape9jcg.PNG/200x%EC%A3%BC%EA%B0%84%EC%BF%A0%ED%8F%B0.png",
   "source": "naver-lounge",
   "loungeId": "Soul_Strike",
-  "sourceUrl": "https://game.naver.com/lounge/Soul_Strike/board/detail/8617592",
+  "sourceUrl": "https://game.naver.com/lounge/Soul_Strike/board/detail/8634337",
   "howTo": "",
-  "postCount": 98,
-  "updatedAt": "2026-12-28T00:30:47.918Z",
+  "postCount": 99,
+  "updatedAt": "2026-12-28T06:32:35.050Z",
   "codes": [
+    {
+      "code": "SS12V2PL",
+      "reward": "",
+      "expiry": "2027-01-03",
+      "postedAt": "2026-12-28",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "status": "active"
+    },
     {
       "code": "SS3RDEVEBD",
       "reward": "",
@@ -335,19 +344,19 @@
       "status": "expired"
     },
     {
-      "code": "SSSUN6W1",
+      "code": "SS2ND5TH",
       "reward": "",
-      "expiry": "2026-06-07",
-      "postedAt": "2026-06-01",
+      "expiry": "2026-08-25",
+      "postedAt": "2026-07-16",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-28",
       "status": "expired"
     },
     {
-      "code": "SS2ND5TH",
+      "code": "SSSUN6W1",
       "reward": "",
-      "expiry": "2026-08-25",
-      "postedAt": "2026-07-16",
+      "expiry": "2026-06-07",
+      "postedAt": "2026-06-01",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-28",
       "status": "expired"

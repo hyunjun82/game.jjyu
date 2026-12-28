@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-28T00:56:46.088Z",
+  "updatedAt": "2026-12-28T06:30:14.191Z",
   "codes": [
     {
       "code": "LMTIKTOK1M",
@@ -201,28 +201,8 @@
       "code": "LMDUNE2026",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/jonges_/224520425394",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-28",
-      "status": "active"
-    },
-    {
-      "code": "LORDSTHANKS26",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/jonges_/224520425394",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-28",
-      "status": "active"
-    },
-    {
-      "code": "LMXDUNEPART3GIFT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/jonges_/224520425394",
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224532897343",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-28",
       "status": "active"
@@ -230,9 +210,29 @@
     {
       "code": "LMXTRANSFORMERSGO",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-17",
-      "sourceUrl": "https://blog.naver.com/jonges_/224520425394",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224532897343",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "active"
+    },
+    {
+      "code": "LORDSTHANKS26",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224532897343",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-28",
+      "status": "active"
+    },
+    {
+      "code": "LMXDUNEPART3GIFT",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224532897343",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-28",
       "status": "active"
