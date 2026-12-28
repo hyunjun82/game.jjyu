@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Watcher_of_Realms/board/detail/8629570",
   "howTo": "",
   "postCount": 3,
-  "updatedAt": "2026-12-28T07:10:34.611Z",
+  "updatedAt": "2026-12-28T18:09:13.297Z",
   "codes": [
     {
       "code": "WORNOZ1224",
@@ -16,7 +16,7 @@
       "expiry": "2027-01-05",
       "postedAt": "2026-12-26",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "status": "active"
     },
     {
@@ -25,7 +25,16 @@
       "expiry": "2027-01-03",
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "code": "WOROZDESIGN4U26",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-22",
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-29",
       "status": "active"
     },
     {
@@ -35,16 +44,7 @@
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-28",
-      "status": "active"
-    },
-    {
-      "code": "WOROZDESIGN4U26",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-22",
-      "firstSeen": "2026-12-22",
-      "lastSeen": "2026-12-28",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "1224OZEVENT",

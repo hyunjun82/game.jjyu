@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-28T07:04:55.748Z",
+  "generatedAt": "2026-12-28T18:03:43.021Z",
   "games": [
     {
       "slug": "gundeulji-maso",
@@ -21,16 +21,16 @@
       "titleEn": "Arknights_Endfield"
     },
     {
-      "slug": "dragonheir-silent-gods",
-      "loungeId": "Dragonheir_Silent_Gods",
-      "titleKo": "드래곤에어 : 침묵의 신",
-      "titleEn": "Dragonheir"
-    },
-    {
       "slug": "torchlight-infinite-kr",
       "loungeId": "Torchlight_Infinite",
       "titleKo": "토치라이트: 인피니트",
       "titleEn": "Torchlight_Infinite"
+    },
+    {
+      "slug": "tales-runner-rpg",
+      "loungeId": "TalesRunnerRPG",
+      "titleKo": "테일즈런너RPG",
+      "titleEn": "Tales Runner Rpg"
     },
     {
       "slug": "monsterhunteroutlanders-kr",
@@ -39,10 +39,10 @@
       "titleEn": "monsterhunteroutlanders"
     },
     {
-      "slug": "tales-runner-rpg",
-      "loungeId": "TalesRunnerRPG",
-      "titleKo": "테일즈런너RPG",
-      "titleEn": "Tales Runner Rpg"
+      "slug": "tukiers-god-tier-life-idle-tycoon",
+      "loungeId": "Tukiers_God_Tier_Life_Idle_Tycoon",
+      "titleKo": "갓생 사는 토크: 방치형 타이쿤",
+      "titleEn": "Tukiers God Tier Life Idle Tycoon"
     },
     {
       "slug": "oops-tomb-raid",
@@ -63,6 +63,12 @@
       "titleEn": "Dragonblade Grow"
     },
     {
+      "slug": "dragonheir-silent-gods",
+      "loungeId": "Dragonheir_Silent_Gods",
+      "titleKo": "드래곤에어 : 침묵의 신",
+      "titleEn": "Dragonheir"
+    },
+    {
       "slug": "dragoon-of-the-wind",
       "loungeId": "Dragoon_Of_The_Wind",
       "titleKo": "바람의 드래군M",
@@ -81,40 +87,10 @@
       "titleEn": "Weapon Master"
     },
     {
-      "slug": "goblin-slayer",
-      "loungeId": "Goblin_Slayer",
-      "titleKo": "고블린 슬레이어 키우기",
-      "titleEn": "Goblin Slayer"
-    },
-    {
-      "slug": "god-slayer",
-      "loungeId": "God_Slayer",
-      "titleKo": "갓 슬레이어",
-      "titleEn": "God Slayer"
-    },
-    {
-      "slug": "grim-soul",
-      "loungeId": "Grim_Soul",
-      "titleKo": "그림소울",
-      "titleEn": "Grim Soul"
-    },
-    {
-      "slug": "gumihomobile",
-      "loungeId": "gumihomobile",
-      "titleKo": "요신:구미호뎐",
-      "titleEn": "Gumihomobile"
-    },
-    {
       "slug": "idle-king",
       "loungeId": "IdleKing",
       "titleKo": "킹방치: 빵지의 제왕",
       "titleEn": "Idle King"
-    },
-    {
-      "slug": "jingyeok",
-      "loungeId": "Jingyeok",
-      "titleKo": "군주의 전쟁: 진격",
-      "titleEn": "Jingyeok"
     },
     {
       "slug": "kungfuchaos",
@@ -127,18 +103,6 @@
       "loungeId": "Langrisser_Sea_of_Sword",
       "titleKo": "랑그릿사: 검의 바다",
       "titleEn": "Langrisser Sea Of Sword"
-    },
-    {
-      "slug": "pirate",
-      "loungeId": "pirate",
-      "titleKo": "우당탕탕 해적단",
-      "titleEn": "Pirate"
-    },
-    {
-      "slug": "pixel-heroes-adventure",
-      "loungeId": "PixelHeroesAdventure",
-      "titleKo": "픽셀 히어로즈 어드벤처: MMORPG",
-      "titleEn": "Pixel Heroes Adventure"
     },
     {
       "slug": "play-together",
@@ -183,16 +147,58 @@
       "titleEn": "Star Of The Overlord"
     },
     {
-      "slug": "stellar-traveler",
-      "loungeId": "stellar_traveler",
-      "titleKo": "별빛 여행자",
-      "titleEn": "Stellar Traveler"
-    },
-    {
       "slug": "stone-three-kingdoms",
       "loungeId": "StoneThreeKingdoms",
       "titleKo": "석기삼국: 타임리프 삼국지",
       "titleEn": "Stone Three Kingdoms"
+    },
+    {
+      "slug": "taptap-hero",
+      "loungeId": "Taptap_Hero",
+      "titleKo": "탑탑 히어로",
+      "titleEn": "Taptap Hero"
+    },
+    {
+      "slug": "the-contract-of-blood",
+      "loungeId": "The_contract_of_Blood",
+      "titleKo": "피의 계약: 언데드",
+      "titleEn": "The Contract Of Blood"
+    },
+    {
+      "slug": "the-first-hunter-vanguard",
+      "loungeId": "The_First_Hunter_Vanguard",
+      "titleKo": "최초의 헌터: 뱅가드",
+      "titleEn": "The First Hunter Vanguard"
+    },
+    {
+      "slug": "the-last-chronicle",
+      "loungeId": "The_Last_Chronicle",
+      "titleKo": "마지막 연대기",
+      "titleEn": "The Last Chronicle"
+    },
+    {
+      "slug": "three-kingdoms-rise-of-warlords",
+      "loungeId": "Three_kingdoms_Rise_of_Warlords",
+      "titleKo": "삼국지: 군웅할거",
+      "titleEn": "Three Kingdoms Rise Of Warlords"
+    },
+    {
+      "slug": "tt-tiny-tales",
+      "loungeId": "TT_Tiny_Tales",
+      "titleKo": "TT: 타이니 테일즈",
+      "titleEn": "Tt Tiny Tales"
+    },
+    {
+      "slug": "vahns-quest-idlerpg",
+      "loungeId": "Vahns_Quest_IDLERPG",
+      "titleKo": "반의모험 : IDLE RPG",
+      "titleEn": "Vahns Quest Idlerpg"
+    },
+    {
+      "slug": "w-cross-world",
+      "loungeId": "W_CROSS_WORLD",
+      "titleKo": "더블유: 크로스월드",
+      "titleEn": "W Cross World"
     },
     {
       "slug": "wtbk",
@@ -213,22 +219,10 @@
       "titleEn": "Arcaine"
     },
     {
-      "slug": "neo-goddess-whispers-of-goddess",
-      "loungeId": "Neo_Goddess_Whispers_of_Goddess",
-      "titleKo": "네오 가디스: 여신의 속삭임",
-      "titleEn": "Neo Goddess Whispers Of Goddess"
-    },
-    {
       "slug": "ice-run",
       "loungeId": "Ice_Run",
       "titleKo": "다함께 돔황챠",
       "titleEn": "Ice_Run"
-    },
-    {
-      "slug": "lastarks",
-      "loungeId": "lastarks",
-      "titleKo": "라스트 아크: S",
-      "titleEn": "Lastarks"
     }
   ]
 }
