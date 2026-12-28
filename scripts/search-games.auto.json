@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-28T00:30:10.929Z",
+  "generatedAt": "2026-12-28T07:04:55.748Z",
   "games": [
     {
       "slug": "gundeulji-maso",
@@ -69,88 +69,10 @@
       "titleEn": "Dragoon Of The Wind"
     },
     {
-      "slug": "dungeon-dungeon",
-      "loungeId": "DungeonDungeon",
-      "titleKo": "던전던전",
-      "titleEn": "Dungeon Dungeon"
-    },
-    {
-      "slug": "dwarfidlerpg",
-      "loungeId": "Dwarfidlerpg",
-      "titleKo": "드워프 키우기 : 방치형RPG",
-      "titleEn": "Dwarfidlerpg"
-    },
-    {
-      "slug": "dx-awaken",
-      "loungeId": "dx_awaken",
-      "titleKo": "DX: 각성자들",
-      "titleEn": "Dx Awaken"
-    },
-    {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
       "titleEn": "Echocalypse Scarlet Covenant"
-    },
-    {
-      "slug": "eggmon",
-      "loungeId": "eggmon",
-      "titleKo": "에그몬 월드:저니",
-      "titleEn": "Eggmon"
-    },
-    {
-      "slug": "elfidle",
-      "loungeId": "elfidle",
-      "titleKo": "엘프키우기",
-      "titleEn": "Elfidle"
-    },
-    {
-      "slug": "eternal-three-kingdoms",
-      "loungeId": "Eternal_Three_Kingdoms",
-      "titleKo": "이터널삼국지",
-      "titleEn": "Eternal Three Kingdoms"
-    },
-    {
-      "slug": "fantasysamgook",
-      "loungeId": "fantasysamgook",
-      "titleKo": "판타지 삼국",
-      "titleEn": "Fantasysamgook"
-    },
-    {
-      "slug": "finalhunter",
-      "loungeId": "finalhunter",
-      "titleKo": "파이널 헌터",
-      "titleEn": "Finalhunter"
-    },
-    {
-      "slug": "fishclush",
-      "loungeId": "Fishclush",
-      "titleKo": "먹텐물꼬기",
-      "titleEn": "Fishclush"
-    },
-    {
-      "slug": "football-top-manager",
-      "loungeId": "Football_Top_Manager",
-      "titleKo": "풋볼 탑 매니저",
-      "titleEn": "Football Top Manager"
-    },
-    {
-      "slug": "fresh-rpg",
-      "loungeId": "FreshRPG",
-      "titleKo": "싱싱한RPG : 강남상어 키우기",
-      "titleEn": "Fresh Rpg"
-    },
-    {
-      "slug": "gaiam",
-      "loungeId": "GAIAM",
-      "titleKo": "가이아M",
-      "titleEn": "Gaiam"
-    },
-    {
-      "slug": "game-of-money",
-      "loungeId": "Game_Of_Money",
-      "titleKo": "대표님을 부탁해",
-      "titleEn": "Game Of Money"
     },
     {
       "slug": "weapon-master",
@@ -159,10 +81,40 @@
       "titleEn": "Weapon Master"
     },
     {
+      "slug": "goblin-slayer",
+      "loungeId": "Goblin_Slayer",
+      "titleKo": "고블린 슬레이어 키우기",
+      "titleEn": "Goblin Slayer"
+    },
+    {
+      "slug": "god-slayer",
+      "loungeId": "God_Slayer",
+      "titleKo": "갓 슬레이어",
+      "titleEn": "God Slayer"
+    },
+    {
+      "slug": "grim-soul",
+      "loungeId": "Grim_Soul",
+      "titleKo": "그림소울",
+      "titleEn": "Grim Soul"
+    },
+    {
+      "slug": "gumihomobile",
+      "loungeId": "gumihomobile",
+      "titleKo": "요신:구미호뎐",
+      "titleEn": "Gumihomobile"
+    },
+    {
       "slug": "idle-king",
       "loungeId": "IdleKing",
       "titleKo": "킹방치: 빵지의 제왕",
       "titleEn": "Idle King"
+    },
+    {
+      "slug": "jingyeok",
+      "loungeId": "Jingyeok",
+      "titleKo": "군주의 전쟁: 진격",
+      "titleEn": "Jingyeok"
     },
     {
       "slug": "kungfuchaos",
@@ -175,6 +127,18 @@
       "loungeId": "Langrisser_Sea_of_Sword",
       "titleKo": "랑그릿사: 검의 바다",
       "titleEn": "Langrisser Sea Of Sword"
+    },
+    {
+      "slug": "pirate",
+      "loungeId": "pirate",
+      "titleKo": "우당탕탕 해적단",
+      "titleEn": "Pirate"
+    },
+    {
+      "slug": "pixel-heroes-adventure",
+      "loungeId": "PixelHeroesAdventure",
+      "titleKo": "픽셀 히어로즈 어드벤처: MMORPG",
+      "titleEn": "Pixel Heroes Adventure"
     },
     {
       "slug": "play-together",
@@ -219,6 +183,12 @@
       "titleEn": "Star Of The Overlord"
     },
     {
+      "slug": "stellar-traveler",
+      "loungeId": "stellar_traveler",
+      "titleKo": "별빛 여행자",
+      "titleEn": "Stellar Traveler"
+    },
+    {
       "slug": "stone-three-kingdoms",
       "loungeId": "StoneThreeKingdoms",
       "titleKo": "석기삼국: 타임리프 삼국지",
@@ -243,10 +213,22 @@
       "titleEn": "Arcaine"
     },
     {
+      "slug": "neo-goddess-whispers-of-goddess",
+      "loungeId": "Neo_Goddess_Whispers_of_Goddess",
+      "titleKo": "네오 가디스: 여신의 속삭임",
+      "titleEn": "Neo Goddess Whispers Of Goddess"
+    },
+    {
       "slug": "ice-run",
       "loungeId": "Ice_Run",
       "titleKo": "다함께 돔황챠",
       "titleEn": "Ice_Run"
+    },
+    {
+      "slug": "lastarks",
+      "loungeId": "lastarks",
+      "titleKo": "라스트 아크: S",
+      "titleEn": "Lastarks"
     }
   ]
 }

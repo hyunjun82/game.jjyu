@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T06:39:16.479Z",
+  "generatedAt": "2026-12-28T07:30:54.155Z",
   "today": "2026-12-28",
-  "todayNew": 42,
+  "todayNew": 43,
   "totals": {
     "games": 563,
-    "codes": 8366,
-    "active": 1495,
+    "codes": 8367,
+    "active": 1496,
     "expired": 6871,
-    "withExpiry": 4785
+    "withExpiry": 4786
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-28",
-      "count": 42
+      "count": 43
     }
   ],
   "expiringSoon": [
@@ -466,9 +466,9 @@
       "total": 14
     },
     {
-      "slug": "dragon-traveler",
-      "active": 13,
-      "total": 114
+      "slug": "three-kingdoms-go",
+      "active": 14,
+      "total": 15
     }
   ],
   "noImage": 172
