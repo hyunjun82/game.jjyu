@@ -1,0 +1,41 @@
+{
+  "slug": "dakiseuteu-afk",
+  "titleEn": "dakiseuteu-afk",
+  "titleKo": "다키스트 AFK",
+  "image": null,
+  "source": "naver-search",
+  "howTo": "",
+  "updatedAt": "2026-12-29T15:27:35.771Z",
+  "codes": [
+    {
+      "code": "FROST2027",
+      "reward": "",
+      "expiry": "2027-02-15",
+      "postedAt": "2026-12-30",
+      "sourceUrl": "https://blog.naver.com/jonges_/224535855258",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "code": "PUMPKIN26",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-30",
+      "sourceUrl": "https://blog.naver.com/jonges_/224535855258",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "code": "WISH2027",
+      "reward": "",
+      "expiry": "2027-02-15",
+      "postedAt": "2026-12-30",
+      "sourceUrl": "https://blog.naver.com/jonges_/224535855258",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    }
+  ]
+}

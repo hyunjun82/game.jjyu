@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-29T10:08:18.061Z",
+  "updatedAt": "2026-12-29T15:14:10.002Z",
   "codes": [
     {
       "code": "PENTACAMPEAO",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "status": "active"
     },
     {
@@ -44,27 +44,7 @@
       "postedAt": "2026-12-19",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224522895176",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-29",
-      "status": "active"
-    },
-    {
-      "code": "WINTERWONDERFUL",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/jonges_/224521627728",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-29",
-      "status": "active"
-    },
-    {
-      "code": "SNOWBALLFIGHT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/jonges_/224521627728",
-      "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-29",
+      "lastSeen": "2026-12-30",
       "status": "active"
     },
     {
@@ -95,6 +75,26 @@
       "sourceUrl": "https://blog.naver.com/2014wlsdud/224524416967",
       "firstSeen": "2026-12-22",
       "lastSeen": "2026-12-22",
+      "status": "expired"
+    },
+    {
+      "code": "WINTERWONDERFUL",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/jonges_/224521627728",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-29",
+      "status": "expired"
+    },
+    {
+      "code": "SNOWBALLFIGHT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/jonges_/224521627728",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-29",
       "status": "expired"
     },
     {

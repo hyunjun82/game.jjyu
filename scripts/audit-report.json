@@ -1,28 +1,69 @@
 {
- "generatedAt": "2026-12-29T01:44:31.985Z",
+ "generatedAt": "2026-12-29T14:53:12.548Z",
  "window": "20261227~20261229",
- "lounges": 2477,
- "posts": 462,
- "couponPosts": 43,
+ "lounges": 2485,
+ "posts": 789,
+ "couponPosts": 56,
  "fixedTracked": [
-  "비스트 로드: The New Land | BL3HWL9UR | 🎉혜택 타임🎉",
-  "삼국지 GO! : 방치형 키우기 RPG | UPDATE1013 | [안내] 12월 31일(목) V1.0.13 업데이트 사전 안내",
-  "탑 히어로즈 | GB87ECA7E10 | DAY 5| 👑 옥빛의 충성심 노려볼까?",
-  "워라인: 스나이퍼 | RXNFKVQZLMP | 신규 쿠폰 1개 추가"
+  "9UP 프로야구 | redsheep9up | [이벤트] 정미년 특별 이벤트",
+  "검선귀환 | HPBDAY1211WJ, BDAYCELEBLATION, HAPBDAYSKYBLADE, 1STANNIVERSARY, 27SKYBLADEPREVIEW, HP12WKSKYBLADE, HPWINTTER2026, SKYBLADE202612 | 12월 30일 유운진군 업데이트 공지 (최신 쿠폰 코드 포함)",
+  "탑 히어로즈 | GB11F56EE7 | DAY 6| 🎁 공식 스토어 패키지 열렸다!",
+  "워라인: 스나이퍼 | TZWPKQXMVJR, VJQXKRNZBWF, WARLINEVNOBT, WARLINE2027, MKZQWFXRPTL | 최신 쿠폰코드 7개 총 정리",
+  "워라인: 스나이퍼 | VJQXKRNZBWF, TZWPKQXMVJR, WARLINEVNOBT, MKZQWFXRPTL | 신규쿠폰 4개 더 추가요!"
  ],
- "addedLounges": [
-  "태어나니 슬라임 (From_Slime) → /from-slime/ | MALANG"
- ],
+ "addedLounges": [],
  "labelOnly": [
+  "이사만루26 | 2026-12-29 | [이벤트] 키워드 쿠폰 이벤트 안내",
   "드래곤 나이트 키우기 : 방치형 RPG | 2026-12-27 | [안내] v7.0.0 업데이트 GM 노트",
+  "드림 가든: 추억의 힐링 경영 | 2026-12-29 | 💰【공식 포레스트 코인 충전 & 공식 패키지 플랫폼 오픈】💐",
+  "은하열차 키우기 | 2026-12-29 | 오픈 기념 쿠폰 안내",
   "은하열차 키우기 | 2026-12-27 | 은하열차 키우기 출시와 사전예약 보상 안내",
   "NBA 2K Mobile - 모바일 농구 게임 | 2026-12-28 | [이벤트] WEEKLY 49티어 카드 & 팀 리뷰 이벤트",
+  "올림포스X아스가르드 총력전 | 2026-12-30 | [EVENT] 새로운 한 해, 나만의 목표 세우기!",
   "OMG: 여신키우기 | 2026-12-29 | 👑최애 여신에게 응원 한마디!(12/29-1/3)",
+  "붉은 신화 : 나타 | 2026-12-30 | [EVENT] 새로운 한 해, 나만의 목표 세우기!",
   "스카이 어비스: 혈맹의 서약 | 2026-12-29 | [라운지 이벤트]주간 퀴즈 이벤트",
+  "다람쥐 키우기 | 2026-12-29 | 미지의 세계 오픈 기념 쿠폰 WORLD2027",
+  "패왕의별M | 2026-12-30 | [EVENT] 새로운 한 해, 나만의 목표 세우기!",
+  "석기삼국: 타임리프 삼국지 | 2026-12-30 | [EVENT] 새로운 한 해, 나만의 목표 세우기!",
+  "십이지천M The ONE | 2026-12-29 | 2026년 12월 30일 정기 점검(수정)",
   "연운 | 2026-12-28 | PC방에서 만나는 강호: 연운 × 피카플레이 이벤트 안내",
   "스카이 어비스(15) | 2026-12-29 | [가이드]게스트 계정 연동 안내",
   "스카이 어비스(15) | 2026-12-27 | [스카이 어비스(15)] FAQ 자주 묻는 질문",
   "이 용병단 머지: 디펜스 | 2026-12-28 | [이벤트] 올바른 길을 찾기 🔍 (12/28~1/4)"
  ],
- "imageOnly": []
+ "imageOnly": [
+  {
+   "game": "이사만루26",
+   "loungeId": "24manru3",
+   "feedId": 8637607,
+   "date": "2026-12-29",
+   "title": "[이벤트] 키워드 쿠폰 이벤트 안내",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjA0MzBfMjI0/MDAxNzc3NTM0NzcwNDY2.CSm8ZFCd0wT-k47m3MPt5FNZr1grZXpOpen5EUIt-vgg.WxHgEMfl930Wrauk3_KW7UgQKR3SQR3AQrTQq7CzEUIg.JPEG/event.jpg?type=w1678"
+   ]
+  },
+  {
+   "game": "은하열차 키우기",
+   "loungeId": "galaxyexpress",
+   "feedId": 8639926,
+   "date": "2026-12-29",
+   "title": "오픈 기념 쿠폰 안내",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjlfNTUg/MDAxNzk4NTUzNDY3MzY2.jpGb3vEW0R48bnxppcTqCVPX6EHpMewLgf1ZTHkUeyYg.51MrYq3kIgOujF8bM9zzg2Bxzjx2tQs82u_9ekDH7bcg.JPEG/01.jpg?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjlfMTAz/MDAxNzk4NTUzNDY4Mzk2.saI8N_X3qZdLZYCXGPPXQUe5rbPNA1oB2eaNKfhOEyAg.UAASXWY456oymMx2TBV1Zok3Ew1hI6m5pejq1YjVpzsg.PNG/02.png?type=w1678",
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjlfOTYg/MDAxNzk4NTUzNDY3MjM4.jl9my3utpiZ9H7B6bJC8TCVFCFnSmHvWlgiD0FEnxKog.oQdAwxGhbEQWdHXuzisFtARFmnbTX_eSZQgJT0EWt-8g.JPEG/03-df22bf2c.jpg?type=w1678"
+   ]
+  },
+  {
+   "game": "다람쥐 키우기",
+   "loungeId": "Squirrel_Sheriff",
+   "feedId": 8638699,
+   "date": "2026-12-29",
+   "title": "미지의 세계 오픈 기념 쿠폰 WORLD2027",
+   "images": [
+    "https://nng-phinf.pstatic.net/MjAyNjEyMjhfMjE3/MDAxNzk4NDM0MDg5NjMw.kvPujR_oQlCkkT46r7acVuJk8RjllILF1WiaSKqhvzUg.Y9Wjbmoi_LsCvyLbAe1_MUnH4pylbRrCbm1E0hGpk3sg.JPEG/%EA%B7%B8%EB%A6%BC12_%EC%BF%A0%ED%8F%B0.jpg?type=w1678"
+   ]
+  }
+ ]
 }
