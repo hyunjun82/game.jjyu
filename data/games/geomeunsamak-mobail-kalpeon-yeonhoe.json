@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-28T07:27:46.700Z",
+  "updatedAt": "2026-12-29T02:14:32.050Z",
   "codes": [
     {
       "code": "CALPHEON2026",
@@ -14,8 +14,8 @@
       "postedAt": "2026-12-14",
       "sourceUrl": "https://blog.naver.com/petmare/224515868508",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-28",
-      "status": "active"
+      "lastSeen": "2026-12-29",
+      "status": "expired"
     },
     {
       "code": "MEETAGENT",
@@ -24,8 +24,8 @@
       "postedAt": "2026-12-14",
       "sourceUrl": "https://blog.naver.com/petmare/224515868508",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-28",
-      "status": "active"
+      "lastSeen": "2026-12-29",
+      "status": "expired"
     },
     {
       "code": "NEWBDM2027",
@@ -34,8 +34,8 @@
       "postedAt": "2026-12-14",
       "sourceUrl": "https://blog.naver.com/petmare/224515868508",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-28",
-      "status": "active"
+      "lastSeen": "2026-12-29",
+      "status": "expired"
     },
     {
       "code": "MOREADVENTURES",
@@ -44,8 +44,8 @@
       "postedAt": "2026-12-14",
       "sourceUrl": "https://blog.naver.com/petmare/224515868508",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-28",
-      "status": "active"
+      "lastSeen": "2026-12-29",
+      "status": "expired"
     },
     {
       "code": "BETTERBDM",
@@ -54,8 +54,8 @@
       "postedAt": "2026-12-14",
       "sourceUrl": "https://blog.naver.com/petmare/224515868508",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-28",
-      "status": "active"
+      "lastSeen": "2026-12-29",
+      "status": "expired"
     },
     {
       "code": "THANKYOUALL2026",
@@ -64,8 +64,8 @@
       "postedAt": "2026-12-14",
       "sourceUrl": "https://blog.naver.com/petmare/224515868508",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-28",
-      "status": "active"
+      "lastSeen": "2026-12-29",
+      "status": "expired"
     }
   ]
 }

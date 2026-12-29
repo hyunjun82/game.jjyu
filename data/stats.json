@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-28T18:36:01.854Z",
+  "generatedAt": "2026-12-29T02:24:46.439Z",
   "today": "2026-12-29",
-  "todayNew": 11,
+  "todayNew": 38,
   "totals": {
-    "games": 563,
-    "codes": 8378,
-    "active": 1463,
-    "expired": 6915,
-    "withExpiry": 4791
+    "games": 565,
+    "codes": 8405,
+    "active": 1481,
+    "expired": 6924,
+    "withExpiry": 4797
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 11
+      "count": 38
     }
   ],
   "expiringSoon": [
@@ -101,12 +101,6 @@
     {
       "slug": "genshin-impact",
       "code": "gachafeed",
-      "expiry": "2026-12-29",
-      "days": 0
-    },
-    {
-      "slug": "genshin-impact",
-      "code": "TSARITSASCALLTOARMS",
       "expiry": "2026-12-29",
       "days": 0
     },
@@ -185,6 +179,12 @@
     {
       "slug": "samgukji-lords-war",
       "code": "1772-c2a556d70-1",
+      "expiry": "2026-12-29",
+      "days": 0
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB87ECA7E10",
       "expiry": "2026-12-29",
       "days": 0
     },
@@ -402,8 +402,8 @@
     },
     {
       "slug": "sonyeojeonseon2-mangmyeong",
-      "active": 20,
-      "total": 24
+      "active": 22,
+      "total": 26
     },
     {
       "slug": "aniimo",
@@ -446,6 +446,11 @@
       "total": 58
     },
     {
+      "slug": "three-kingdoms-go",
+      "active": 15,
+      "total": 16
+    },
+    {
       "slug": "whoa-adventurers",
       "active": 15,
       "total": 15
@@ -464,12 +469,7 @@
       "slug": "dragon-w",
       "active": 14,
       "total": 14
-    },
-    {
-      "slug": "three-kingdoms-go",
-      "active": 14,
-      "total": 15
     }
   ],
-  "noImage": 172
+  "noImage": 173
 }
