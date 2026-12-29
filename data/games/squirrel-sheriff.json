@@ -7,9 +7,18 @@
   "loungeId": "Squirrel_Sheriff",
   "sourceUrl": "https://game.naver.com/lounge/Squirrel_Sheriff/board/detail/8581435",
   "howTo": "",
-  "postCount": 7,
-  "updatedAt": "2026-12-29T02:41:17.221Z",
+  "postCount": 8,
+  "updatedAt": "2026-12-29T10:00:06.781Z",
   "codes": [
+    {
+      "code": "WORLD2027",
+      "reward": "",
+      "expiry": "2027-03-28",
+      "postedAt": "2026-11-23",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "status": "active"
+    },
     {
       "code": "2026PVP",
       "reward": "",
@@ -29,18 +38,18 @@
       "status": "active"
     },
     {
-      "code": "SIEGE1122",
+      "code": "LEGEND1116",
       "reward": "",
-      "expiry": "2026-12-21",
+      "expiry": "2026-12-14",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-29",
       "status": "expired"
     },
     {
-      "code": "LEGEND1116",
+      "code": "SIEGE1122",
       "reward": "",
-      "expiry": "2026-12-14",
+      "expiry": "2026-12-21",
       "postedAt": "2026-11-23",
       "firstSeen": "2026-11-24",
       "lastSeen": "2026-12-29",

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-29T03:02:24.080Z",
+  "generatedAt": "2026-12-29T10:22:41.992Z",
   "today": "2026-12-29",
-  "todayNew": 29,
+  "todayNew": 49,
   "totals": {
-    "games": 563,
-    "codes": 8396,
-    "active": 1474,
-    "expired": 6922,
-    "withExpiry": 4793
+    "games": 565,
+    "codes": 8416,
+    "active": 1491,
+    "expired": 6925,
+    "withExpiry": 4805
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-29",
-      "count": 29
+      "count": 49
     }
   ],
   "expiringSoon": [
@@ -367,12 +367,6 @@
       "code": "ZMQRQK7THD",
       "expiry": "2026-12-30",
       "days": 1
-    },
-    {
-      "slug": "soul-hunter-idle",
-      "code": "CR1225",
-      "expiry": "2026-12-30",
-      "days": 1
     }
   ],
   "topGames": [
@@ -393,7 +387,7 @@
     },
     {
       "slug": "genshin-impact",
-      "active": 26,
+      "active": 27,
       "total": 72
     },
     {
@@ -412,14 +406,14 @@
       "total": 26
     },
     {
+      "slug": "apex-girls",
+      "active": 19,
+      "total": 84
+    },
+    {
       "slug": "aniimo",
       "active": 18,
       "total": 20
-    },
-    {
-      "slug": "apex-girls",
-      "active": 18,
-      "total": 83
     },
     {
       "slug": "raas",

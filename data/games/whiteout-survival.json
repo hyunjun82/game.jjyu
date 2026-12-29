@@ -5,24 +5,24 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-29T02:44:39.911Z",
+  "updatedAt": "2026-12-29T10:03:39.815Z",
   "codes": [
-    {
-      "code": "Winter26",
-      "reward": "",
-      "expiry": "2027-01-06",
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/rumy97/224529739604",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-29",
-      "status": "active"
-    },
     {
       "code": "WINTER1219",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-24",
       "sourceUrl": "https://blog.naver.com/dorngenie/224528814472",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-29",
+      "status": "active"
+    },
+    {
+      "code": "Winter26",
+      "reward": "",
+      "expiry": "2027-01-06",
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/rumy97/224529739604",
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-29",
       "status": "active"
