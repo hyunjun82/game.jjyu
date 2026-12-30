@@ -2,14 +2,23 @@
   "slug": "raising-souls",
   "titleEn": "Raising Souls",
   "titleKo": "영혼 키우기 : 두 얼굴의 소녀들",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjlfMjY3/MDAxNzk4NTM1ODUyMjQ5.P-Ze-qmEA1iQiWlPD6HEECAI5BK55QsveSZJP9uGgXUg.6KJCxETEMKeBBnLkYaT0adir3f4g4Jf-DckvPEHGY9gg.PNG/%EB%AF%B8%EB%8B%88_%EB%B0%B0%EB%84%88_%EC%9D%B4%EB%B2%A4%ED%8A%B8.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMjM5/MDAxNzk4NjE3NzQzNzkw.JodM9vscfopVboGkhDw3W8W_GSNOfHGDjiSrMxfsgOwg.SuWIbAEN9aYZH5YaqqiTN9nuFAc_S3OPjYk4tBAWMHQg.PNG/%EB%AF%B8%EB%8B%88_%EB%B0%B0%EB%84%88_%EC%9D%B4%EB%B2%A4%ED%8A%B8.png",
   "source": "naver-lounge",
   "loungeId": "Raising_Souls",
-  "sourceUrl": "https://game.naver.com/lounge/Raising_Souls/board/detail/8638934",
+  "sourceUrl": "https://game.naver.com/lounge/Raising_Souls/board/detail/8642240",
   "howTo": "1. 채팅창 진입 2. /coupon 쿠폰 번호 입력 후 등록",
   "postCount": 32,
-  "updatedAt": "2026-12-30T03:15:22.148Z",
+  "updatedAt": "2026-12-30T11:06:59.748Z",
   "codes": [
+    {
+      "code": "SOUL-DASH",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "postedAt": "2026-12-30",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
     {
       "code": "SOUL-RUSH",
       "reward": "",

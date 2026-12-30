@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T03:40:50.098Z",
+  "generatedAt": "2026-12-30T11:32:58.544Z",
   "today": "2026-12-30",
-  "todayNew": 32,
+  "todayNew": 42,
   "totals": {
     "games": 567,
-    "codes": 8448,
-    "active": 1469,
-    "expired": 6979,
-    "withExpiry": 4819
+    "codes": 8458,
+    "active": 1485,
+    "expired": 6973,
+    "withExpiry": 4828
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 32
+      "count": 42
     }
   ],
   "expiringSoon": [
@@ -391,14 +391,14 @@
       "total": 32
     },
     {
+      "slug": "genshin-impact",
+      "active": 23,
+      "total": 72
+    },
+    {
       "slug": "rodeu",
       "active": 23,
       "total": 31
-    },
-    {
-      "slug": "genshin-impact",
-      "active": 22,
-      "total": 72
     },
     {
       "slug": "sonyeojeonseon2-mangmyeong",

@@ -5,14 +5,34 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-30T03:28:15.700Z",
+  "updatedAt": "2026-12-30T11:19:29.662Z",
   "codes": [
     {
-      "code": "n4xkXb7wd",
+      "code": "WINTER1220",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-20",
-      "sourceUrl": "https://blog.naver.com/riwen/224524119658",
+      "postedAt": "2026-12-25",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224530741340",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "code": "UPDATE1219",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-25",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224530741340",
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "code": "WEEWOO2GETHER",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-25",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224530741340",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-30",
       "status": "active"
@@ -21,14 +41,14 @@
       "code": "VIP1219",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-20",
-      "sourceUrl": "https://blog.naver.com/riwen/224524119658",
+      "postedAt": "2026-12-25",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224530741340",
       "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-30",
       "status": "active"
     },
     {
-      "code": "WEEWOO2GETHER",
+      "code": "n4xkXb7wd",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-20",
@@ -52,7 +72,7 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-12-30",
       "status": "active"
@@ -62,18 +82,8 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-25",
-      "sourceUrl": "https://blog.naver.com/jonges_/224530736144",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224530741340",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "code": "SAYHIHI",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
-      "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-30",
       "status": "active"
     },
@@ -82,7 +92,17 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "code": "SAYHIHI",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-01",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-30",
       "status": "active"
@@ -92,7 +112,7 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-25",
-      "sourceUrl": "https://blog.naver.com/jonges_/224530736144",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224530741340",
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-12-30",
       "status": "active"
@@ -134,26 +154,6 @@
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-30",
-      "status": "expired"
-    },
-    {
-      "code": "UPDATE1219",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
-      "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-30",
-      "status": "expired"
-    },
-    {
-      "code": "WINTER1220",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/danbong23/224503773897",
-      "firstSeen": "2026-12-20",
       "lastSeen": "2026-12-30",
       "status": "expired"
     },

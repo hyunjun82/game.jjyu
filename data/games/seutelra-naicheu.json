@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-30T03:35:31.363Z",
+  "updatedAt": "2026-12-30T11:27:18.864Z",
   "codes": [
     {
       "code": "STELLANDR1225",
@@ -38,6 +38,16 @@
       "status": "active"
     },
     {
+      "code": "STELLAGIFT",
+      "reward": "",
+      "expiry": "2027-01-12",
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/ssuggest1/224533952572",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
+    {
       "code": "언제까지",
       "reward": "",
       "expiry": null,
@@ -55,16 +65,6 @@
       "sourceUrl": "https://blog.naver.com/jjsabu/224511231301",
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-26",
-      "status": "expired"
-    },
-    {
-      "code": "STELLAGIFT",
-      "reward": "",
-      "expiry": "2026-12-13",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224507007513",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-30",
       "status": "expired"
     },
     {
