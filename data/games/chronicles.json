@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-30T00:16:58.683Z",
+  "updatedAt": "2026-12-30T03:39:12.954Z",
   "codes": [
     {
       "code": "SMILES27SUMN",
@@ -18,24 +18,24 @@
       "status": "active"
     },
     {
-      "code": "DEC26REWARDS",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/bb6888/224516133417",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-30",
-      "status": "expired"
-    },
-    {
       "code": "DECSW2026Y5P",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-14",
-      "sourceUrl": "https://blog.naver.com/bb6888/224516133417",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-30",
+      "sourceUrl": "https://blog.naver.com/jonges_/224535861776",
       "firstSeen": "2026-12-21",
       "lastSeen": "2026-12-30",
-      "status": "expired"
+      "status": "active"
+    },
+    {
+      "code": "DEC26REWARDS",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-30",
+      "sourceUrl": "https://blog.naver.com/jonges_/224535861776",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-30",
+      "status": "active"
     },
     {
       "code": "20EOSEOOSEYOSWC26",

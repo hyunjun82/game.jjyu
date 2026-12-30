@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T00:25:48.017Z",
+  "generatedAt": "2026-12-30T03:40:50.098Z",
   "today": "2026-12-30",
-  "todayNew": 25,
+  "todayNew": 32,
   "totals": {
     "games": 567,
-    "codes": 8441,
-    "active": 1459,
-    "expired": 6982,
-    "withExpiry": 4814
+    "codes": 8448,
+    "active": 1469,
+    "expired": 6979,
+    "withExpiry": 4819
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-30",
-      "count": 25
+      "count": 32
     }
   ],
   "expiringSoon": [
@@ -396,14 +396,14 @@
       "total": 31
     },
     {
+      "slug": "genshin-impact",
+      "active": 22,
+      "total": 72
+    },
+    {
       "slug": "sonyeojeonseon2-mangmyeong",
       "active": 22,
       "total": 26
-    },
-    {
-      "slug": "genshin-impact",
-      "active": 20,
-      "total": 72
     },
     {
       "slug": "apex-girls",
@@ -441,6 +441,11 @@
       "total": 67
     },
     {
+      "slug": "busy-savior",
+      "active": 15,
+      "total": 50
+    },
+    {
       "slug": "dungeon-hunter6-awakening",
       "active": 15,
       "total": 58
@@ -454,11 +459,6 @@
       "slug": "whoa-adventurers",
       "active": 15,
       "total": 15
-    },
-    {
-      "slug": "busy-savior",
-      "active": 14,
-      "total": 49
     },
     {
       "slug": "byeolbyeol-hero",
