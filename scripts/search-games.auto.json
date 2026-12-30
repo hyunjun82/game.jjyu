@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-30T11:04:58.371Z",
+  "generatedAt": "2026-12-30T18:39:44.023Z",
   "games": [
     {
       "slug": "gundeulji-maso",
@@ -27,12 +27,6 @@
       "titleEn": "Shadowverse Worlds Beyond"
     },
     {
-      "slug": "tales-runner-rpg",
-      "loungeId": "TalesRunnerRPG",
-      "titleKo": "테일즈런너RPG",
-      "titleEn": "Tales Runner Rpg"
-    },
-    {
       "slug": "torchlight-infinite-kr",
       "loungeId": "Torchlight_Infinite",
       "titleKo": "토치라이트: 인피니트",
@@ -45,10 +39,10 @@
       "titleEn": "monsterhunteroutlanders"
     },
     {
-      "slug": "finalhunter",
-      "loungeId": "finalhunter",
-      "titleKo": "파이널 헌터",
-      "titleEn": "Finalhunter"
+      "slug": "tales-runner-rpg",
+      "loungeId": "TalesRunnerRPG",
+      "titleKo": "테일즈런너RPG",
+      "titleEn": "Tales Runner Rpg"
     },
     {
       "slug": "oops-tomb-raid",
@@ -81,12 +75,6 @@
       "titleEn": "Dragoon Of The Wind"
     },
     {
-      "slug": "dungeonand-breaker",
-      "loungeId": "DungeonandBreaker",
-      "titleKo": "던전앤브레이커",
-      "titleEn": "Dungeonand Breaker"
-    },
-    {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
@@ -117,82 +105,76 @@
       "titleEn": "Langrisser Sea Of Sword"
     },
     {
-      "slug": "magical-ink",
-      "loungeId": "Magical_Ink",
-      "titleKo": "마법의 잉크",
-      "titleEn": "Magical Ink"
+      "slug": "moris-nightmare-hide-and-seek-multi",
+      "loungeId": "Moris_Nightmare_Hide_and_seek_Multi",
+      "titleKo": "공포의 술래잡기",
+      "titleEn": "Moris Nightmare Hide And Seek Multi"
     },
     {
-      "slug": "marvel-rivals",
-      "loungeId": "Marvel_Rivals",
-      "titleKo": "마블 라이벌즈",
-      "titleEn": "Marvel Rivals"
+      "slug": "mushroom-hero",
+      "loungeId": "mushroom_hero",
+      "titleKo": "버섯 키우기: 머쉬룸 히어로",
+      "titleEn": "Mushroom Hero"
     },
     {
-      "slug": "mecha-break",
-      "loungeId": "Mecha_BREAK",
-      "titleKo": "메카 브레이크",
-      "titleEn": "Mecha Break"
+      "slug": "my-little-paradise",
+      "loungeId": "MY_LITTLE_PARADISE",
+      "titleKo": "마이 리틀 파라다이스",
+      "titleEn": "My Little Paradise"
     },
     {
-      "slug": "meow-knights",
-      "loungeId": "Meow_Knights",
-      "titleKo": "냥이 기사단 키우기: 방치형 RPG",
-      "titleEn": "Meow Knights"
+      "slug": "mzsamguk",
+      "loungeId": "MZSAMGUK",
+      "titleKo": "MZ삼국지",
+      "titleEn": "Mzsamguk"
     },
     {
-      "slug": "metempsychosis",
-      "loungeId": "metempsychosis",
-      "titleKo": "메템사이코시스",
-      "titleEn": "Metempsychosis"
+      "slug": "neural-cloud",
+      "loungeId": "Neural_Cloud",
+      "titleKo": "뉴럴 클라우드",
+      "titleEn": "Neural Cloud"
     },
     {
-      "slug": "midnight-ghost-tales",
-      "loungeId": "midnight_ghost_tales",
-      "titleKo": "심야귀담",
-      "titleEn": "Midnight Ghost Tales"
+      "slug": "the-tale-of-five-kingdoms2",
+      "loungeId": "THE_TALE_OF_FIVE_KINGDOMS2",
+      "titleKo": "다섯 왕국 이야기2",
+      "titleEn": "The Tale Of Five Kingdoms2"
     },
     {
-      "slug": "mir2-bounty",
-      "loungeId": "Mir2_Bounty",
-      "titleKo": "묵청대도: 바운티",
-      "titleEn": "Mir2 Bounty"
+      "slug": "ninety-thousand-acres",
+      "loungeId": "NINETY_THOUSAND_ACRES",
+      "titleKo": "9만 에이커",
+      "titleEn": "Ninety Thousand Acres"
     },
     {
-      "slug": "mir2-rise-of-sabuk",
-      "loungeId": "Mir2_Rise_of_Sabuk",
-      "titleKo": "묵청대도: 깨어난 사북성",
-      "titleEn": "Mir2 Rise Of Sabuk"
+      "slug": "ninja-must-die",
+      "loungeId": "Ninja_Must_Die",
+      "titleKo": "닌자 머스트 다이",
+      "titleEn": "Ninja Must Die"
     },
     {
-      "slug": "mnlkr",
-      "loungeId": "mnlkr",
-      "titleKo": "머지데이 나잇 라이브",
-      "titleEn": "Mnlkr"
+      "slug": "ordinaryday",
+      "loungeId": "ordinaryday",
+      "titleKo": "평범한날 : 청하구 편",
+      "titleEn": "Ordinaryday"
     },
     {
-      "slug": "moeverse-live",
-      "loungeId": "MOEVERSE_LIVE",
-      "titleKo": "모에버스:라이브",
-      "titleEn": "Moeverse Live"
+      "slug": "immortal-soul",
+      "loungeId": "Immortal_Soul",
+      "titleKo": "이모탈 소울",
+      "titleEn": "Immortal Soul"
     },
     {
-      "slug": "monstage",
-      "loungeId": "Monstage",
-      "titleKo": "몬스테이지",
-      "titleEn": "Monstage"
+      "slug": "passion-rpg",
+      "loungeId": "PassionRPG",
+      "titleKo": "열정RPG",
+      "titleEn": "Passion Rpg"
     },
     {
-      "slug": "monster-never-cry",
-      "loungeId": "Monster_Never_Cry",
-      "titleKo": "마왕만만세",
-      "titleEn": "Monster Never Cry"
-    },
-    {
-      "slug": "fellow-moon",
-      "loungeId": "FellowMoon",
-      "titleKo": "신월동행",
-      "titleEn": "Fellow Moon"
+      "slug": "path-of-rising",
+      "loungeId": "Path_Of_Rising",
+      "titleKo": "패스 오브 라이징",
+      "titleEn": "Path Of Rising"
     },
     {
       "slug": "play-together",
@@ -265,12 +247,6 @@
       "loungeId": "Ice_Run",
       "titleKo": "다함께 돔황챠",
       "titleEn": "Ice_Run"
-    },
-    {
-      "slug": "king-challenge",
-      "loungeId": "KingChallenge",
-      "titleKo": "킹챌린지",
-      "titleEn": "King Challenge"
     }
   ]
 }

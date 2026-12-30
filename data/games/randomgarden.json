@@ -8,15 +8,33 @@
   "sourceUrl": "https://game.naver.com/lounge/randomgarden/board/detail/8507259",
   "howTo": "쿠폰 이름 쿠폰 내역 randomgarden 정령 소환권 20장 RANDOMGARDEN2",
   "postCount": 6,
-  "updatedAt": "2026-12-30T11:11:22.600Z",
+  "updatedAt": "2026-12-30T18:45:42.208Z",
   "codes": [
+    {
+      "code": "bye26",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
+    },
+    {
+      "code": "byebye26",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-25",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
+    },
     {
       "code": "bye2026",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-25",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -25,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-11-25",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -61,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-11-25",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -70,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-11-25",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -79,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-11-25",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -88,7 +106,7 @@
       "expiry": null,
       "postedAt": "2026-11-25",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {

@@ -8,25 +8,25 @@
   "sourceUrl": "https://game.naver.com/lounge/Doodle_Magic_Wizard_vs_Slime/board/detail/8628670",
   "howTo": "",
   "postCount": 6,
-  "updatedAt": "2026-12-30T11:10:39.755Z",
+  "updatedAt": "2026-12-30T18:45:03.646Z",
   "codes": [
-    {
-      "code": "6DVPLG",
-      "reward": "",
-      "expiry": "2026-12-30",
-      "postedAt": "2026-12-26",
-      "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
     {
       "code": "MERRY26",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "active"
+    },
+    {
+      "code": "6DVPLG",
+      "reward": "",
+      "expiry": "2026-12-30",
+      "postedAt": "2026-12-26",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
     },
     {
       "code": "2UK6CN",
@@ -34,7 +34,7 @@
       "expiry": "2026-12-23",
       "postedAt": "2026-12-19",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -43,7 +43,7 @@
       "expiry": "2026-12-16",
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -52,7 +52,7 @@
       "expiry": "2026-12-09",
       "postedAt": "2026-12-05",
       "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -124,7 +124,7 @@
       "expiry": null,
       "postedAt": "2023-11-14",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
