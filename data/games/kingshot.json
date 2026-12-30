@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-29T15:14:49.318Z",
+  "updatedAt": "2026-12-30T00:06:48.114Z",
   "codes": [
     {
       "code": "n4xkXb7wd",
@@ -52,7 +52,7 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-11-29",
       "lastSeen": "2026-12-30",
       "status": "active"
@@ -61,19 +61,9 @@
       "code": "KS27TGS",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224529589293",
+      "postedAt": "2026-12-25",
+      "sourceUrl": "https://blog.naver.com/jonges_/224530736144",
       "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "code": "SAYHIHI",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
-      "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-30",
       "status": "active"
     },
@@ -82,7 +72,17 @@
       "reward": "",
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224499029693",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
+      "firstSeen": "2026-11-22",
+      "lastSeen": "2026-12-30",
+      "status": "active"
+    },
+    {
+      "code": "SAYHIHI",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-01",
+      "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-11-22",
       "lastSeen": "2026-12-30",
       "status": "active"
@@ -91,8 +91,8 @@
       "code": "FORTHEKINGDOM",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224529589293",
+      "postedAt": "2026-12-25",
+      "sourceUrl": "https://blog.naver.com/jonges_/224530736144",
       "firstSeen": "2026-11-06",
       "lastSeen": "2026-12-30",
       "status": "active"
@@ -114,7 +114,7 @@
       "postedAt": "2026-12-01",
       "sourceUrl": "https://blog.naver.com/jonges_/224499023013",
       "firstSeen": "2026-10-06",
-      "lastSeen": "2026-12-26",
+      "lastSeen": "2026-12-30",
       "status": "active"
     },
     {
