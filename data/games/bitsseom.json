@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-30T11:22:39.655Z",
+  "updatedAt": "2026-12-30T23:54:57.364Z",
   "codes": [
+    {
+      "code": "WELLCOME30",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-31",
+      "sourceUrl": "https://blog.naver.com/saaszzas6/224537020706",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "HIBIT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/eunddockddock/224534534190",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
     {
       "code": "NMQGCOQKUA",
       "reward": "",
@@ -74,7 +94,7 @@
       "postedAt": "2026-12-07",
       "sourceUrl": "https://blog.naver.com/vitamin2230/224507344572",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {

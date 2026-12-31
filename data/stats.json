@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-30T19:13:22.495Z",
+  "generatedAt": "2026-12-31T00:13:09.120Z",
   "today": "2026-12-31",
-  "todayNew": 8,
+  "todayNew": 29,
   "totals": {
-    "games": 567,
-    "codes": 8466,
-    "active": 1423,
-    "expired": 7043,
-    "withExpiry": 4833
+    "games": 569,
+    "codes": 8487,
+    "active": 1431,
+    "expired": 7056,
+    "withExpiry": 4841
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 8
+      "count": 29
     }
   ],
   "expiringSoon": [
@@ -89,6 +89,12 @@
     {
       "slug": "aiheobeu",
       "code": "IHERBHYUNDAI",
+      "expiry": "2026-12-31",
+      "days": 0
+    },
+    {
+      "slug": "aion2",
+      "code": "AION2-NC",
       "expiry": "2026-12-31",
       "days": 0
     },
@@ -361,12 +367,6 @@
       "code": "mihomihobongsik",
       "expiry": "2026-12-31",
       "days": 0
-    },
-    {
-      "slug": "byeolbyeol-hero",
-      "code": "visitbbh100",
-      "expiry": "2026-12-31",
-      "days": 0
     }
   ],
   "topGames": [
@@ -391,14 +391,14 @@
       "total": 32
     },
     {
-      "slug": "genshin-impact",
-      "active": 23,
-      "total": 72
-    },
-    {
       "slug": "rodeu",
       "active": 23,
       "total": 31
+    },
+    {
+      "slug": "genshin-impact",
+      "active": 22,
+      "total": 73
     },
     {
       "slug": "apex-girls",
@@ -471,5 +471,5 @@
       "total": 30
     }
   ],
-  "noImage": 175
+  "noImage": 176
 }

@@ -5,28 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-30T11:30:25.638Z",
+  "updatedAt": "2026-12-31T00:02:59.835Z",
   "codes": [
-    {
-      "code": "LASTSONGOFLIFE",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224521647544",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "code": "ShiningNikkiSlays",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224521647544",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
     {
       "code": "HBDNIKKI261206",
       "reward": "",
@@ -34,8 +14,28 @@
       "postedAt": "2026-12-17",
       "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224520441366",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "active"
+    },
+    {
+      "code": "ShiningNikkiSlays",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224520441366",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "LASTSONGOFLIFE",
+      "reward": "",
+      "expiry": "2026-12-20",
+      "postedAt": "2026-12-17",
+      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224520441366",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
     }
   ]
 }

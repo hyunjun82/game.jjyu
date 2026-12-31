@@ -5,24 +5,24 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-30T11:32:28.086Z",
+  "updatedAt": "2026-12-31T00:04:57.641Z",
   "codes": [
-    {
-      "code": "CHEERS1120",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-27",
-      "sourceUrl": "https://blog.naver.com/shfks888/224532424389",
-      "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
     {
       "code": "FIESTA2026",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-04",
       "sourceUrl": "https://blog.naver.com/dpfvlfxm/224504450076",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
+    },
+    {
+      "code": "CHEERS1120",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-27",
+      "sourceUrl": "https://blog.naver.com/shfks888/224532424389",
       "firstSeen": "2026-12-27",
       "lastSeen": "2026-12-30",
       "status": "expired"

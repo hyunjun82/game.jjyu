@@ -8,17 +8,8 @@
   "sourceUrl": "https://game.naver.com/lounge/pixelhero/board/detail/8528701",
   "howTo": "1.인게임 왼쪽 상단 프로필 클릭 2.유저정보 화면에서 [쿠폰] 버튼을 클릭 3.쿠폰 입력창에 쿠폰 코드 입력 생일 축하드려요~",
   "postCount": null,
-  "updatedAt": "2026-12-30T18:41:12.312Z",
+  "updatedAt": "2026-12-31T00:07:17.036Z",
   "codes": [
-    {
-      "code": "HBD2612",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-01",
-      "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-31",
-      "status": "active"
-    },
     {
       "code": "Hera0319",
       "reward": "",
@@ -26,8 +17,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "pixelhero",
@@ -36,8 +27,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "Valkyrie0128",
@@ -46,8 +37,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "Groot0201",
@@ -56,8 +47,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "Jin0203",
@@ -66,8 +57,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "Happy0210",
@@ -76,8 +67,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "Casandra0218",
@@ -86,8 +77,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "Cecilia0219",
@@ -96,8 +87,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "Gill0222",
@@ -106,8 +97,17 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/jonges_/224532872426",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-29",
-      "status": "expired"
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "HBD2612",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-01",
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "HBD2611",

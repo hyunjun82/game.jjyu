@@ -5,56 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-30T11:16:06.223Z",
+  "updatedAt": "2026-12-30T23:48:26.446Z",
   "codes": [
     {
       "code": "CRLOYLOYKRATHONG",
       "reward": "",
       "expiry": "2026-12-31",
-      "postedAt": "2026-12-30",
+      "postedAt": "2026-12-31",
       "sourceUrl": "https://blog.naver.com/dbs_jln/224536569607",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "code": "2MSUBSCRIBERSCRK",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "code": "KDHXCRK2026",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "code": "TODEARESTFROMIHWAN",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
-      "firstSeen": "2026-10-04",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
-      "code": "DEVNOW2026THANKU",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
-      "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "status": "active"
     },
     {
@@ -65,6 +25,36 @@
       "sourceUrl": "https://blog.naver.com/riwen/224468459791",
       "firstSeen": "2026-11-15",
       "lastSeen": "2026-12-02",
+      "status": "expired"
+    },
+    {
+      "code": "2MSUBSCRIBERSCRK",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
+    },
+    {
+      "code": "KDHXCRK2026",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
+    },
+    {
+      "code": "TODEARESTFROMIHWAN",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
+      "firstSeen": "2026-10-04",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -185,6 +175,16 @@
       "sourceUrl": "https://blog.naver.com/wkdenddl1/224426812625",
       "firstSeen": "2026-10-04",
       "lastSeen": "2026-10-29",
+      "status": "expired"
+    },
+    {
+      "code": "DEVNOW2026THANKU",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224518845958",
+      "firstSeen": "2026-10-03",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
