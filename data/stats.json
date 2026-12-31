@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T06:44:36.066Z",
+  "generatedAt": "2026-12-31T07:22:34.993Z",
   "today": "2026-12-31",
-  "todayNew": 73,
+  "todayNew": 68,
   "totals": {
     "games": 569,
-    "codes": 8531,
-    "active": 1510,
+    "codes": 8526,
+    "active": 1505,
     "expired": 7021,
-    "withExpiry": 4870
+    "withExpiry": 4866
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 73
+      "count": 68
     }
   ],
   "expiringSoon": [
@@ -377,8 +377,8 @@
     },
     {
       "slug": "soul-eater-idle",
-      "active": 40,
-      "total": 48
+      "active": 36,
+      "total": 44
     },
     {
       "slug": "afk-arena",
