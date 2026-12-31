@@ -1,0 +1,31 @@
+{
+  "slug": "monster-must-die",
+  "titleEn": "Monster_Must_Die",
+  "titleKo": "괴물은 죽어야 해",
+  "image": null,
+  "source": "naver-search",
+  "howTo": "",
+  "updatedAt": "2026-12-31T14:52:52.372Z",
+  "codes": [
+    {
+      "code": "MONSTER666",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/amuletbox/224521226722",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "MONSTER777",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/amuletbox/224521226722",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    }
+  ]
+}

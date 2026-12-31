@@ -7,8 +7,8 @@
   "loungeId": "Dragon_Traveler",
   "sourceUrl": "https://game.naver.com/lounge/Dragon_Traveler/board/detail/8644783",
   "howTo": "",
-  "postCount": 73,
-  "updatedAt": "2026-12-31T06:58:10.245Z",
+  "postCount": 76,
+  "updatedAt": "2026-12-31T14:57:01.668Z",
   "codes": [
     {
       "code": "DT1STBONUS",
@@ -42,6 +42,15 @@
       "reward": "",
       "expiry": "2027-01-28",
       "postedAt": "2026-12-30",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "hattrick",
+      "reward": "",
+      "expiry": "2027-01-12",
+      "postedAt": "2026-12-29",
       "firstSeen": "2026-12-31",
       "lastSeen": "2026-12-31",
       "status": "active"
@@ -125,7 +134,7 @@
       "postedAt": "2026-12-17",
       "firstSeen": "2026-12-17",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "EarthMother",
@@ -134,7 +143,7 @@
       "postedAt": "2026-12-16",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "HotSpring",
@@ -162,6 +171,15 @@
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-12-31",
       "status": "active"
+    },
+    {
+      "code": "YDSSXJNJSHW",
+      "reward": "",
+      "expiry": "2026-12-29",
+      "postedAt": "2026-12-14",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "expired"
     },
     {
       "code": "Insatiable",

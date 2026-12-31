@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Max_Level_Idle/board/detail/8626385",
   "howTo": "게임 화면 오른쪽 위 메뉴의 [설정 → 쿠폰]에서 쿠폰 코드를 입력하시면 보상이 우편함으로 지급됩니다. ※ 쿠폰 코드는 띄어쓰기 없이 붙여 쓰셔야 정상 반영이 됩니다. ※",
   "postCount": 123,
-  "updatedAt": "2026-12-31T06:55:24.282Z",
+  "updatedAt": "2026-12-31T14:54:20.411Z",
   "codes": [
     {
       "code": "MAXMASBIGGIFT",
@@ -17,7 +17,7 @@
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "SEASONDECCHRI2",
@@ -71,7 +71,7 @@
       "postedAt": "2026-03-19",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "UPUPMAX",
@@ -81,7 +81,7 @@
       "postedAt": "2026-03-19",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "THANKYOUMAX",
@@ -91,7 +91,7 @@
       "postedAt": "2026-03-19",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "2NDANNIVERSARYD1",

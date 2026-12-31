@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/whoaadventurers/board/detail/8622962",
   "howTo": "Step1. 메인화면 왼쪽 상단의 프로필 아이콘 Step2. 중앙 하단의 [설정] 버튼 Step3. 왼쪽 하단의 [교환코드] 버튼 Step4. 쿠폰(교환코드) 입력 후 확인 버튼",
   "postCount": 1101,
-  "updatedAt": "2026-12-31T06:55:05.707Z",
+  "updatedAt": "2026-12-31T14:54:01.300Z",
   "codes": [
     {
       "code": "Christmas26",
@@ -35,7 +35,7 @@
       "postedAt": "2026-10-31",
       "firstSeen": "2026-10-31",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "Korean26",
@@ -44,7 +44,7 @@
       "postedAt": "2026-10-09",
       "firstSeen": "2026-10-09",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "autumn26",
@@ -53,7 +53,7 @@
       "postedAt": "2026-09-25",
       "firstSeen": "2026-09-25",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "moon26",
@@ -62,7 +62,7 @@
       "postedAt": "2026-09-25",
       "firstSeen": "2026-09-25",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "joywhoa",
@@ -71,7 +71,7 @@
       "postedAt": "2026-03-20",
       "firstSeen": "2026-09-18",
       "lastSeen": "2026-11-13",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "Football26",
@@ -80,7 +80,7 @@
       "postedAt": "2026-06-19",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "Korea2026",
@@ -89,7 +89,7 @@
       "postedAt": "2026-06-13",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "family05",
@@ -98,7 +98,7 @@
       "postedAt": "2026-05-08",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "whoa58",
@@ -107,7 +107,7 @@
       "postedAt": "2026-05-08",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "children26",
@@ -116,7 +116,7 @@
       "postedAt": "2026-05-05",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "guide123",
@@ -125,7 +125,7 @@
       "postedAt": "2026-04-30",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "whoa1234",
@@ -134,7 +134,7 @@
       "postedAt": "2026-03-20",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-11-13",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "whoa777",
@@ -143,7 +143,7 @@
       "postedAt": "2026-03-20",
       "firstSeen": "2026-09-13",
       "lastSeen": "2026-11-13",
-      "status": "active"
+      "status": "expired"
     }
   ]
 }

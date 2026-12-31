@@ -2,14 +2,23 @@
   "slug": "heros-land-m",
   "titleEn": "Heros Land M",
   "titleKo": "히어로 랜드M",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfNDgg/MDAxNzk4MTY3ODU5NzA4.rGquOP0E0cv69xJuG0XFHBp30jile2huzQzVXfjVyRIg.WeJyrLBe8REaO7P4dnMpxf2SfvSnJsit-CzZvGpZIMkg.PNG/image-1798167140436.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfMjY4/MDAxNzk4NzExNzE0NDMz.46P4q7ljTNjQlWz-ofg0R_NS5GKWC_wOw10DXWUWRosg.n_vHQKPx2qOtDlFk8Yn3NI16XwjoYhvk-ZLoj2UQWIAg.PNG/%E6%97%A0%E7%81%AF%E7%AC%BC%E7%89%88.png",
   "source": "naver-lounge",
   "loungeId": "HerosLandM",
-  "sourceUrl": "https://game.naver.com/lounge/HerosLandM/board/detail/8626073",
+  "sourceUrl": "https://game.naver.com/lounge/HerosLandM/board/detail/8646332",
   "howTo": "",
-  "postCount": 23,
-  "updatedAt": "2026-12-31T06:57:31.677Z",
+  "postCount": 24,
+  "updatedAt": "2026-12-31T14:56:25.804Z",
   "codes": [
+    {
+      "code": "Up7WFHaC",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
     {
       "code": "mxUDUT7k",
       "reward": "",
@@ -35,7 +44,7 @@
       "postedAt": "2026-12-03",
       "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-31",
-      "status": "active"
+      "status": "expired"
     },
     {
       "code": "HLM807kr",

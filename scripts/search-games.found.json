@@ -914,6 +914,19 @@
       "titleKo": "나무를 베고 알을 키우자",
       "titleEn": "namureul-bego-aleul-kiuja",
       "found": "2026-12-31"
+    },
+    {
+      "slug": "pikselseulraeswi",
+      "titleKo": "픽셀슬래쉬",
+      "titleEn": "pikselseulraeswi",
+      "found": "2026-12-31"
+    },
+    {
+      "slug": "monster-must-die",
+      "titleKo": "괴물은 죽어야 해",
+      "titleEn": "Monster_Must_Die",
+      "loungeId": "Monster_Must_Die",
+      "found": "2026-12-31"
     }
   ],
   "rejected": [

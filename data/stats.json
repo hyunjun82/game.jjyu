@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T07:22:34.993Z",
-  "today": "2026-12-31",
-  "todayNew": 68,
+  "generatedAt": "2026-12-31T15:00:32.107Z",
+  "today": "2027-01-01",
+  "todayNew": 0,
   "totals": {
-    "games": 569,
-    "codes": 8526,
-    "active": 1505,
-    "expired": 7021,
-    "withExpiry": 4866
+    "games": 574,
+    "codes": 8576,
+    "active": 1142,
+    "expired": 7434,
+    "withExpiry": 4882
   },
   "newByDate": [
     {
@@ -64,321 +64,316 @@
     },
     {
       "date": "2026-12-31",
-      "count": 68
+      "count": 118
     }
   ],
   "expiringSoon": [
     {
-      "slug": "9-up-probaseball",
-      "code": "kinggwakbeen",
-      "expiry": "2026-12-31",
-      "days": 0
-    },
-    {
-      "slug": "acecraft",
-      "code": "JOLLY2026",
-      "expiry": "2026-12-31",
-      "days": 0
-    },
-    {
-      "slug": "acecraft",
-      "code": "THXPILOT",
-      "expiry": "2026-12-31",
-      "days": 0
-    },
-    {
       "slug": "aiheobeu",
-      "code": "IHERBHYUNDAI",
-      "expiry": "2026-12-31",
+      "code": "KRNEW20",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "aion2",
-      "code": "AION2-NC",
-      "expiry": "2026-12-31",
+      "slug": "dicerco",
+      "code": "christmas26",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "aniimo",
-      "code": "stardust789",
-      "expiry": "2026-12-31",
+      "slug": "dragon-traveler",
+      "code": "lovelycoser",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "aniimo",
-      "code": "ANIIMOGIFT",
-      "expiry": "2026-12-31",
+      "slug": "fate-war",
+      "code": "FATEFULHARVEST",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "aniimo",
-      "code": "Aniimo2026",
-      "expiry": "2026-12-31",
+      "slug": "hero-clash",
+      "code": "THANKSGV26",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "EKD10",
-      "expiry": "2026-12-31",
+      "slug": "hero-clash",
+      "code": "LUMENNOVHC",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "DLTEJ7",
-      "expiry": "2026-12-31",
+      "slug": "inferno-nine",
+      "code": "BIGMAN777",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "DLTXJ6",
-      "expiry": "2026-12-31",
+      "slug": "inpiniti-niki",
+      "code": "BIRTHDAYCAKEFORNIKKI",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "DLTVM5",
-      "expiry": "2026-12-31",
+      "slug": "inpiniti-niki",
+      "code": "ONEANDONLYNIKKI",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "DLTFA4",
-      "expiry": "2026-12-31",
+      "slug": "inpiniti-niki",
+      "code": "EVERYFRAMEHAPPYNIKKI",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "DLTHM3",
-      "expiry": "2026-12-31",
+      "slug": "isegye-seulrou-raipeu",
+      "code": "djdbzd",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "DLTTF2",
-      "expiry": "2026-12-31",
+      "slug": "last-light-defense",
+      "code": "LIGHT2026",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "DLTOJ1",
-      "expiry": "2026-12-31",
+      "slug": "nostalgic-corner-store",
+      "code": "Christmas2026",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "REL100",
-      "expiry": "2026-12-31",
+      "slug": "nuksam",
+      "code": "TUD2F8",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "WVD321",
-      "expiry": "2026-12-31",
+      "slug": "raising-souls",
+      "code": "SOUL-DASH",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "MA001",
-      "expiry": "2026-12-31",
+      "slug": "requiem-m",
+      "code": "THANKYOU100RQMM",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "VD123",
-      "expiry": "2026-12-31",
+      "slug": "romantic-gangho",
+      "code": "21xmas52",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "RELS30",
-      "expiry": "2026-12-31",
+      "slug": "survivorio",
+      "code": "ChristmasSur26",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "LN129",
-      "expiry": "2026-12-31",
+      "slug": "tales-of-angels",
+      "code": "Q1T7MB",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "apex-girls",
-      "code": "CX128",
-      "expiry": "2026-12-31",
+      "slug": "top-heroes",
+      "code": "GB8CC25575C",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "astro-defenders",
-      "code": "CAPITAN",
-      "expiry": "2026-12-31",
+      "slug": "wohaemeo-40-000-taektikeoseu",
+      "code": "CHANGERS",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "baseball-go-2026",
-      "code": "MINJIGO",
-      "expiry": "2026-12-31",
+      "slug": "wohaemeo-40-000-taektikeoseu",
+      "code": "TERMINUS116",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "beulruakaibeu",
-      "code": "SNOWYTEAPARTY26",
-      "expiry": "2026-12-31",
+      "slug": "wohaemeo-40-000-taektikeoseu",
+      "code": "LUNCHINVITE",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "blood-of-youth",
-      "code": "GANGHO25790486",
-      "expiry": "2026-12-31",
+      "slug": "wohaemeo-40-000-taektikeoseu",
+      "code": "DOW4FRIEND",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "blood-of-youth",
-      "code": "GANGHO69382517",
-      "expiry": "2026-12-31",
+      "slug": "wohaemeo-40-000-taektikuseu",
+      "code": "OHNOMYDENIM",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "blood-of-youth",
-      "code": "GANGHO",
-      "expiry": "2026-12-31",
+      "slug": "wohaemeo-40-000-taektikuseu",
+      "code": "JORDAN10",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "busy-savior",
-      "code": "c3wy7hkp",
-      "expiry": "2026-12-31",
+      "slug": "ybd-merge",
+      "code": "HERO200",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "busy-savior",
-      "code": "t8bm4fza",
-      "expiry": "2026-12-31",
+      "slug": "yokai-idle-rpg",
+      "code": "SANTAMUNIN",
+      "expiry": "2027-01-01",
       "days": 0
     },
     {
-      "slug": "busy-savior",
-      "code": "n5rd9qvl",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "jjkphanparakr",
+      "code": "JJKPPNYE26",
+      "expiry": "2027-01-02",
+      "days": 1
     },
     {
-      "slug": "busy-savior",
-      "code": "w2jg6xbc",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "kalpa-of-universe",
+      "code": "Version1230",
+      "expiry": "2027-01-02",
+      "days": 1
     },
     {
-      "slug": "busy-savior",
-      "code": "k7ha3pnt",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "sword-king-idle",
+      "code": "26HOUR",
+      "expiry": "2027-01-02",
+      "days": 1
     },
     {
-      "slug": "busy-savior",
-      "code": "d4vf8zrm",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "top-heroes",
+      "code": "NaverPay",
+      "expiry": "2027-01-02",
+      "days": 1
     },
     {
-      "slug": "busy-savior",
-      "code": "Moon2026",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "top-heroes",
+      "code": "SANTAGIFT",
+      "expiry": "2027-01-02",
+      "days": 1
     },
     {
-      "slug": "busy-savior",
-      "code": "WC2026",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "beast-lord-the-new-land",
+      "code": "BL3HWL9UR",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "merryxmas",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "cheon-sam-mu",
+      "code": "20261203UPDATE",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "thankyou200",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "ghostvengers",
+      "code": "1VA7VQ98",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "halfanniv",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "gohchange",
+      "code": "2026년마지막선물",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "xfollow30",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "gungsin-idle-rpg",
+      "code": "WE63uV2TJE",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "50followthx",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "kurobas-sr",
+      "code": "1228WNRKSZNVHS",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "80congrats",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "merge-seasons",
+      "code": "meowtrick",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "100reached",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "mihaegyeol-sageonbu",
+      "code": "HBDLuke2026",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "thx150reached",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "mookhon",
+      "code": "HAPPY2027",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "commentsover100",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "potatozombie",
+      "code": "G3WZ6PCPVAUZD4",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "thanksover500",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "ppeuttipeulraenit-chulsiil",
+      "code": "PTPL1204",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "welcome2026",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "ragnarok-m-classic",
+      "code": "CLASSIC6V6S3",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "mihomihobongsik",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "soul-strike",
+      "code": "SS12V2PL",
+      "expiry": "2027-01-03",
+      "days": 2
     },
     {
-      "slug": "byeolbyeol-hero",
-      "code": "visitbbh100",
-      "expiry": "2026-12-31",
-      "days": 0
+      "slug": "watcher-of-realms",
+      "code": "MERRYXMAS26WOR",
+      "expiry": "2027-01-03",
+      "days": 2
+    },
+    {
+      "slug": "ybd-merge",
+      "code": "R5T8K3",
+      "expiry": "2027-01-03",
+      "days": 2
+    },
+    {
+      "slug": "yutyubeu-peurimieom",
+      "code": "58Z4bE",
+      "expiry": "2027-01-03",
+      "days": 2
+    },
+    {
+      "slug": "yutyubeu-peurimieom",
+      "code": "NTFYN",
+      "expiry": "2027-01-03",
+      "days": 2
     }
   ],
   "topGames": [
     {
-      "slug": "rogw-remains-of-gods",
-      "active": 51,
-      "total": 51
-    },
-    {
       "slug": "soul-eater-idle",
-      "active": 36,
-      "total": 44
+      "active": 40,
+      "total": 48
     },
     {
       "slug": "afk-arena",
@@ -386,39 +381,9 @@
       "total": 35
     },
     {
-      "slug": "changsulsa-kiugix",
-      "active": 35,
-      "total": 38
-    },
-    {
       "slug": "cheonma",
-      "active": 23,
-      "total": 32
-    },
-    {
-      "slug": "rodeu",
-      "active": 23,
-      "total": 31
-    },
-    {
-      "slug": "genshin-impact",
-      "active": 22,
-      "total": 73
-    },
-    {
-      "slug": "apex-girls",
-      "active": 19,
-      "total": 84
-    },
-    {
-      "slug": "aniimo",
-      "active": 18,
-      "total": 20
-    },
-    {
-      "slug": "dragon-traveler",
-      "active": 17,
-      "total": 120
+      "active": 26,
+      "total": 35
     },
     {
       "slug": "raas",
@@ -436,9 +401,9 @@
       "total": 16
     },
     {
-      "slug": "dungeon-hunter6-awakening",
+      "slug": "dragon-traveler",
       "active": 16,
-      "total": 59
+      "total": 122
     },
     {
       "slug": "idle-berserker",
@@ -446,30 +411,65 @@
       "total": 67
     },
     {
-      "slug": "busy-savior",
+      "slug": "aniimo",
       "active": 15,
-      "total": 50
+      "total": 20
     },
     {
-      "slug": "byeolbyeol-hero",
-      "active": 15,
-      "total": 18
+      "slug": "rogw-remains-of-gods",
+      "active": 14,
+      "total": 51
+    },
+    {
+      "slug": "aiheobeu",
+      "active": 11,
+      "total": 22
+    },
+    {
+      "slug": "eternal-chronicle",
+      "active": 11,
+      "total": 11
+    },
+    {
+      "slug": "gray-saga",
+      "active": 11,
+      "total": 14
+    },
+    {
+      "slug": "overtime-dokkaebi",
+      "active": 11,
+      "total": 11
+    },
+    {
+      "slug": "sijak-jeon-pildok",
+      "active": 11,
+      "total": 11
+    },
+    {
+      "slug": "sonyeojeonseon2-mangmyeong",
+      "active": 11,
+      "total": 26
+    },
+    {
+      "slug": "sword-frontier",
+      "active": 11,
+      "total": 31
     },
     {
       "slug": "three-kingdoms-go",
-      "active": 15,
+      "active": 11,
       "total": 16
     },
     {
-      "slug": "whoa-adventurers",
-      "active": 15,
-      "total": 15
+      "slug": "dungeon-hunter6-awakening",
+      "active": 10,
+      "total": 59
     },
     {
-      "slug": "dragon-w",
-      "active": 14,
-      "total": 14
+      "slug": "reverse-1999",
+      "active": 10,
+      "total": 21
     }
   ],
-  "noImage": 176
+  "noImage": 178
 }

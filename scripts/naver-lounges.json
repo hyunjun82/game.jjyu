@@ -2802,6 +2802,30 @@
       "titleEn": "sinsudo",
       "auto": "2026-12-31",
       "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "enchantresses-reborn",
+      "loungeId": "EnchantressesReborn",
+      "titleKo": "욕망의 소녀들:Reborn",
+      "titleEn": "EnchantressesReborn",
+      "auto": "2026-12-31",
+      "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "gohchange",
+      "loungeId": "gohchange",
+      "titleKo": "갓오브하이스쿨: 체인지",
+      "titleEn": "gohchange",
+      "auto": "2026-12-31",
+      "note": "자가 점검(audit-naver)에서 발견"
+    },
+    {
+      "slug": "lucky-dakkaebi",
+      "loungeId": "lucky_dakkaebi",
+      "titleKo": "설레는: 운빨도깨비",
+      "titleEn": "lucky_dakkaebi",
+      "auto": "2026-12-31",
+      "note": "자가 점검(audit-naver)에서 발견"
     }
   ],
   "_출처": "네이버 게임 라운지 1,195곳 전수 조사. 전용 쿠폰 게시판뿐 아니라 공지·이벤트 게시판의 쿠폰 글까지 확인해, 실제로 코드가 나오는 곳만 넣었다. 2026-09-18 실측."
