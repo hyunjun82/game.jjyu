@@ -5,19 +5,370 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMzMg/MDAxNzk4NjIyMDQ5NDgx.HV-gr0jexO8jvIl3p_XK0-aGG2lW0d1A_MOYs-f2i38g.XsrDTBwTwaQKI9w-VLEd4whrFPKvJXmNerTugdZwaNwg.PNG/SE-f6269584-1dc2-4116-b6e5-96ca1f053e69.png",
   "source": "naver-lounge",
   "loungeId": "SoulEater_Idle",
-  "sourceUrl": "https://game.naver.com/lounge/SoulEater_Idle/board/detail/8409087",
-  "howTo": "에 대하여 안내 드리도록 하겠습니다. 쿠폰 정보 2026.12.18  업데이트 grandopen0409",
+  "sourceUrl": "https://game.naver.com/lounge/SoulEater_Idle/board/detail/8645135",
+  "howTo": "에 대하여 안내 드리도록 하겠습니다. 쿠폰 정보 2026.12.31  업데이트 grandopen0409",
   "postCount": 5,
-  "updatedAt": "2026-12-31T00:23:19.860Z",
+  "updatedAt": "2026-12-31T06:38:17.306Z",
   "codes": [
+    {
+      "code": "happy2027",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "welcome",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "soulup",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "soul202701",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
     {
       "code": "devthx23",
       "reward": "",
-      "expiry": "2026-12-04",
+      "expiry": "2027-02-01",
       "postedAt": "2025-06-09",
       "firstSeen": "2026-11-30",
       "lastSeen": "2026-12-31",
-      "status": "expired"
+      "status": "active"
+    },
+    {
+      "code": "devthx22",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-10-30",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx21",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-30",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "souleateridle",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "seticket300",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx1",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx2",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "sorry0414",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "thankyou0420",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx3",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx4",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx5",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx6",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "arenaplay1",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "arenaplay2",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx7",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx8",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx9",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx10",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx11",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx12",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "xmascoming",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "NEWYEAR2026",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx13",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "lunarnewyear",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx14",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "iosopen",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx15",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "soulbirthday",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx16",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx17",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx18",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx19",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "devthx20",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "grandopen0409",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
+      "code": "THX100DAY",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2025-06-09",
+      "firstSeen": "2026-09-13",
+      "lastSeen": "2026-12-31",
+      "status": "active"
     },
     {
       "code": "rlatls2",
@@ -83,327 +434,12 @@
       "status": "expired"
     },
     {
-      "code": "devthx22",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx21",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "souleateridle",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "seticket300",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx1",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx2",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "sorry0414",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "thankyou0420",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx3",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx4",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx5",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx6",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "arenaplay1",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "arenaplay2",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx7",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx8",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx9",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx10",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx11",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx12",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "xmascoming",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "NEWYEAR2026",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx13",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "lunarnewyear",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx14",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "iosopen",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx15",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "soulbirthday",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx16",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx17",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx18",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx19",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "devthx20",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
       "code": "rnjsehrehr",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-07-15",
       "firstSeen": "2026-09-18",
       "lastSeen": "2026-12-30",
-      "status": "expired"
-    },
-    {
-      "code": "grandopen0409",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "THX100DAY",
-      "reward": "",
-      "expiry": "2026-12-04",
-      "postedAt": "2025-06-09",
-      "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-31",
       "status": "expired"
     }
   ]

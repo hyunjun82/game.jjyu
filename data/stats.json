@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T00:47:33.114Z",
+  "generatedAt": "2026-12-31T06:44:36.066Z",
   "today": "2026-12-31",
-  "todayNew": 16,
+  "todayNew": 73,
   "totals": {
-    "games": 567,
-    "codes": 8474,
-    "active": 1418,
-    "expired": 7056,
-    "withExpiry": 4834
+    "games": 569,
+    "codes": 8531,
+    "active": 1510,
+    "expired": 7021,
+    "withExpiry": 4870
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2026-12-31",
-      "count": 16
+      "count": 73
     }
   ],
   "expiringSoon": [
@@ -304,12 +304,6 @@
     },
     {
       "slug": "byeolbyeol-hero",
-      "code": "스테이지",
-      "expiry": "2026-12-31",
-      "days": 0
-    },
-    {
-      "slug": "byeolbyeol-hero",
       "code": "halfanniv",
       "expiry": "2026-12-31",
       "days": 0
@@ -367,13 +361,24 @@
       "code": "mihomihobongsik",
       "expiry": "2026-12-31",
       "days": 0
+    },
+    {
+      "slug": "byeolbyeol-hero",
+      "code": "visitbbh100",
+      "expiry": "2026-12-31",
+      "days": 0
     }
   ],
   "topGames": [
     {
       "slug": "rogw-remains-of-gods",
-      "active": 50,
-      "total": 50
+      "active": 51,
+      "total": 51
+    },
+    {
+      "slug": "soul-eater-idle",
+      "active": 40,
+      "total": 48
     },
     {
       "slug": "afk-arena",
@@ -411,6 +416,11 @@
       "total": 20
     },
     {
+      "slug": "dragon-traveler",
+      "active": 17,
+      "total": 120
+    },
+    {
       "slug": "raas",
       "active": 17,
       "total": 22
@@ -426,9 +436,9 @@
       "total": 16
     },
     {
-      "slug": "dragon-traveler",
+      "slug": "dungeon-hunter6-awakening",
       "active": 16,
-      "total": 119
+      "total": 59
     },
     {
       "slug": "idle-berserker",
@@ -441,9 +451,9 @@
       "total": 50
     },
     {
-      "slug": "dungeon-hunter6-awakening",
+      "slug": "byeolbyeol-hero",
       "active": 15,
-      "total": 58
+      "total": 18
     },
     {
       "slug": "three-kingdoms-go",
@@ -456,19 +466,9 @@
       "total": 15
     },
     {
-      "slug": "byeolbyeol-hero",
-      "active": 14,
-      "total": 17
-    },
-    {
       "slug": "dragon-w",
       "active": 14,
       "total": 14
-    },
-    {
-      "slug": "kingshot",
-      "active": 13,
-      "total": 30
     }
   ],
   "noImage": 176

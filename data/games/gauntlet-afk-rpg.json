@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMzkg/MDAxNzk4MTAxMzI3MTgw.hICXqyoIvvwT1vWSRWmgximkqnHDRPpD1pTB85UU7wkg.Pq5_NjlUI6d6Yvd7Zu13y6E9tsJ7glkIkZKuv_jp_2Qg.PNG/image.png",
   "source": "naver-lounge",
   "loungeId": "Gauntlet_AFKRPG",
-  "sourceUrl": "https://game.naver.com/lounge/Gauntlet_AFKRPG/board/detail/8623363",
+  "sourceUrl": "https://game.naver.com/lounge/Gauntlet_AFKRPG/board/detail/8645011",
   "howTo": "게임 내 [우측 상단 메뉴 → 설정 → 쿠폰 등록] 메뉴에서 쿠폰 코드를 입력해 주세요. 대소문자는 구분하지 않습니다. 보상은 우편함으로 지급됩니다.",
-  "postCount": 28,
-  "updatedAt": "2026-12-31T00:23:04.197Z",
+  "postCount": 29,
+  "updatedAt": "2026-12-31T06:38:01.555Z",
   "codes": [
+    {
+      "code": "2027NEWYEAR",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
     {
       "code": "2026CHRISTMAS",
       "reward": "",

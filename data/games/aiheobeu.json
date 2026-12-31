@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T00:44:50.012Z",
+  "updatedAt": "2026-12-31T06:33:29.637Z",
   "codes": [
     {
       "code": "HUH2583",
@@ -78,6 +78,16 @@
       "status": "active"
     },
     {
+      "code": "PYQ9934",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-28",
+      "sourceUrl": "https://blog.naver.com/iherb9934/224533888697",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
+    {
       "code": "IHERBHYUNDAI",
       "reward": "",
       "expiry": "2026-12-31",
@@ -118,13 +128,13 @@
       "status": "active"
     },
     {
-      "code": "PYQ9934",
+      "code": "DEC26NC",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-21",
-      "sourceUrl": "https://blog.naver.com/iherb9934/224525040062",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-23",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-09",
+      "sourceUrl": "https://blog.naver.com/dalmongnote/224509496705",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {

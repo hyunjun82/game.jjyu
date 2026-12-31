@@ -2,14 +2,23 @@
   "slug": "byeolbyeol-hero",
   "titleEn": "ByeolByeol Hero",
   "titleKo": "별별 히어로",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfNCAg/MDAxNzk3OTE4MjE5MTY4.RED-0S8NescnZolBOmE5GyR2fCSsl2Pn-JvuDBZSDfAg.TZSWJJTgTzO0Q4vsMMmRE8ERKNJtX_pbBciuxibMnC0g.JPEG/image7.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjJfMjY4/MDAxNzk3OTE4MDkxMDk3.3IwUXsFo2PYBF0206cVhJB9mlMMDAiUrYZ7j49ZmhiYg.Rs0NO9oI2j86gO6Qd5pEpHOmt2KSAiH68H73ISHK1hIg.JPEG/image7.jpg",
   "source": "naver-lounge",
   "loungeId": "bbhero",
-  "sourceUrl": "https://game.naver.com/lounge/bbhero/board/detail/8625652",
+  "sourceUrl": "https://game.naver.com/lounge/bbhero/board/detail/8644337",
   "howTo": "- 좌측 상단의 프로필(①) 터치 후 설정에서 교환코드(②)를 입력 후 획득할 수 있습니다. ✧ 참고 사항 - 해당 쿠폰은 캐릭터 당 1회만 사용 가능합니다.",
-  "postCount": 6,
-  "updatedAt": "2026-12-31T00:23:16.557Z",
+  "postCount": 7,
+  "updatedAt": "2026-12-31T06:38:13.455Z",
   "codes": [
+    {
+      "code": "thankshero",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-31",
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2026-12-31",
+      "status": "active"
+    },
     {
       "code": "merryxmas",
       "reward": "",
@@ -31,8 +40,8 @@
     {
       "code": "스테이지",
       "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-25",
+      "expiry": "2027-01-31",
+      "postedAt": "2026-12-31",
       "firstSeen": "2026-11-11",
       "lastSeen": "2026-12-31",
       "status": "active"
