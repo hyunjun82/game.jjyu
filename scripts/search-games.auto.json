@@ -1,6 +1,6 @@
 {
   "_설명": "회원 전용 라운지 중 인기 순위·신규에 든 게임. discover-naver.mjs 가 매번 다시 쓴다. 손으로 고치려면 search-games.json 에 넣을 것.",
-  "generatedAt": "2026-12-31T15:10:18.958Z",
+  "generatedAt": "2026-12-31T21:35:47.639Z",
   "games": [
     {
       "slug": "gundeulji-maso",
@@ -21,10 +21,10 @@
       "titleEn": "Arknights_Endfield"
     },
     {
-      "slug": "shadowverse-worlds-beyond",
-      "loungeId": "Shadowverse_Worlds_Beyond",
-      "titleKo": "섀도우버스 월즈 비욘드",
-      "titleEn": "Shadowverse Worlds Beyond"
+      "slug": "assetonline",
+      "loungeId": "assetonline",
+      "titleKo": "에셋온라인",
+      "titleEn": "Assetonline"
     },
     {
       "slug": "oops-tomb-raid",
@@ -37,12 +37,6 @@
       "loungeId": "Dokkaebi_Girl",
       "titleKo": "도깨비 소녀와 함께",
       "titleEn": "Dokkaebi Girl"
-    },
-    {
-      "slug": "dragon-rider-idle",
-      "loungeId": "Dragon_Rider_Idle",
-      "titleKo": "드래곤 라이더 키우기",
-      "titleEn": "Dragon Rider Idle"
     },
     {
       "slug": "dragonblade-grow",
@@ -63,64 +57,28 @@
       "titleEn": "Dragoon Of The Wind"
     },
     {
-      "slug": "dungeon-dungeon",
-      "loungeId": "DungeonDungeon",
-      "titleKo": "던전던전",
-      "titleEn": "Dungeon Dungeon"
-    },
-    {
-      "slug": "dwarfidlerpg",
-      "loungeId": "Dwarfidlerpg",
-      "titleKo": "드워프 키우기 : 방치형RPG",
-      "titleEn": "Dwarfidlerpg"
-    },
-    {
-      "slug": "dx-awaken",
-      "loungeId": "dx_awaken",
-      "titleKo": "DX: 각성자들",
-      "titleEn": "Dx Awaken"
-    },
-    {
       "slug": "echocalypse-scarlet-covenant",
       "loungeId": "Echocalypse_Scarlet_Covenant",
       "titleKo": "에코칼립스: 진홍의 서약",
       "titleEn": "Echocalypse Scarlet Covenant"
     },
     {
-      "slug": "eggmon",
-      "loungeId": "eggmon",
-      "titleKo": "에그몬 월드:저니",
-      "titleEn": "Eggmon"
+      "slug": "fresh-rpg",
+      "loungeId": "FreshRPG",
+      "titleKo": "싱싱한RPG : 강남상어 키우기",
+      "titleEn": "Fresh Rpg"
     },
     {
-      "slug": "elfidle",
-      "loungeId": "elfidle",
-      "titleKo": "엘프키우기",
-      "titleEn": "Elfidle"
+      "slug": "gaiam",
+      "loungeId": "GAIAM",
+      "titleKo": "가이아M",
+      "titleEn": "Gaiam"
     },
     {
-      "slug": "eternal-three-kingdoms",
-      "loungeId": "Eternal_Three_Kingdoms",
-      "titleKo": "이터널삼국지",
-      "titleEn": "Eternal Three Kingdoms"
-    },
-    {
-      "slug": "fantasysamgook",
-      "loungeId": "fantasysamgook",
-      "titleKo": "판타지 삼국",
-      "titleEn": "Fantasysamgook"
-    },
-    {
-      "slug": "fishclush",
-      "loungeId": "Fishclush",
-      "titleKo": "먹텐물꼬기",
-      "titleEn": "Fishclush"
-    },
-    {
-      "slug": "football-top-manager",
-      "loungeId": "Football_Top_Manager",
-      "titleKo": "풋볼 탑 매니저",
-      "titleEn": "Football Top Manager"
+      "slug": "game-of-money",
+      "loungeId": "Game_Of_Money",
+      "titleKo": "대표님을 부탁해",
+      "titleEn": "Game Of Money"
     },
     {
       "slug": "weapon-master",
@@ -129,10 +87,34 @@
       "titleEn": "Weapon Master"
     },
     {
+      "slug": "goblin-slayer",
+      "loungeId": "Goblin_Slayer",
+      "titleKo": "고블린 슬레이어 키우기",
+      "titleEn": "Goblin Slayer"
+    },
+    {
+      "slug": "god-slayer",
+      "loungeId": "God_Slayer",
+      "titleKo": "갓 슬레이어",
+      "titleEn": "God Slayer"
+    },
+    {
+      "slug": "grim-soul",
+      "loungeId": "Grim_Soul",
+      "titleKo": "그림소울",
+      "titleEn": "Grim Soul"
+    },
+    {
       "slug": "idle-king",
       "loungeId": "IdleKing",
       "titleKo": "킹방치: 빵지의 제왕",
       "titleEn": "Idle King"
+    },
+    {
+      "slug": "jingyeok",
+      "loungeId": "Jingyeok",
+      "titleKo": "군주의 전쟁: 진격",
+      "titleEn": "Jingyeok"
     },
     {
       "slug": "kungfuchaos",
@@ -211,6 +193,18 @@
       "loungeId": "Arcaine",
       "titleKo": "아르케인 온라인",
       "titleEn": "Arcaine"
+    },
+    {
+      "slug": "gfllc-kr",
+      "loungeId": "GFLLC_KR",
+      "titleKo": "소녀전선: 블루코버넌트",
+      "titleEn": "Gfllc Kr"
+    },
+    {
+      "slug": "neo-goddess-whispers-of-goddess",
+      "loungeId": "Neo_Goddess_Whispers_of_Goddess",
+      "titleKo": "네오 가디스: 여신의 속삭임",
+      "titleEn": "Neo Goddess Whispers Of Goddess"
     },
     {
       "slug": "ice-run",
