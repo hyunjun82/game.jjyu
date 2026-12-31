@@ -2,21 +2,30 @@
   "slug": "heartquake-chronicles",
   "titleEn": "Heartquake_Chronicles",
   "titleKo": "심쿵신궁 연대기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjZfNzIg/MDAxNzk4MjY2MDgyNTYz.mqSoMG-KYpjPxwwznI4qsstFPK86RVvBa25I5YCajlsg.X-QX__DYTHJympAlrksEsPf0AdtenR7ldGuoI2Fb0MIg.PNG/%EC%8B%AC%EC%97%B0_%EB%9D%A0%EB%B0%B0%EB%84%88_%EA%B5%90%ED%99%98%EC%BD%94%EB%93%9C.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfMjMg/MDAxNzk4Njc4NDc0MzA5.DkuKQAt9daicvdLJqsNSvQ20iyklyNYwWfyxTMjNDXkg.fYQlpZUDcuzgbDORYpGxOIXQVYw52jlS5qO8ugp0EfMg.PNG/%EC%8B%AC%EC%97%B0_%EB%9D%A0%EB%B0%B0%EB%84%88_%EA%B5%90%ED%99%98%EC%BD%94%EB%93%9C.png",
   "source": "naver-lounge",
   "loungeId": "Heartquake_Chronicles",
-  "sourceUrl": "https://game.naver.com/lounge/Heartquake_Chronicles/board/detail/8629369",
+  "sourceUrl": "https://game.naver.com/lounge/Heartquake_Chronicles/board/detail/8647208",
   "howTo": "",
-  "postCount": 9,
-  "updatedAt": "2026-12-31T14:57:06.448Z",
+  "postCount": 10,
+  "updatedAt": "2026-12-31T15:13:55.582Z",
   "codes": [
+    {
+      "code": "202701GIFT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "261225XMAS",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-26",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-01",
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-11-30",
       "postedAt": "2026-11-06",
       "firstSeen": "2026-11-06",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-10-29",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-10-22",
       "firstSeen": "2026-10-22",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-10-08",
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": "2026-10-31",
       "postedAt": "2026-09-30",
       "firstSeen": "2026-09-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -79,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-09-29",
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -88,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-09-23",
       "firstSeen": "2026-09-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     }
   ]

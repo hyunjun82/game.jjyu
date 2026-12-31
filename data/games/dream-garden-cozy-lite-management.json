@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Dream_Garden_Cozy_Lite_Management/board/detail/8645327",
   "howTo": "2. 쿠폰 사용 기한: 2027/1/7 0:00 (UTC+9) ​ 신년 한정 배경화면과 감사의 선물뿐만 아니라 새해맞이 특별 이벤트도 준비했어요! 새해를 함께 축하하고 추가 선물도 받아 가세요!✨ ​ 🌸이벤트 참여 방법",
   "postCount": 2,
-  "updatedAt": "2026-12-31T14:58:30.638Z",
+  "updatedAt": "2026-12-31T15:15:13.656Z",
   "codes": [
     {
       "code": "2027NewYear",
@@ -16,7 +16,7 @@
       "expiry": "2027-01-07",
       "postedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,7 +25,16 @@
       "expiry": null,
       "postedAt": "2026-12-28",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "JxYq4ZGIFT",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-21",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -34,17 +43,8 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
-    },
-    {
-      "code": "JxYq4ZGIFT",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-21",
-      "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-31",
-      "status": "active"
     },
     {
       "code": "AJAE4MGIFT",

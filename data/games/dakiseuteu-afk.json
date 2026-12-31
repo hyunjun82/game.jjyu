@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T14:52:23.294Z",
+  "updatedAt": "2026-12-31T15:34:46.593Z",
   "codes": [
     {
       "code": "FROST2027",
@@ -14,7 +14,17 @@
       "postedAt": "2026-12-29",
       "sourceUrl": "https://blog.naver.com/jonges_/224535855258",
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "WISH2027",
+      "reward": "",
+      "expiry": "2027-02-15",
+      "postedAt": "2026-12-29",
+      "sourceUrl": "https://blog.naver.com/jonges_/224535855258",
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -24,18 +34,8 @@
       "postedAt": "2026-12-29",
       "sourceUrl": "https://blog.naver.com/jonges_/224535855258",
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
-    },
-    {
-      "code": "WISH2027",
-      "reward": "",
-      "expiry": "2027-02-15",
-      "postedAt": "2026-12-29",
-      "sourceUrl": "https://blog.naver.com/jonges_/224535855258",
-      "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
-      "status": "active"
     }
   ]
 }

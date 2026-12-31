@@ -5,45 +5,63 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjExMjhfMjA4/MDAxNzk1ODU0MjE5MTAz.hU6_TAMWh3bYBSz2HdIUGvbhbDeFIrLuwPa7nWXi8IYg.1-yIHOcKCqqlkuk1FCp8T0Msu2NP1z5nzMSjAkMDDncg.PNG/%EC%A3%BC%EC%9A%94%EC%A0%95%EB%B3%B4_M.png",
   "source": "naver-lounge",
   "loungeId": "Fortress3_BLUE",
-  "sourceUrl": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8643553",
+  "sourceUrl": "https://game.naver.com/lounge/Fortress3_BLUE/board/detail/8647301",
   "howTo": "- 게임 접속 후 로비의 [메뉴] > [환경설정] > [일반] – [쿠폰 번호 입력] 메뉴에 진입 후 쿠폰 코드 입력 📍우승 클랜 예측 이벤트 - FPL 마스터즈 우승 클랜 예측 + 응원 한마디 이벤트 보상 지급이 완료됐습니다. ※ 유의사항 - 쿠폰은 UID당 쿠폰별 1회만 입력할 수 있습니다.",
   "postCount": 1,
-  "updatedAt": "2026-12-31T14:58:48.018Z",
+  "updatedAt": "2026-12-31T15:15:26.920Z",
   "codes": [
+    {
+      "code": "FIREFORLUCK",
+      "reward": "",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "READYAIM2027",
+      "reward": "",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "1LASTSHOT",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-31",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
       "code": "2MORENIGHTS",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-30",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
       "code": "3CHEERS2027",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-29",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
       "code": "4EVERBLUE",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-28",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -52,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -61,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -70,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -79,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -88,7 +106,7 @@
       "expiry": null,
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

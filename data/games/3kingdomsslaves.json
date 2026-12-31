@@ -2,14 +2,23 @@
   "slug": "3kingdomsslaves",
   "titleEn": "3kingdomsslaves",
   "titleKo": "삼국의 노예들",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMzcg/MDAxNzk4MDA5Mzc2NTUx.iXmlfkstT6Q1A0iC4JC8E33ayQir3bjQds8Jh5-u9iEg.iq4NTNu5gJnnD1nnqj6MIpUf3ifFDvcx692O6--IVz4g.PNG/%EC%9D%B4%EB%B2%A4%ED%8A%B8_%EA%B0%80%EB%A1%9C%ED%98%95_%EB%B0%B0%EA%B2%BD%EC%83%89%EC%83%81_%EC%88%98%EC%A0%95.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfMTU5/MDAxNzk4Njk3OTA3ODEz.FTW6472Poy-PC5iJSL5PisN0uX61xl2AYD0gL-rLGwog.vGZHXyAx9mZb1n5LfZEBHPVOELhCnRJl-P2mrp41hB0g.PNG/%EC%B4%88%EB%A1%9D%EB%B9%9B_%EA%B9%83%ED%84%B8_%EB%B6%80%EC%B1%84%EC%99%80_%EC%9D%B4%EB%B2%A4%ED%8A%B8%E5%B0%91%E5%A5%B3.png",
   "source": "naver-lounge",
   "loungeId": "3kingdomsslaves",
-  "sourceUrl": "https://game.naver.com/lounge/3kingdomsslaves/board/detail/8617431",
-  "howTo": "1. 메인 화면 왼쪽 상단의 캐릭터 아이콘을 눌러 주세요. 2. 오른쪽 하단의",
+  "sourceUrl": "https://game.naver.com/lounge/3kingdomsslaves/board/detail/8647223",
+  "howTo": "게임 메인 화면 좌측 상단의 캐릭터 아이콘을 눌러 주세요. 우측 하단의 [교환 코드]를 선택해 주세요. 교환 코드를 입력하고 보상을 받아 주세요. 📌 유의 사항 교환 코드는 계정당 1회만 사용하실 수 있습니다.",
   "postCount": null,
-  "updatedAt": "2026-12-30T03:19:57.796Z",
+  "updatedAt": "2026-12-31T15:16:06.520Z",
   "codes": [
+    {
+      "code": "SLAVE2027LUCK",
+      "reward": "",
+      "expiry": "2027-01-17",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "SLAVETHANKS29",
       "reward": "",
@@ -65,15 +74,6 @@
       "status": "active"
     },
     {
-      "code": "SLAVEWELCOME",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-23",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-30",
-      "status": "active"
-    },
-    {
       "code": "SLAVE4NIGHT24",
       "reward": "",
       "expiry": "2027-01-31",
@@ -81,6 +81,15 @@
       "firstSeen": "2026-12-24",
       "lastSeen": "2026-12-28",
       "status": "active"
+    },
+    {
+      "code": "SLAVEWELCOME",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-23",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-30",
+      "status": "expired"
     }
   ]
 }

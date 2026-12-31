@@ -2,21 +2,30 @@
   "slug": "fortress-saga",
   "titleEn": "Fortress Saga",
   "titleKo": "포트리스 사가",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjFfMTM5/MDAxNzk3ODMzOTY0MzY1.3yokjhot0LVyqJJuysJqN5a6vuWYo1i7f2sHmd17p54g.EpYcIhJK8trLWgaSoNo7Yaf1Ng7rF0DPHGalBWJNUMQg.PNG/1221_%EB%A9%94%EB%A6%AC%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EC%BF%A0%ED%8F%B0%EC%9D%B4%EB%B2%A4%ED%8A%B8_%ED%95%9C%EA%B5%AD.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjhfMTg5/MDAxNzk4NDM4MzY3NTYx.dQWcT-9cLoHqwEWHkJSQAvFGqmtzRDCMo6ybbx_5GBgg.AIIddJXWHZEoyIcY664GM0crvsZBgkaIgpyAJv3C4Skg.PNG/1221_2027%EC%83%88%ED%95%B4%EA%B8%B0%EB%85%90-%EC%BF%A0%ED%8F%B0_%ED%95%9C%EA%B5%AD.png",
   "source": "naver-lounge",
   "loungeId": "FotressSaga",
-  "sourceUrl": "https://game.naver.com/lounge/FotressSaga/board/detail/8638365",
+  "sourceUrl": "https://game.naver.com/lounge/FotressSaga/board/detail/8647169",
   "howTo": "<",
-  "postCount": 15,
-  "updatedAt": "2026-12-31T14:53:57.208Z",
+  "postCount": 16,
+  "updatedAt": "2026-12-31T15:11:01.965Z",
   "codes": [
+    {
+      "code": "NEWYEAR2027",
+      "reward": "",
+      "expiry": "2027-01-17",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "GOODBYE2026FS",
       "reward": "",
       "expiry": "2027-01-31",
       "postedAt": "2026-12-29",
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-12-13",
       "postedAt": "2026-12-03",
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": "2026-11-25",
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": "2026-10-22",
       "postedAt": "2026-10-08",
       "firstSeen": "2026-10-08",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": "2025-08-21",
       "postedAt": "2025-07-24",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": "2025-03-31",
       "postedAt": "2025-03-12",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -79,7 +88,7 @@
       "expiry": "2025-01-31",
       "postedAt": "2025-01-13",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -88,7 +97,7 @@
       "expiry": "2024-02-01",
       "postedAt": "2024-01-09",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -97,7 +106,7 @@
       "expiry": "2026-10-04",
       "postedAt": "2026-09-23",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -106,7 +115,7 @@
       "expiry": "2026-09-21",
       "postedAt": "2026-08-19",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -115,7 +124,7 @@
       "expiry": "2026-09-21",
       "postedAt": "2026-08-18",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -124,7 +133,7 @@
       "expiry": "2026-09-21",
       "postedAt": "2026-08-20",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -133,7 +142,7 @@
       "expiry": "2026-08-07",
       "postedAt": "2026-07-24",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -142,7 +151,7 @@
       "expiry": "2026-06-19",
       "postedAt": "2026-06-05",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/ACECRAFT/board/detail/8627123",
   "howTo": "",
   "postCount": 1,
-  "updatedAt": "2026-12-31T14:58:19.537Z",
+  "updatedAt": "2026-12-31T15:15:04.797Z",
   "codes": [
     {
       "code": "JOLLY2026",
@@ -16,6 +16,15 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "PHOENIXGO",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-11-27",
+      "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-31",
       "status": "expired"
     },
@@ -25,15 +34,6 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "PHOENIXGO",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-27",
-      "firstSeen": "2026-11-27",
       "lastSeen": "2026-12-31",
       "status": "expired"
     },

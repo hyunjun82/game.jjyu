@@ -5,18 +5,27 @@
   "image": "https://nng-phinf.pstatic.net/MjAyMzAxMTlfMzYg/MDAxNjc0MTEwMjI3MzIw.o9szWG4OAt7l1vZmJEHCMvzMvmgVFyBoj5u9ysgIXTQg.UuTxrU38hq016ylfTduVJ1wbrKMXNSlpc11aZJpC0H4g.PNG/CM%EB%85%B8%ED%8A%B8_%ED%97%A4%EB%93%9C%EB%9D%BC%EC%9D%B8.png",
   "source": "naver-lounge",
   "loungeId": "opmkr",
-  "sourceUrl": "https://game.naver.com/lounge/opmkr/board/detail/8621172",
+  "sourceUrl": "https://game.naver.com/lounge/opmkr/board/detail/8647228",
   "howTo": "",
-  "postCount": 4,
-  "updatedAt": "2026-12-31T14:58:21.967Z",
+  "postCount": 5,
+  "updatedAt": "2026-12-31T15:15:06.051Z",
   "codes": [
+    {
+      "code": "HAPPY2027",
+      "reward": "",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "MERRYXMAS26",
       "reward": "",
       "expiry": "2027-01-25",
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-12-10",
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-11-15",
       "postedAt": "2026-10-30",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": "2026-10-31",
       "postedAt": "2026-09-25",
       "firstSeen": "2026-10-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     }
   ]

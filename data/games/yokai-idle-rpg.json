@@ -5,19 +5,55 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjZfMTky/MDAxNzkyOTc4Mjg1MDc5.3N-FDtDAyJSfhJxNIoqBbmT_UII4kKmeb-hZHVfJTlgg.CNUjRtWpNFMFG8FSUiJJMBR6N_izlrkaKA9XlDMau_0g.PNG/2.png",
   "source": "naver-lounge",
   "loungeId": "Yokai_Idle_RPG",
-  "sourceUrl": "https://game.naver.com/lounge/Yokai_Idle_RPG/board/detail/8584499",
-  "howTo": "​ • 안드로이드(AOS): 게임 내 설정 - 계정 - 쿠폰입력하기 터치 후 입력 • 아이폰(iOS): 게임 내 설정 - 계정 - 유저 ID 복사 버튼 터치 후 아래 링크에서 입력 ​",
-  "postCount": 1,
-  "updatedAt": "2026-12-31T14:58:04.065Z",
+  "sourceUrl": "https://game.naver.com/lounge/Yokai_Idle_RPG/board/detail/8647250",
+  "howTo": "* 안드로이드(AOS): 게임 내 설정 - 계정 - 쿠폰 입력하기 터치 후 서버 선택 및 코드 입력 * 아이폰(iOS): 게임 내 설정 - 계정 - 유저 ID 복사 버튼 터치 후 아래 링크에서 서버 선택 및 코드 입력",
+  "postCount": 2,
+  "updatedAt": "2026-12-31T15:14:50.845Z",
   "codes": [
+    {
+      "code": "HAPPYNEWYEAR2027",
+      "reward": "",
+      "expiry": "2027-02-01",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "SANTAMUNIN",
       "reward": "",
       "expiry": "2027-01-01",
       "postedAt": "2026-12-14",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
+    },
+    {
+      "code": "BLACKFRIDAY2026",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-11-27",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2026-12-28",
+      "status": "expired"
+    },
+    {
+      "code": "YOKAIHALLOWEEN2026",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-10-30",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-12-01",
+      "status": "expired"
+    },
+    {
+      "code": "HALLOWEENYOKAI2026",
+      "reward": "",
+      "expiry": "2026-11-30",
+      "postedAt": "2026-10-31",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-11-30",
+      "status": "expired"
     },
     {
       "code": "YOKAIRPG",
@@ -45,33 +81,6 @@
       "postedAt": "2026-10-26",
       "firstSeen": "2026-10-26",
       "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "BLACKFRIDAY2026",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-11-27",
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-28",
-      "status": "expired"
-    },
-    {
-      "code": "YOKAIHALLOWEEN2026",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-10-30",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-01",
-      "status": "expired"
-    },
-    {
-      "code": "HALLOWEENYOKAI2026",
-      "reward": "",
-      "expiry": "2026-11-30",
-      "postedAt": "2026-10-31",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-11-30",
       "status": "expired"
     }
   ]

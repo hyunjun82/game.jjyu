@@ -2,21 +2,30 @@
   "slug": "hiki",
   "titleEn": "Hiki",
   "titleKo": "히어로즈 키우기",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMThfNjUg/MDAxNzk3NTgxMjk5Njk5.ge3EHrpPc_HF7VD5LcKiWRog0bcxfRX8CEDhPRJ3F_gg.HgiNCsWOc4rxkAG6tcKzVfIadjuE8mqxn6bZY3ej4MUg.PNG/%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4_%EC%84%A0%EB%AC%BC_%EC%BF%A0%ED%8F%B0_%EC%9D%B4%EB%B2%A4%ED%8A%B8.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfNjQg/MDAxNzk4MTA2MDA1Njg2.b3BEXamqyxM_jRP9XBUq-ZL4niWs0mzsFtpdlA5PKfgg.b3gX-ysK7CWq60E7DGRp4dNX0JPFdqPeSKkuUAy9LXMg.PNG/2027%EC%83%88%EB%B3%B5.png",
   "source": "naver-lounge",
   "loungeId": "hiki",
-  "sourceUrl": "https://game.naver.com/lounge/hiki/board/detail/8621171",
+  "sourceUrl": "https://game.naver.com/lounge/hiki/board/detail/8647166",
   "howTo": "메인 화면 좌측 상단의 [프로필] - [교환코드]에서 보유하신 쿠폰 코드를 입력 하실 수 있습니다.",
   "postCount": null,
-  "updatedAt": "2026-12-31T14:58:40.692Z",
+  "updatedAt": "2026-12-31T15:15:21.337Z",
   "codes": [
+    {
+      "code": "HIKI2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "MERRY2026",
       "reward": "",
       "expiry": "2026-12-29",
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-12-30",
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": "2026-12-16",
       "postedAt": "2026-12-10",
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": "2026-11-27",
       "postedAt": "2026-11-21",
       "firstSeen": "2026-11-21",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

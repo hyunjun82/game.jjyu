@@ -2,21 +2,30 @@
   "slug": "city-demon-hunters",
   "titleEn": "City Demon Hunters",
   "titleKo": "시티 데몬헌터즈: 각성자들",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjA4MTJfMTIz/MDAxNzg2NTA0NDk1MjQy.fBjX6ngH9MllbXcnhBz922KXiaT7wpjF2a2b6F3UgeQg.oVY5dqO3hZE2nqWz4tFk5hNj6AjDgx-gTgGE0_I4M1og.JPEG/840x211-%E6%B8%B8%E6%88%8F%E7%A4%BC%E5%8C%85%E7%A0%81.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjdfMjAz/MDAxNzk4MzUzNDk1NzAz.ma5fl5yMp4f8LpPNVxA1JQYkIzqrW_UTRs4MDthv2oQg.dvfAZCv6du7gfPnUDALPJjHdwKyI6wH4NgE5sRvUYjMg.JPEG/8fce68bc715401969013873a12ade536.jpeg",
   "source": "naver-lounge",
   "loungeId": "ExtraordinaryDemonHunter",
-  "sourceUrl": "https://game.naver.com/lounge/ExtraordinaryDemonHunter/board/detail/8631083",
+  "sourceUrl": "https://game.naver.com/lounge/ExtraordinaryDemonHunter/board/detail/8647167",
   "howTo": "",
   "postCount": null,
-  "updatedAt": "2026-12-31T14:53:15.611Z",
+  "updatedAt": "2026-12-31T15:10:23.156Z",
   "codes": [
+    {
+      "code": "NewYear11",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "EPIC4389",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-27",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-20",
       "firstSeen": "2026-12-20",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-13",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-12-06",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-11-29",
       "firstSeen": "2026-11-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-11-22",
       "firstSeen": "2026-11-22",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

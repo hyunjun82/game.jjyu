@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T14:52:09.751Z",
+  "updatedAt": "2026-12-31T15:34:33.757Z",
   "codes": [
     {
       "code": "MERRYVILLAGE2026",
@@ -14,18 +14,8 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
-    },
-    {
-      "code": "saitama",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-27",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
-      "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
     },
     {
       "code": "djdbzd",
@@ -34,7 +24,7 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -44,8 +34,18 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
+    },
+    {
+      "code": "saitama",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-27",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
     },
     {
       "code": "terribletornado",
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -64,7 +64,7 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     }
   ]

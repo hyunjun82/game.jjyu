@@ -1,19 +1,15 @@
 {
-  "generatedAt": "2026-12-31T15:00:32.107Z",
+  "generatedAt": "2026-12-31T15:35:07.275Z",
   "today": "2027-01-01",
-  "todayNew": 0,
+  "todayNew": 69,
   "totals": {
-    "games": 574,
-    "codes": 8576,
-    "active": 1142,
-    "expired": 7434,
-    "withExpiry": 4882
+    "games": 570,
+    "codes": 8601,
+    "active": 1122,
+    "expired": 7479,
+    "withExpiry": 4917
   },
   "newByDate": [
-    {
-      "date": "2026-12-18",
-      "count": 65
-    },
     {
       "date": "2026-12-19",
       "count": 45
@@ -64,7 +60,11 @@
     },
     {
       "date": "2026-12-31",
-      "count": 118
+      "count": 74
+    },
+    {
+      "date": "2027-01-01",
+      "count": 69
     }
   ],
   "expiringSoon": [
@@ -339,8 +339,20 @@
       "days": 2
     },
     {
+      "slug": "slime-legion",
+      "code": "SLIMEYEAR27",
+      "expiry": "2027-01-03",
+      "days": 2
+    },
+    {
       "slug": "soul-strike",
       "code": "SS12V2PL",
+      "expiry": "2027-01-03",
+      "days": 2
+    },
+    {
+      "slug": "three-kingdoms-senkiban",
+      "code": "2027HNYSGS",
       "expiry": "2027-01-03",
       "days": 2
     },
@@ -353,18 +365,6 @@
     {
       "slug": "ybd-merge",
       "code": "R5T8K3",
-      "expiry": "2027-01-03",
-      "days": 2
-    },
-    {
-      "slug": "yutyubeu-peurimieom",
-      "code": "58Z4bE",
-      "expiry": "2027-01-03",
-      "days": 2
-    },
-    {
-      "slug": "yutyubeu-peurimieom",
-      "code": "NTFYN",
       "expiry": "2027-01-03",
       "days": 2
     }
@@ -389,11 +389,6 @@
       "slug": "raas",
       "active": 17,
       "total": 22
-    },
-    {
-      "slug": "wwm",
-      "active": 17,
-      "total": 17
     },
     {
       "slug": "acorn-expedition",
@@ -441,6 +436,11 @@
       "total": 11
     },
     {
+      "slug": "pixel-hero",
+      "active": 11,
+      "total": 14
+    },
+    {
       "slug": "sijak-jeon-pildok",
       "active": 11,
       "total": 11
@@ -466,9 +466,9 @@
       "total": 59
     },
     {
-      "slug": "reverse-1999",
+      "slug": "heartopia",
       "active": 10,
-      "total": 21
+      "total": 31
     }
   ],
   "noImage": 178

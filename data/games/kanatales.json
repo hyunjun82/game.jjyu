@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/kanatales/board/detail/8213416",
   "howTo": "",
   "postCount": 5,
-  "updatedAt": "2026-12-31T14:56:50.281Z",
+  "updatedAt": "2026-12-31T15:13:42.585Z",
   "codes": [
     {
       "code": "KTSICC2609",
@@ -16,16 +16,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-09-20",
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "KTAGAIN",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-03-17",
-      "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -34,7 +25,7 @@
       "expiry": "2026-07-13",
       "postedAt": "2026-06-13",
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -43,7 +34,16 @@
       "expiry": null,
       "postedAt": "2026-06-08",
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "KTAGAIN",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-03-17",
+      "firstSeen": "2026-09-26",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -52,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-01-01",
       "firstSeen": "2026-09-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     }
   ]

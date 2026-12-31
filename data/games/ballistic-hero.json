@@ -2,21 +2,30 @@
   "slug": "ballistic-hero",
   "titleEn": "Ballistic_Hero",
   "titleKo": "각도와 바람의 전쟁",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfOTcg/MDAxNzk2Mzc0NTY0MzAy.37GvWuUksLFcOhXOysg5npL_mc8bJUgCI42WabPdqmsg.hz6XmTXHyuNHNvIgyvne8z9jwIBgtXUjTFr1_eIjUYAg.PNG/22d6f3d5-14e4-4716-bd73-49307fbbc5d0.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDRfMjM2/MDAxNzk2Mzc0Njk5OTI3.P55f2fW9N75wQf0I556kEuT7D5-_PbtYfian8wsWlkgg.cHpgr6j4auZtCDsUjVlwHxJpknkQX8EEMiSb0vXkB5Eg.PNG/4d3d81c9-4e7b-4ea1-8b46-526ad66dd710.png",
   "source": "naver-lounge",
   "loungeId": "Ballistic_Hero",
-  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8629691",
+  "sourceUrl": "https://game.naver.com/lounge/Ballistic_Hero/board/detail/8647298",
   "howTo": "",
-  "postCount": 17,
-  "updatedAt": "2026-12-31T14:58:31.715Z",
+  "postCount": 18,
+  "updatedAt": "2026-12-31T15:15:11.378Z",
   "codes": [
+    {
+      "code": "HAPPYNEWYEAR27",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "XMASGIFT",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-26",
       "firstSeen": "2026-12-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-12-19",
       "firstSeen": "2026-12-19",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-12-15",
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-13",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -70,7 +79,7 @@
       "expiry": null,
       "postedAt": "2026-12-08",
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -79,7 +88,7 @@
       "expiry": null,
       "postedAt": "2026-12-05",
       "firstSeen": "2026-12-06",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -88,7 +97,7 @@
       "expiry": null,
       "postedAt": "2026-11-28",
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -97,7 +106,7 @@
       "expiry": null,
       "postedAt": "2026-11-27",
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -106,7 +115,7 @@
       "expiry": null,
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -115,7 +124,7 @@
       "expiry": null,
       "postedAt": "2026-11-06",
       "firstSeen": "2026-11-07",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -124,7 +133,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -133,7 +142,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -142,7 +151,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-11-02",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -151,7 +160,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -160,7 +169,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -169,7 +178,7 @@
       "expiry": null,
       "postedAt": "2026-11-02",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     }
   ]

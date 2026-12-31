@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T14:39:12.480Z",
+  "updatedAt": "2026-12-31T15:22:29.147Z",
   "codes": [
     {
       "code": "VETERANVSRISING26",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224531440339",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,16 +25,6 @@
       "sourceUrl": "https://blog.naver.com/laakaaa/224511303712",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-19",
-      "status": "expired"
-    },
-    {
-      "code": "V26A8K3P9X2Q",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-26",
-      "sourceUrl": "https://blog.naver.com/eeuu1133/224531440339",
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-31",
       "status": "expired"
     },
     {
@@ -115,6 +105,16 @@
       "sourceUrl": "https://blog.naver.com/laakaaa/224511303712",
       "firstSeen": "2026-12-16",
       "lastSeen": "2026-12-19",
+      "status": "expired"
+    },
+    {
+      "code": "V26A8K3P9X2Q",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-26",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224531440339",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

@@ -8,69 +8,24 @@
   "sourceUrl": "https://game.naver.com/lounge/Ehrpis/board/detail/8624820",
   "howTo": "",
   "postCount": 14,
-  "updatedAt": "2026-12-31T14:57:04.493Z",
+  "updatedAt": "2026-12-31T15:13:53.005Z",
   "codes": [
-    {
-      "code": "WHITEXMAS",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-24",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "AUTUMN2026",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-09-27",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "BLESSING26",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-09-26",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FULLMOON26",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-09-25",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "CHUSEOK26",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-09-24",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "HALFANNIVTY",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-08-05",
-      "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
     {
       "code": "26XMAS1225",
       "reward": "",
       "expiry": "2026-12-28",
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "WHITEXMAS",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-24",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -97,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-11-11",
       "firstSeen": "2026-11-11",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -128,12 +83,48 @@
       "status": "expired"
     },
     {
+      "code": "AUTUMN2026",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-09-27",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "BLESSING26",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-09-26",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FULLMOON26",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-09-25",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "CHUSEOK26",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-09-24",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
       "code": "THXLOVEU",
       "reward": "",
       "expiry": "2026-09-30",
       "postedAt": "2026-09-09",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -142,7 +133,7 @@
       "expiry": "2026-09-30",
       "postedAt": "2026-09-08",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -151,7 +142,16 @@
       "expiry": "2026-09-30",
       "postedAt": "2026-09-07",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "HALFANNIVTY",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-08-05",
+      "firstSeen": "2026-09-28",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -160,7 +160,7 @@
       "expiry": null,
       "postedAt": "2026-06-14",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -169,7 +169,7 @@
       "expiry": null,
       "postedAt": "2026-06-13",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -178,7 +178,7 @@
       "expiry": null,
       "postedAt": "2026-06-12",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -187,7 +187,7 @@
       "expiry": null,
       "postedAt": "2026-06-11",
       "firstSeen": "2026-09-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     }
   ]

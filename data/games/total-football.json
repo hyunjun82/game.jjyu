@@ -2,21 +2,30 @@
   "slug": "total-football",
   "titleEn": "Total Football",
   "titleKo": "Total Football - 25/26 시즌",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjRfMTgz/MDAxNzk4MDgyMjgzNjUz._A5zVBVTL2IKnOijo_JyaU536hen2HPJech7HuUnH0Eg.i4NCwbVe6f8XDixBjIc4AsClaXGWUHq_oPMEaxmuyJgg.JPEG/TF24_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_800x180.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMjcz/MDAxNzk4NjIwMTgyNzE0.ttAe_EdgaAjv-7dd0VWiTxUPM7h5U-_TOkss_77DD94g.PJXCqESNA8bH5m-s0p_frWGZb2cXYQsf76GUbC2ou8sg.JPEG/TF24_%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_800x180.jpg",
   "source": "naver-lounge",
   "loungeId": "Total_Football",
-  "sourceUrl": "https://game.naver.com/lounge/Total_Football/board/detail/8623747",
+  "sourceUrl": "https://game.naver.com/lounge/Total_Football/board/detail/8647204",
   "howTo": "",
-  "postCount": 5,
-  "updatedAt": "2026-12-31T14:56:38.674Z",
+  "postCount": 6,
+  "updatedAt": "2026-12-31T15:13:30.995Z",
   "codes": [
+    {
+      "code": "NY2027TF",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "TFXMAS26",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": null,
       "postedAt": "2026-10-03",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-09-20",
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-06-12",
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-06-12",
       "firstSeen": "2026-09-25",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

@@ -5,37 +5,37 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T14:39:38.843Z",
+  "updatedAt": "2026-12-31T15:22:52.005Z",
   "codes": [
     {
       "code": "SUDDENLYPATCH0720",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-31",
+      "expiry": "2027-07-21",
+      "postedAt": "2027-01-01",
       "sourceUrl": "https://blog.naver.com/gameknowledge1/224538378934",
-      "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
       "code": "HAPPYCHRISTMASEVE",
       "reward": "",
-      "expiry": "2026-12-25",
-      "postedAt": "2026-12-31",
+      "expiry": "2027-12-24",
+      "postedAt": "2027-01-01",
       "sourceUrl": "https://blog.naver.com/gameknowledge1/224538378934",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
+      "lastSeen": "2027-01-01",
+      "status": "active"
     },
     {
       "code": "PLANETWITHXMAS",
       "reward": "",
-      "expiry": "2026-12-25",
-      "postedAt": "2026-12-31",
+      "expiry": "2027-12-25",
+      "postedAt": "2027-01-01",
       "sourceUrl": "https://blog.naver.com/gameknowledge1/224538378934",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
+      "lastSeen": "2027-01-01",
+      "status": "active"
     },
     {
       "code": "PLANETSPORTSDAY4",

@@ -5,358 +5,8 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T14:46:03.501Z",
+  "updatedAt": "2026-12-31T15:28:40.194Z",
   "codes": [
-    {
-      "code": "CAFE3000",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "SECRETJUJU",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "SAT1128",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "MONDAY1123",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "CAFE2000",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "HIDDEN2",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "MONDAY1130",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "SUN1129",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "SERVERSORRY",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "DIABLO",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "UPDATE1126",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "PATCHNOTE1125",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "CAFE2500",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "UPDATE1119",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FIRSTSUNDAY2",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-27",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "DAY3GIFT",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-24",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "CSAT2026",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "GOOGLE1ST",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "CAFE500",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "DAY1GIFT",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "SAT1121",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FRI1120",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "CAFE1500",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "PATCHNOTE1118",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "DAY7GIFT2",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "DAY7GIFT",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "UPDATE1116",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FIRSTSUNDAY",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FIRSTSATDAY2",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FIRSTSATDAY",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FIRSTFRIDAY2",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "FIRSTFRIDAY",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "UPDATE1112",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "PEPERO262",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "PEPERO263",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-05",
-      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
-      "firstSeen": "2026-11-23",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
     {
       "code": "SPEAR",
       "reward": "",
@@ -375,6 +25,356 @@
       "sourceUrl": "https://blog.naver.com/game-changgo/224491519479",
       "firstSeen": "2026-12-23",
       "lastSeen": "2026-12-24",
+      "status": "expired"
+    },
+    {
+      "code": "CAFE3000",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "SECRETJUJU",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "SAT1128",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "MONDAY1123",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "CAFE2000",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "HIDDEN2",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "MONDAY1130",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "SUN1129",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "SERVERSORRY",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "DIABLO",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "UPDATE1126",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "PATCHNOTE1125",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "CAFE2500",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-12-02",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "UPDATE1119",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FIRSTSUNDAY2",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-27",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "DAY3GIFT",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-24",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "CSAT2026",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "GOOGLE1ST",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "CAFE500",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "DAY1GIFT",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "SAT1121",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FRI1120",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "CAFE1500",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "PATCHNOTE1118",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "DAY7GIFT2",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "DAY7GIFT",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "UPDATE1116",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FIRSTSUNDAY",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FIRSTSATDAY2",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FIRSTSATDAY",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FIRSTFRIDAY2",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "FIRSTFRIDAY",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "UPDATE1112",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "PEPERO262",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "PEPERO263",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/riwen/224504629162",
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

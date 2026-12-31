@@ -2,21 +2,30 @@
   "slug": "kkutu",
   "titleEn": "KKuTu",
   "titleKo": "끄투",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEwMzFfMTgx/MDAxNzkzNDIwNTYzMzU2.SN1-OxzMc11MxhIk58AJ6_SmSpi6BKSkbLTkZsMGYqAg.86esb8ZVQhZBaGfE1xGAP-MkRw3BXDc5Y0G7JFxAwisg.PNG/jack-o-lantern-hat.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfMjYg/MDAxNzk4NzE2NzU0ODY2.OcMIlq5bLcp_sJesk_ULJvUjCNY0ivhzirS1tnLW36wg.vzfAjNXcQKtpk1VoQD2IMJ-Z6tF7yn_50BQofDlaSzkg.PNG/download.png",
   "source": "naver-lounge",
   "loungeId": "kkutu",
-  "sourceUrl": "https://game.naver.com/lounge/kkutu/board/detail/8390869",
+  "sourceUrl": "https://game.naver.com/lounge/kkutu/board/detail/8647240",
   "howTo": "",
-  "postCount": 2,
-  "updatedAt": "2026-12-31T14:53:32.207Z",
+  "postCount": 3,
+  "updatedAt": "2026-12-31T15:10:38.288Z",
   "codes": [
+    {
+      "code": "HAPPY-NEW-2027",
+      "reward": "",
+      "expiry": "2027-01-10",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "TRICKORTREAT2026",
       "reward": "",
       "expiry": "2026-11-08",
       "postedAt": "2026-10-31",
       "firstSeen": "2026-10-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-09-30",
       "postedAt": "2026-09-11",
       "firstSeen": "2026-09-13",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

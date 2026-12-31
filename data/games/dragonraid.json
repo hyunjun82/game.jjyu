@@ -2,21 +2,30 @@
   "slug": "dragonraid",
   "titleEn": "Dragonraid",
   "titleKo": "드래곤레이드",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEwMjBfMjI2/MDAxNzkyNDgzMjQ0NTM2.wAsvqMv5K3mkN8TwR-rYuG9-SFONaO-NXK0lWuw90_0g.KTSbfH2OL4coZle9PvE4dYziYcs3ns-zYwf1n4AxMpwg.JPEG/coupon_fb.jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfMTIz/MDAxNzk4Njk1OTQzODQz.blREHjVsazzIzPlRhO0oAVnsOrvFY8dTq4vQpZLaBygg.sW4wn9X98o8EWH-FUJBdHuefYPEn2Wr9UeX5AOTtt5Qg.PNG/%EA%B3%B5%EC%A7%80%EC%82%AC%ED%95%AD_270.png",
   "source": "naver-lounge",
   "loungeId": "Dragonraid",
-  "sourceUrl": "https://game.naver.com/lounge/Dragonraid/board/detail/8343612",
+  "sourceUrl": "https://game.naver.com/lounge/Dragonraid/board/detail/8647221",
   "howTo": "쿠폰 페이지 에서 게임 계정으로 로그인 후 코드 입력 → 다음 게임 접속 시 지급 • 처음 시작하시는 분은 게임을 설치해 계정을 만든 뒤 쿠폰을 등록해 주세요. 보상은 로그인한 계정으로 지급됩니다. 드래곤 레이드는 준비한 것이 아직 많습니다. 앞으로 더 잘 만들어 가겠습니다. 함께해 주셔서 감사합니다.",
-  "postCount": 1,
-  "updatedAt": "2026-12-31T14:57:49.809Z",
+  "postCount": 2,
+  "updatedAt": "2026-12-31T15:14:36.647Z",
   "codes": [
+    {
+      "code": "HAPPY2027",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "DRAGONRAIDOPEN",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-10-20",
       "firstSeen": "2026-10-20",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {

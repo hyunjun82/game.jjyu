@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T14:51:53.041Z",
+  "updatedAt": "2026-12-31T15:34:17.590Z",
   "codes": [
     {
       "code": "WINTERWONDER",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224531844645",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "active"
     },
     {
@@ -24,17 +24,7 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224531844645",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
-      "code": "NOELBLESSINGS",
-      "reward": "",
-      "expiry": "2026-12-31",
-      "postedAt": "2026-12-26",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224531844645",
-      "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -44,7 +34,17 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224531844645",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "NOELBLESSINGS",
+      "reward": "",
+      "expiry": "2026-12-31",
+      "postedAt": "2026-12-26",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224531844645",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224531844645",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     }
   ]
