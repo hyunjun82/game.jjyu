@@ -5,8 +5,28 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T15:32:04.963Z",
+  "updatedAt": "2026-12-31T23:56:40.079Z",
   "codes": [
+    {
+      "code": "NYTY27",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/3512979/224538331404",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "NEWVITA20",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "HUH2583",
       "reward": "",
@@ -48,6 +68,16 @@
       "status": "active"
     },
     {
+      "code": "WIB239",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/3512979/224538331404",
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
       "code": "DECSUP20",
       "reward": "",
       "expiry": null,
@@ -59,16 +89,6 @@
     },
     {
       "code": "DEC26HB",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/3512979/224527381226",
-      "firstSeen": "2026-12-23",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "WIB239",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-23",
@@ -91,8 +111,38 @@
       "code": "HAMA20",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-23",
-      "sourceUrl": "https://blog.naver.com/3512979/224527381226",
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/3512979/224538331404",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "GOLDKR",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "MYAPP15",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "KRNEW20",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
       "firstSeen": "2026-12-18",
       "lastSeen": "2027-01-01",
       "status": "active"
@@ -108,23 +158,13 @@
       "status": "active"
     },
     {
-      "code": "KRNEW20",
-      "reward": "",
-      "expiry": "2027-01-01",
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-31",
-      "status": "active"
-    },
-    {
       "code": "DEC26NC",
       "reward": "",
       "expiry": "2026-12-14",
-      "postedAt": "2026-12-09",
-      "sourceUrl": "https://blog.naver.com/dalmongnote/224509496705",
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "status": "expired"
     },
     {
@@ -178,16 +218,6 @@
       "status": "expired"
     },
     {
-      "code": "GOLDKR",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-02",
-      "sourceUrl": "https://blog.naver.com/saledoctor/224501132125",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-31",
-      "status": "expired"
-    },
-    {
       "code": "ATTITUDE",
       "reward": "",
       "expiry": "2026-12-03",
@@ -209,16 +239,6 @@
     },
     {
       "code": "PSK8101",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-11-28",
-      "sourceUrl": "https://blog.naver.com/opendoor121/224496112386",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-19",
-      "status": "expired"
-    },
-    {
-      "code": "MYAPP15",
       "reward": "",
       "expiry": null,
       "postedAt": "2026-11-28",
