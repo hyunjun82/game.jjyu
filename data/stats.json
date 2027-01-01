@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T02:48:39.833Z",
+  "generatedAt": "2027-01-01T10:37:32.180Z",
   "today": "2027-01-01",
-  "todayNew": 135,
+  "todayNew": 167,
   "totals": {
     "games": 574,
-    "codes": 8678,
-    "active": 1200,
+    "codes": 8710,
+    "active": 1232,
     "expired": 7478,
-    "withExpiry": 4957
+    "withExpiry": 4981
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2027-01-01",
-      "count": 135
+      "count": 167
     }
   ],
   "expiringSoon": [
@@ -358,13 +358,13 @@
     },
     {
       "slug": "soul-strike",
-      "code": "SS12V2PL",
+      "code": "HAPPY27SS",
       "expiry": "2027-01-03",
       "days": 2
     },
     {
-      "slug": "three-kingdoms-senkiban",
-      "code": "2027HNYSGS",
+      "slug": "soul-strike",
+      "code": "SS12V2PL",
       "expiry": "2027-01-03",
       "days": 2
     }
@@ -391,6 +391,11 @@
       "total": 23
     },
     {
+      "slug": "idle-berserker",
+      "active": 17,
+      "total": 68
+    },
+    {
       "slug": "acorn-expedition",
       "active": 16,
       "total": 16
@@ -399,11 +404,6 @@
       "slug": "dragon-traveler",
       "active": 16,
       "total": 122
-    },
-    {
-      "slug": "idle-berserker",
-      "active": 16,
-      "total": 67
     },
     {
       "slug": "aiheobeu",
