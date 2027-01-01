@@ -5,8 +5,18 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T02:44:55.496Z",
+  "updatedAt": "2027-01-01T18:51:19.944Z",
   "codes": [
+    {
+      "code": "EYESONTHEGOLDENFEAST",
+      "reward": "",
+      "expiry": "2027-08-10",
+      "postedAt": "2026-12-16",
+      "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
     {
       "code": "BIRTHDAYCAKEFORNIKKI",
       "reward": "",
@@ -14,8 +24,8 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224531840917",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2027-01-01",
-      "status": "active"
+      "lastSeen": "2027-01-02",
+      "status": "expired"
     },
     {
       "code": "ONEANDONLYNIKKI",
@@ -24,8 +34,8 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2027-01-01",
-      "status": "active"
+      "lastSeen": "2027-01-02",
+      "status": "expired"
     },
     {
       "code": "EVERYFRAMEHAPPYNIKKI",
@@ -34,18 +44,8 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "EYESONTHEGOLDENFEAST",
-      "reward": "",
-      "expiry": "2027-08-10",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/jonges_/224518988684",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2027-01-01",
-      "status": "active"
+      "lastSeen": "2027-01-02",
+      "status": "expired"
     },
     {
       "code": "AWINTERWITHNIKKI",
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-16",
       "sourceUrl": "https://blog.naver.com/dark_black_rabbit/224518265962",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {

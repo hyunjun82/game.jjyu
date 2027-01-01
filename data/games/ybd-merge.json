@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/YBD_Merge/board/detail/8648049",
   "howTo": "1)  게임 화면 왼쪽 상단의",
   "postCount": 881,
-  "updatedAt": "2027-01-01T10:09:54.050Z",
+  "updatedAt": "2027-01-01T18:33:55.607Z",
   "codes": [
     {
       "code": "A7M9Q2",
@@ -16,7 +16,7 @@
       "expiry": "2027-01-10",
       "postedAt": "2027-01-01",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -25,17 +25,7 @@
       "expiry": "2027-01-03",
       "postedAt": "2026-12-25",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "HERO200",
-      "reward": "",
-      "expiry": "2027-01-01",
-      "expiryFrom": "event",
-      "postedAt": "2026-11-14",
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -44,7 +34,7 @@
       "expiry": "2026-12-26",
       "postedAt": "2026-12-18",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -53,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -62,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -71,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -80,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -89,7 +79,17 @@
       "expiry": null,
       "postedAt": "2026-12-12",
       "firstSeen": "2026-12-12",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "HERO200",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "expiryFrom": "event",
+      "postedAt": "2026-11-14",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     }
   ]

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T02:47:51.187Z",
+  "updatedAt": "2027-01-01T18:54:12.990Z",
   "codes": [
     {
       "code": "MERRYVILLAGE2026",
@@ -14,17 +14,7 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "djdbzd",
-      "reward": "",
-      "expiry": "2027-01-01",
-      "postedAt": "2026-12-27",
-      "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
-      "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -34,7 +24,7 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -44,7 +34,17 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "djdbzd",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "postedAt": "2026-12-27",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -54,7 +54,7 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -64,7 +64,7 @@
       "postedAt": "2026-12-27",
       "sourceUrl": "https://blog.naver.com/znvhsdl/224532876060",
       "firstSeen": "2026-12-27",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     }
   ]

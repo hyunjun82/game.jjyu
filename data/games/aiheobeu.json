@@ -5,76 +5,36 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T02:45:14.271Z",
+  "updatedAt": "2027-01-01T18:51:38.403Z",
   "codes": [
     {
       "code": "NEWVITA20",
       "reward": "",
       "expiry": null,
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
       "code": "NYTY27",
       "reward": "",
       "expiry": null,
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "sourceUrl": "https://blog.naver.com/3512979/224538331404",
       "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "HUH2583",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "GOLD60",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "GOLD100K",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "NYPRE30",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
-      "firstSeen": "2026-12-24",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
       "code": "WIB239",
       "reward": "",
       "expiry": null,
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "sourceUrl": "https://blog.naver.com/3512979/224538331404",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -84,7 +44,7 @@
       "postedAt": "2026-12-23",
       "sourceUrl": "https://blog.naver.com/3512979/224527381226",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -94,7 +54,7 @@
       "postedAt": "2026-12-23",
       "sourceUrl": "https://blog.naver.com/3512979/224527381226",
       "firstSeen": "2026-12-23",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -104,66 +64,86 @@
       "postedAt": "2026-12-28",
       "sourceUrl": "https://blog.naver.com/iherb9934/224533888697",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
       "code": "GOLDKR",
       "reward": "",
       "expiry": null,
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
       "code": "MYAPP15",
       "reward": "",
       "expiry": null,
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "KRNEW20",
-      "reward": "",
-      "expiry": "2027-01-01",
-      "postedAt": "2027-01-01",
-      "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
       "code": "HAMA20",
       "reward": "",
       "expiry": null,
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "sourceUrl": "https://blog.naver.com/3512979/224538331404",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "GOLD120",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-24",
-      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
       "code": "DEC26NC",
       "reward": "",
       "expiry": "2026-12-14",
-      "postedAt": "2027-01-01",
+      "postedAt": "2027-01-02",
       "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
       "firstSeen": "2026-12-31",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "HUH2583",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "GOLD60",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "GOLD100K",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "NYPRE30",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
+      "firstSeen": "2026-12-24",
       "lastSeen": "2027-01-01",
       "status": "expired"
     },
@@ -178,13 +158,23 @@
       "status": "expired"
     },
     {
+      "code": "KRNEW20",
+      "reward": "",
+      "expiry": "2027-01-01",
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
       "code": "HADES",
       "reward": "",
       "expiry": "2026-12-14",
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -194,7 +184,7 @@
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -203,6 +193,16 @@
       "expiry": "2026-12-14",
       "postedAt": "2026-12-13",
       "sourceUrl": "https://blog.naver.com/pshmhk/224514326904",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "GOLD120",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-24",
+      "sourceUrl": "https://blog.naver.com/ahspzk2000/224527057038",
       "firstSeen": "2026-12-18",
       "lastSeen": "2027-01-01",
       "status": "expired"

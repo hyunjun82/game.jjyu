@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Inferno_Nine/board/detail/8644877",
   "howTo": "",
   "postCount": 7,
-  "updatedAt": "2027-01-01T10:08:01.293Z",
+  "updatedAt": "2027-01-01T18:32:02.020Z",
   "codes": [
     {
       "code": "HELLO2027",
@@ -17,7 +17,7 @@
       "expiryFrom": "event",
       "postedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -27,8 +27,8 @@
       "expiryFrom": "event",
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2027-01-01",
-      "status": "active"
+      "lastSeen": "2027-01-02",
+      "status": "expired"
     },
     {
       "code": "newyear2026",
@@ -36,7 +36,7 @@
       "expiry": null,
       "postedAt": "2026-02-13",
       "firstSeen": "2026-10-02",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -45,7 +45,7 @@
       "expiry": "2025-06-30",
       "postedAt": "2025-01-29",
       "firstSeen": "2026-10-02",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -54,7 +54,7 @@
       "expiry": "2025-06-30",
       "postedAt": "2025-01-29",
       "firstSeen": "2026-10-02",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -103,7 +103,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-04-30",
       "firstSeen": "2026-09-20",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -112,7 +112,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-01-19",
       "firstSeen": "2026-09-20",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -121,7 +121,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-01-19",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -130,7 +130,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-01-19",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -139,7 +139,7 @@
       "expiry": "2026-12-31",
       "postedAt": "2026-01-16",
       "firstSeen": "2026-09-19",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {

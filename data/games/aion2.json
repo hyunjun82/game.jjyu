@@ -5,16 +5,26 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T02:31:46.254Z",
+  "updatedAt": "2027-01-01T18:38:05.490Z",
   "codes": [
+    {
+      "code": "THANKSFROMAIO2",
+      "reward": "",
+      "expiry": "2027-03-03",
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/bebe_rabit/224539323136",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
     {
       "code": "AION2WITHYOU",
       "reward": "",
       "expiry": "2027-03-03",
-      "postedAt": "2026-12-16",
-      "sourceUrl": "https://blog.naver.com/bebe_rabit/224518162236",
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/bebe_rabit/224539323136",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -24,7 +34,7 @@
       "postedAt": "2026-12-18",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-12-14",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -34,7 +44,7 @@
       "postedAt": "2026-12-18",
       "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
       "firstSeen": "2026-11-20",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -51,10 +61,10 @@
       "code": "THANKYOUDAEVA",
       "reward": "",
       "expiry": "2027-03-03",
-      "postedAt": "2026-12-18",
-      "sourceUrl": "https://blog.naver.com/game_gallery/224522095858",
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/bebe_rabit/224539323136",
       "firstSeen": "2026-11-09",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -84,7 +94,7 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/kkamggick/224531255294",
       "firstSeen": "2026-12-16",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -221,10 +231,10 @@
       "code": "AION2CHAPTERONE",
       "reward": "",
       "expiry": "2026-09-30",
-      "postedAt": "2027-01-01",
+      "postedAt": "2026-12-31",
       "sourceUrl": "https://blog.naver.com/seungzin/224538316402",
       "firstSeen": "2026-10-03",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {

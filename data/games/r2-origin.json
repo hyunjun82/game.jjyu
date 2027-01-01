@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T02:45:41.003Z",
+  "updatedAt": "2027-01-01T18:52:00.649Z",
   "codes": [
     {
       "code": "R2ORIGIN",
@@ -14,8 +14,8 @@
       "postedAt": "2026-12-18",
       "sourceUrl": "https://blog.naver.com/jonges_/224521629803",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
-      "status": "active"
+      "lastSeen": "2027-01-02",
+      "status": "expired"
     },
     {
       "code": "시크릿스노우가든",
@@ -24,8 +24,8 @@
       "postedAt": "2026-12-18",
       "sourceUrl": "https://blog.naver.com/jonges_/224521629803",
       "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
-      "status": "active"
+      "lastSeen": "2027-01-02",
+      "status": "expired"
     }
   ]
 }

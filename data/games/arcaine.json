@@ -8,7 +8,7 @@
   "sourceUrl": "https://game.naver.com/lounge/Arcaine/board/detail/8644389",
   "howTo": "",
   "postCount": 6,
-  "updatedAt": "2027-01-01T10:09:54.240Z",
+  "updatedAt": "2027-01-01T18:33:55.295Z",
   "codes": [
     {
       "code": "HAPPY2027",
@@ -16,7 +16,7 @@
       "expiry": null,
       "postedAt": "2026-12-31",
       "firstSeen": "2026-12-31",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -25,16 +25,7 @@
       "expiry": null,
       "postedAt": "2026-12-24",
       "firstSeen": "2026-12-24",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
-      "code": "ARCAINE30A",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-18",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -43,7 +34,16 @@
       "expiry": "2026-12-30",
       "postedAt": "2026-12-21",
       "firstSeen": "2026-12-22",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "ARCAINE30A",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-18",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -52,7 +52,7 @@
       "expiry": "2026-12-07",
       "postedAt": "2026-12-06",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -61,7 +61,7 @@
       "expiry": "2026-12-14",
       "postedAt": "2026-12-10",
       "firstSeen": "2026-12-11",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     }
   ]

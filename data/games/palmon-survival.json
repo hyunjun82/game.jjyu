@@ -2,21 +2,30 @@
   "slug": "palmon-survival",
   "titleEn": "Palmon Survival",
   "titleKo": "팰몬: 서바이벌",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMTE2/MDAxNzk4MTgzODE4OTg3.aQxlb8NMVKZkIoy5LN6mu9qbmbXdPNg20pWvdSJXR2cg.YPuBj7waC8rlp7rAUr0D1Ki11iY-UeV_00tgFNEis90g.PNG/PTSLG%E3%80%90%E6%AC%A7%E7%BE%8E%E3%80%91_%E5%9C%A3%E8%AF%9E%E8%8A%82%E7%A4%BC%E5%8C%85%E7%A0%81_1223%EF%BC%88%E9%9F%A9%E8%AF%AD%EF%BC%89.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfMjM5/MDAxNzk4NzA0NzE2MDYx.DjYwkUihB27_1bq85Fxu5gfvTKYdKfyyFlObeFE2I8kg.vuyLFuOxYd3ALAoDVlKRPRueHoRFeemAUx7lyaNRY7Yg.JPEG/20261224-103120.jpg",
   "source": "naver-lounge",
   "loungeId": "PalmonSurvival",
-  "sourceUrl": "https://game.naver.com/lounge/PalmonSurvival/board/detail/8627198",
-  "howTo": "아바타 → 설정 → 선물 코드 → 【2026MERRYCHRISTMAS】 입력 따뜻하고 포근한 순간과 호기심 가득한 팰몬이 함께하는 크리스마스 보내세요! ✨",
-  "postCount": 69,
-  "updatedAt": "2027-01-01T10:06:42.775Z",
+  "sourceUrl": "https://game.naver.com/lounge/PalmonSurvival/board/detail/8650627",
+  "howTo": "아바타 → 설정 → 선물 코드 → 【2026MERRYCHRISTMAS】 입력 잊지 말고 쿠폰을 입력해 새해 선물을 받아 가세요! 올 한 해도 좋은 일만 가득하시길 바라며,",
+  "postCount": 70,
+  "updatedAt": "2027-01-01T18:30:44.771Z",
   "codes": [
+    {
+      "code": "2027HAPPYNEWYEAR",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
     {
       "code": "2026MERRYCHRISTMAS",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-25",
+      "expiry": "2027-01-31",
+      "postedAt": "2027-01-01",
       "firstSeen": "2026-12-25",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -25,7 +34,7 @@
       "expiry": "2026-12-27",
       "postedAt": "2026-11-26",
       "firstSeen": "2026-11-26",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -34,7 +43,7 @@
       "expiry": null,
       "postedAt": "2026-10-30",
       "firstSeen": "2026-10-30",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -43,7 +52,7 @@
       "expiry": null,
       "postedAt": "2026-09-25",
       "firstSeen": "2026-09-25",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -52,7 +61,7 @@
       "expiry": null,
       "postedAt": "2026-07-30",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
@@ -61,7 +70,7 @@
       "expiry": null,
       "postedAt": "2026-06-21",
       "firstSeen": "2026-09-23",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     }
   ]

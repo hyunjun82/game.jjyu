@@ -5,16 +5,16 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T02:37:06.018Z",
+  "updatedAt": "2027-01-01T18:43:42.314Z",
   "codes": [
     {
       "code": "SKI3RDYEARS1",
       "reward": "",
       "expiry": "2027-09-17",
-      "postedAt": "2027-01-01",
+      "postedAt": "2026-12-31",
       "sourceUrl": "https://blog.naver.com/yjpark009/224538466983",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -24,7 +24,7 @@
       "postedAt": "2026-12-24",
       "sourceUrl": "https://blog.naver.com/jonges_/224529580079",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -34,7 +34,7 @@
       "postedAt": "2026-12-24",
       "sourceUrl": "https://blog.naver.com/jonges_/224529580079",
       "firstSeen": "2026-10-29",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     }
   ]

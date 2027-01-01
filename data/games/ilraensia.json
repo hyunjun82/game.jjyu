@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T02:41:57.448Z",
+  "updatedAt": "2027-01-01T18:48:25.449Z",
   "codes": [
     {
       "code": "ELPCLAUNCH",
@@ -14,7 +14,7 @@
       "postedAt": "2026-12-30",
       "sourceUrl": "https://blog.naver.com/eeuu1133/224536487910",
       "firstSeen": "2026-12-21",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
@@ -24,17 +24,17 @@
       "postedAt": "2026-12-26",
       "sourceUrl": "https://blog.naver.com/xiel0113/224520741034",
       "firstSeen": "2026-12-17",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
       "code": "ELOPEN1201",
       "reward": "",
       "expiry": "2026-12-15",
-      "postedAt": "2026-12-10",
-      "sourceUrl": "https://blog.naver.com/dbs_jln/224510613506",
+      "postedAt": "2026-12-05",
+      "sourceUrl": "https://blog.naver.com/bomding/224504517284",
       "firstSeen": "2026-12-04",
-      "lastSeen": "2027-01-01",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     }
   ]
