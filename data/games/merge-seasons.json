@@ -2,14 +2,23 @@
   "slug": "merge-seasons",
   "titleEn": "Merge Seasons",
   "titleKo": "머지 시즌스",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjNfMTg0/MDAxNzk3OTkxMjk4ODM0.0Jp-M6XNnl8SPbR4hgPFjVhRzyDHSCcUBw1UpQOBqSAg.endhvaV2zClm4TbRA7fqFbk6YOU1J7_EMIIhmoT6lBog.PNG/%E9%9F%A9%E5%8C%BA.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzFfNTAg/MDAxNzk4Njg0ODMxNDEy.vrfDoiiniFmvigS8j7XiRHRDgOwEvKXilOZrabLrNMsg.dVQxuLr4waiTv_-tiU0SaA12FNb_FaK7k8R4UI00mXYg.PNG/%E9%9F%A9%E5%BC%8F%E7%B2%89%E8%89%B2%E5%86%AC%E9%9B%AA%E5%85%91%E6%8D%A2%E7%A0%81%E6%A8%AA%E5%B9%85.png",
   "source": "naver-lounge",
   "loungeId": "Merge_Seasons",
-  "sourceUrl": "https://game.naver.com/lounge/Merge_Seasons/board/detail/8634233",
-  "howTo": "1️⃣ 게임 메인 화면으로 접속해 주세요. 2️⃣ 왼쪽 상단 [노란색 삼각형 아이콘 ◀️]을 눌러 [설정]으로 들어가세요. 3️⃣ [교환 코드] 를 찾아 [meowtrick] 입력하면 선물이 숑! 🎁 차바오의 주간 선물은 앞으로도 계속됩니다! 우리 다음 주 이 시간에 또 만나요~ 약속! 🤙❤️",
-  "postCount": 34,
-  "updatedAt": "2027-01-01T00:03:41.933Z",
+  "sourceUrl": "https://game.naver.com/lounge/Merge_Seasons/board/detail/8648417",
+  "howTo": "1️⃣ 게임 메인 화면으로 접속해 주세요. 2️⃣ 왼쪽 상단 [노란색 삼각형 아이콘 ◀️]을 눌러 [설정]으로 들어가세요. 3️⃣ [교환 코드]를 찾아 [newseasons]를 입력하면 선물이 숑! 올해도 머지 시즌스와 함께 즐거운 사계절 보내요! 2027년에도 잘 부탁드려요, 주인님들~! 🤎",
+  "postCount": 35,
+  "updatedAt": "2027-01-01T02:25:22.773Z",
   "codes": [
+    {
+      "code": "newseasons",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "meowtrick",
       "reward": "",

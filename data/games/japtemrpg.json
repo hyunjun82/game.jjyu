@@ -2,14 +2,23 @@
   "slug": "japtemrpg",
   "titleEn": "japtemrpg",
   "titleKo": "잡템키우기 RPG",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMDNfNjYg/MDAxNzk2MzA1ODI3NDIx.ugXO02-4lFHEfyhyqPZK5qFlYOdA8UwNctgJXGDhFqgg.IdvCdZiJZ6RKSqlJ7G6WIbozxjegozIbWfIC18va94Ug.PNG/lounge_post_mobile_thumbnail_notice.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMjIz/MDAxNzk4NTg0ODU2MDE2.IZssXj4Nhusm1xK2B5jKS-32TrnPpdfXBFcbhHxHRAUg.uHgxDPIQR1qgRMGAJatuDdZ6cR06IPVRpUpPdtTGV50g.PNG/lounge_post_mobile_thumbnail_event.png",
   "source": "naver-lounge",
   "loungeId": "japtemrpg",
-  "sourceUrl": "https://game.naver.com/lounge/japtemrpg/board/detail/8603027",
-  "howTo": "메뉴 → 설정 → 쿠폰 입력 을 누른 뒤 REOPEN 을 입력합니다. ※ 쿠폰 코드는 대소문자를 구별하지 않습니다.",
-  "postCount": 7,
-  "updatedAt": "2027-01-01T00:05:56.965Z",
+  "sourceUrl": "https://game.naver.com/lounge/japtemrpg/board/detail/8648473",
+  "howTo": "- 게임에서 메뉴 → 설정 → 쿠폰 입력 을 누른 뒤 NEWYEAR2027 을 입력합니다.",
+  "postCount": 8,
+  "updatedAt": "2027-01-01T02:27:39.318Z",
   "codes": [
+    {
+      "code": "NEWYEAR2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "PATCH1219",
       "reward": "",

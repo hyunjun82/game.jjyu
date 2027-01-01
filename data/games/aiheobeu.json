@@ -5,24 +5,24 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T23:56:40.079Z",
+  "updatedAt": "2027-01-01T02:45:14.271Z",
   "codes": [
-    {
-      "code": "NYTY27",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2027-01-01",
-      "sourceUrl": "https://blog.naver.com/3512979/224538331404",
-      "firstSeen": "2027-01-01",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
     {
       "code": "NEWVITA20",
       "reward": "",
       "expiry": null,
       "postedAt": "2027-01-01",
       "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "NYTY27",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/3512979/224538331404",
       "firstSeen": "2027-01-01",
       "lastSeen": "2027-01-01",
       "status": "active"
@@ -108,16 +108,6 @@
       "status": "active"
     },
     {
-      "code": "HAMA20",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2027-01-01",
-      "sourceUrl": "https://blog.naver.com/3512979/224538331404",
-      "firstSeen": "2026-12-18",
-      "lastSeen": "2027-01-01",
-      "status": "active"
-    },
-    {
       "code": "GOLDKR",
       "reward": "",
       "expiry": null,
@@ -143,6 +133,16 @@
       "expiry": "2027-01-01",
       "postedAt": "2027-01-01",
       "sourceUrl": "https://blog.naver.com/jiny_home/224538922916",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
+    {
+      "code": "HAMA20",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "sourceUrl": "https://blog.naver.com/3512979/224538331404",
       "firstSeen": "2026-12-18",
       "lastSeen": "2027-01-01",
       "status": "active"

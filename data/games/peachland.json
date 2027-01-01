@@ -2,14 +2,23 @@
   "slug": "peachland",
   "titleEn": "Peachland",
   "titleKo": "산너머 도원마을",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMTRfMjUw/MDAxNzk3MjUzMDE3NjUy.WND-yme5F6Oj25xSI9SrJEbVZoW4tgNsxFjsuxCmjgMg.gpQDQG-sYwgF3H6VH5JmALtDpsuPPC1ZoX3NQgmPcrog.PNG/%EB%B0%98%EC%A3%BC%EB%85%84.png",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMjQ1/MDAxNzk4MTk0NjM3NzAz.jbNzy3JcQ_5zPLQa05KmqpeZdz05ka1zAEDx8SwAlkIg.O_nwFvhABs_Xw27adM5YYbuIxtZUh1AnXdgRIVUSUbUg.PNG/2027.png",
   "source": "naver-lounge",
   "loungeId": "peachland",
-  "sourceUrl": "https://game.naver.com/lounge/peachland/board/detail/8585318",
-  "howTo": "⌈산너머 도원마을⌋에서 무무와 함께 따뜻하고 행복한 12월을 보내세요~!",
-  "postCount": 9,
-  "updatedAt": "2027-01-01T00:02:44.861Z",
+  "sourceUrl": "https://game.naver.com/lounge/peachland/board/detail/8648227",
+  "howTo": "게임 내 설정 → 정책 → [교환코드]를 클릭해 입력해 주세요! 2027년에도 ⌈산너머 도원마을⌋에서 무무와 함께 더 많은 행복과 소중한 추억을 만들어 가요~! 해피 뉴 이어! 🎆💕",
+  "postCount": 10,
+  "updatedAt": "2027-01-01T02:24:26.798Z",
   "codes": [
+    {
+      "code": "HAPPYMU2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "MUMULOVE",
       "reward": "",

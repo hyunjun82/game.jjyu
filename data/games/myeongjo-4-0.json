@@ -5,24 +5,14 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2026-12-31T23:55:04.179Z",
+  "updatedAt": "2027-01-01T02:43:39.660Z",
   "codes": [
     {
       "code": "NEWFEDERATION",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
-      "firstSeen": "2026-12-13",
-      "lastSeen": "2027-01-01",
-      "status": "expired"
-    },
-    {
-      "code": "CHAPTEROFTHEYEAR",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224513332999",
       "firstSeen": "2026-12-13",
       "lastSeen": "2027-01-01",
       "status": "expired"
@@ -30,9 +20,19 @@
     {
       "code": "MECHREADY",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-13",
-      "sourceUrl": "https://blog.naver.com/leejt6614/224514070910",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224513332999",
+      "firstSeen": "2026-12-13",
+      "lastSeen": "2027-01-01",
+      "status": "expired"
+    },
+    {
+      "code": "CHAPTEROFTHEYEAR",
+      "reward": "",
+      "expiry": "2026-12-14",
+      "postedAt": "2026-12-12",
+      "sourceUrl": "https://blog.naver.com/game_gallery/224513332999",
       "firstSeen": "2026-12-13",
       "lastSeen": "2027-01-01",
       "status": "expired"

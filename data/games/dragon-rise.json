@@ -5,11 +5,21 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjAyMTBfNzAg/MDAxNzcwNjgwNzQ2MDQ1.eBzS_qz-x3O0A7tcIzujKOSL91tP_qT-8dIcyG5Zarog.S_wL2FiwQ4gCJMg1x-uK_mCsQE6S03H-om2OTgFRbrkg.JPEG/Untitled_image.jpeg",
   "source": "naver-lounge",
   "loungeId": "DRAGON_RISE",
-  "sourceUrl": "https://game.naver.com/lounge/DRAGON_RISE/board/detail/8526646",
+  "sourceUrl": "https://game.naver.com/lounge/DRAGON_RISE/board/detail/8648310",
   "howTo": "게임 내",
   "postCount": 4,
-  "updatedAt": "2027-01-01T00:02:00.428Z",
+  "updatedAt": "2027-01-01T02:23:42.138Z",
   "codes": [
+    {
+      "code": "DR2701",
+      "reward": "",
+      "expiry": "2027-01-31",
+      "expiryFrom": "event",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-01",
+      "lastSeen": "2027-01-01",
+      "status": "active"
+    },
     {
       "code": "DRAGONRISE12",
       "reward": "",
