@@ -7,14 +7,23 @@
   "loungeId": "KALPA_OF_UNIVERSE",
   "sourceUrl": "https://game.naver.com/lounge/KALPA_OF_UNIVERSE/board/detail/8652643",
   "howTo": "",
-  "postCount": 47,
-  "updatedAt": "2027-01-02T03:56:00.062Z",
+  "postCount": 48,
+  "updatedAt": "2027-01-02T06:34:19.753Z",
   "codes": [
     {
       "code": "HEROSKILL0102",
       "reward": "",
       "expiry": "2027-01-08",
       "postedAt": "2027-01-02",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "code": "HAPPY2027",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-01",
       "firstSeen": "2027-01-02",
       "lastSeen": "2027-01-02",
       "status": "active"

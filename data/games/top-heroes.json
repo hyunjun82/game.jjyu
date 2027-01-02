@@ -7,8 +7,8 @@
   "loungeId": "Top_Heroes",
   "sourceUrl": "https://game.naver.com/lounge/Top_Heroes/board/detail/8652434",
   "howTo": "",
-  "postCount": 44,
-  "updatedAt": "2027-01-02T03:54:01.842Z",
+  "postCount": 42,
+  "updatedAt": "2027-01-02T06:32:16.311Z",
   "codes": [
     {
       "code": "GB928846B56",
@@ -24,6 +24,15 @@
       "reward": "",
       "expiry": "2027-01-02",
       "postedAt": "2027-01-02",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "code": "GB98C031A3C8",
+      "reward": "",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
       "firstSeen": "2027-01-02",
       "lastSeen": "2027-01-02",
       "status": "active"

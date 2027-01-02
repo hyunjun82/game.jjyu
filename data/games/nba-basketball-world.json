@@ -5,11 +5,20 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNjEyMjVfMTg2/MDAxNzk4MTY2MzAzNjI1.suhIbXvaQOAjFzT6Xp0twiEtfq-gP2g7ofuKBIgKd2sg.UuOMUHSMd0hY3mw6OkF5sRaFj2zoS1B1gYALOPAHwOwg.PNG/image.png",
   "source": "naver-lounge",
   "loungeId": "NBABW2026",
-  "sourceUrl": "https://game.naver.com/lounge/NBABW2026/board/detail/8625981",
+  "sourceUrl": "https://game.naver.com/lounge/NBABW2026/board/detail/8648418",
   "howTo": "게임 접속 후 활성화 코드 입력 메뉴 에서 쿠폰 코드를 입력하시면 보상을 수령하실 수 있습니다. ⚠️ 유의사항 쿠폰은 계정당 1회만 사용할 수 있습니다.",
-  "postCount": 5,
-  "updatedAt": "2027-01-02T03:54:03.052Z",
+  "postCount": 6,
+  "updatedAt": "2027-01-02T06:32:18.668Z",
   "codes": [
+    {
+      "code": "JAN1HOOP",
+      "reward": "",
+      "expiry": "2027-01-15",
+      "postedAt": "2027-01-01",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
     {
       "code": "HUSTLE26",
       "reward": "",
