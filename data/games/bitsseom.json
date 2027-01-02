@@ -5,13 +5,33 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-02T00:16:48.859Z",
+  "updatedAt": "2027-01-02T04:09:16.917Z",
   "codes": [
+    {
+      "code": "T9TYTA83UY",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/zcb2468/224540298439",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "code": "referral",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/zcb2468/224540298439",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
     {
       "code": "GYYE7EEGC6",
       "reward": "",
       "expiry": null,
-      "postedAt": "2027-01-02",
+      "postedAt": "2027-01-01",
       "sourceUrl": "https://blog.naver.com/backgomnote/224539188018",
       "firstSeen": "2027-01-02",
       "lastSeen": "2027-01-02",

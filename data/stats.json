@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-02T00:27:45.167Z",
+  "generatedAt": "2027-01-02T04:19:19.358Z",
   "today": "2027-01-02",
-  "todayNew": 27,
+  "todayNew": 45,
   "totals": {
     "games": 575,
-    "codes": 8737,
-    "active": 1208,
-    "expired": 7529,
-    "withExpiry": 4998
+    "codes": 8755,
+    "active": 1228,
+    "expired": 7527,
+    "withExpiry": 5009
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2027-01-02",
-      "count": 27
+      "count": 45
     }
   ],
   "expiringSoon": [
@@ -89,6 +89,12 @@
     {
       "slug": "sword-king-idle",
       "code": "26HOUR",
+      "expiry": "2027-01-02",
+      "days": 0
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB031442F22",
       "expiry": "2027-01-02",
       "days": 0
     },
@@ -165,6 +171,12 @@
       "days": 1
     },
     {
+      "slug": "plantis-zombie-gangsters",
+      "code": "QTUL2G",
+      "expiry": "2027-01-03",
+      "days": 1
+    },
+    {
       "slug": "potatozombie",
       "code": "G3WZ6PCPVAUZD4",
       "expiry": "2027-01-03",
@@ -203,6 +215,12 @@
     {
       "slug": "three-kingdoms-senkiban",
       "code": "2027HNYSGS",
+      "expiry": "2027-01-03",
+      "days": 1
+    },
+    {
+      "slug": "top-heroes",
+      "code": "GB928846B56",
       "expiry": "2027-01-03",
       "days": 1
     },
@@ -349,24 +367,6 @@
       "code": "U5H9RJ",
       "expiry": "2027-01-04",
       "days": 2
-    },
-    {
-      "slug": "doomsday-warrior",
-      "code": "LUCKYNEWYEAR",
-      "expiry": "2027-01-05",
-      "days": 3
-    },
-    {
-      "slug": "doomsday-warrior",
-      "code": "MERRYXMAS",
-      "expiry": "2027-01-05",
-      "days": 3
-    },
-    {
-      "slug": "eternal-evolution",
-      "code": "EE12259GRE",
-      "expiry": "2027-01-05",
-      "days": 3
     }
   ],
   "topGames": [
@@ -406,6 +406,11 @@
       "total": 16
     },
     {
+      "slug": "rogw-remains-of-gods",
+      "active": 16,
+      "total": 53
+    },
+    {
       "slug": "aniimo",
       "active": 15,
       "total": 20
@@ -416,9 +421,9 @@
       "total": 122
     },
     {
-      "slug": "rogw-remains-of-gods",
-      "active": 15,
-      "total": 52
+      "slug": "dungeon-hunter6-awakening",
+      "active": 12,
+      "total": 61
     },
     {
       "slug": "eternal-chronicle",
@@ -434,11 +439,6 @@
       "slug": "three-kingdoms-go",
       "active": 12,
       "total": 17
-    },
-    {
-      "slug": "dungeon-hunter6-awakening",
-      "active": 11,
-      "total": 60
     },
     {
       "slug": "gray-saga",

@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-02T00:21:21.659Z",
+  "updatedAt": "2027-01-02T04:13:33.208Z",
   "codes": [
     {
       "code": "STELLANDR1225",
@@ -40,10 +40,30 @@
     {
       "code": "STELLAGIFT",
       "reward": "",
-      "expiry": "2027-01-12",
-      "postedAt": "2026-12-28",
-      "sourceUrl": "https://blog.naver.com/ssuggest1/224533952572",
+      "expiry": "2027-12-13",
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/bluekai1/224538413873",
       "firstSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "code": "STELLA261127",
+      "reward": "",
+      "expiry": "2027-12-13",
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/bluekai1/224538413873",
+      "firstSeen": "2026-12-05",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "code": "STELLAKROPEN",
+      "reward": "",
+      "expiry": "2027-12-13",
+      "postedAt": "2027-01-02",
+      "sourceUrl": "https://blog.naver.com/bluekai1/224538413873",
+      "firstSeen": "2026-12-04",
       "lastSeen": "2027-01-02",
       "status": "active"
     },
@@ -65,26 +85,6 @@
       "sourceUrl": "https://blog.naver.com/jjsabu/224511231301",
       "firstSeen": "2026-12-11",
       "lastSeen": "2026-12-26",
-      "status": "expired"
-    },
-    {
-      "code": "STELLA261127",
-      "reward": "",
-      "expiry": "2026-12-07",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224507007513",
-      "firstSeen": "2026-12-05",
-      "lastSeen": "2027-01-02",
-      "status": "expired"
-    },
-    {
-      "code": "STELLAKROPEN",
-      "reward": "",
-      "expiry": "2026-12-13",
-      "postedAt": "2026-12-08",
-      "sourceUrl": "https://blog.naver.com/kdj111111111/224507007513",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2027-01-02",
       "status": "expired"
     }
   ]

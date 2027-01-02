@@ -2,14 +2,23 @@
   "slug": "dragon-w",
   "titleEn": "DragonW",
   "titleKo": "드래곤W: 금기의 마법",
-  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTcg/MDAxNzk4NjI1NjM1MzU5.G1qw4AyTzwMsOm18zM5EfkVP7XePUVDjkJICknhVlq0g.XFjTmihrYCiGZHjsxF5pB3U-5O6MKt-XgeYgf_cAhiIg.JPEG/%EC%BF%A0%ED%8F%B0%EC%BD%94%EB%93%9C_(800_X_150).jpg",
+  "image": "https://nng-phinf.pstatic.net/MjAyNjEyMzBfMTQ0/MDAxNzk4NjI1NjY5OTM1.Z6naVVWOU2a_qxE2_QB-kBKF2Z75itqbVosT1VdgcLgg.y6SLzvWer89cAcktCmlUzvO53FfbaZAtKHgCe1K3CAEg.JPEG/%EC%BF%A0%ED%8F%B0%EC%BD%94%EB%93%9C_(800_X_150).jpg",
   "source": "naver-lounge",
   "loungeId": "DragonW",
-  "sourceUrl": "https://game.naver.com/lounge/DragonW/board/detail/8648411",
+  "sourceUrl": "https://game.naver.com/lounge/DragonW/board/detail/8652444",
   "howTo": "- 메인 화면 좌측 상단 [혜택] - [교환코드] - [쿠폰 입력] - 쿠폰은 13레벨 이후에 사용 가능하며, 사용 후 게임 내 우편으로 지급됩니다. (캐릭터당 1회 사용 가능)",
-  "postCount": 15,
-  "updatedAt": "2027-01-02T00:05:59.499Z",
+  "postCount": 16,
+  "updatedAt": "2027-01-02T03:58:22.035Z",
   "codes": [
+    {
+      "code": "R4F8T1M6",
+      "reward": "",
+      "expiry": "2027-01-07",
+      "postedAt": "2027-01-02",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
     {
       "code": "A7S9K2P5",
       "reward": "",
