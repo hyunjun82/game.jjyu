@@ -5,11 +5,29 @@
   "image": "https://nng-phinf.pstatic.net/MjAyNTA4MjBfMTA5/MDAxNzU1NjYzNzI3ODMz.ichpLe3bwT6Ky6RRk-RHuuboYktzAjlqiT5XLuFWxgIg.lp70tvlUXxwmdmNEexL5knqOHJRxGvaNQCX1hO0Y4Jcg.PNG/icon150.png",
   "source": "naver-lounge",
   "loungeId": "Ghost_Hunter",
-  "sourceUrl": "https://game.naver.com/lounge/Ghost_Hunter/board/detail/8621778",
+  "sourceUrl": "https://game.naver.com/lounge/Ghost_Hunter/board/detail/8653399",
   "howTo": "",
-  "postCount": 475,
-  "updatedAt": "2027-01-02T06:32:57.309Z",
+  "postCount": 476,
+  "updatedAt": "2027-01-02T11:06:45.558Z",
   "codes": [
+    {
+      "code": "0102mmm",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-02",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
+    {
+      "code": "0103mmm",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2027-01-02",
+      "firstSeen": "2027-01-02",
+      "lastSeen": "2027-01-02",
+      "status": "active"
+    },
     {
       "code": "1225hjk",
       "reward": "",
@@ -560,24 +578,6 @@
       "status": "expired"
     },
     {
-      "code": "606wfc",
-      "reward": "",
-      "expiry": "2026-06-08",
-      "postedAt": "2026-06-06",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2027-01-02",
-      "status": "expired"
-    },
-    {
-      "code": "607rbh",
-      "reward": "",
-      "expiry": "2026-06-08",
-      "postedAt": "2026-06-06",
-      "firstSeen": "2026-09-19",
-      "lastSeen": "2027-01-02",
-      "status": "expired"
-    },
-    {
       "code": "1114bfre",
       "reward": "",
       "expiry": "2025-11-17",
@@ -609,6 +609,24 @@
       "reward": "",
       "expiry": "2025-12-01",
       "postedAt": "2025-11-28",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "606wfc",
+      "reward": "",
+      "expiry": "2026-06-08",
+      "postedAt": "2026-06-06",
+      "firstSeen": "2026-09-19",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "607rbh",
+      "reward": "",
+      "expiry": "2026-06-08",
+      "postedAt": "2026-06-06",
       "firstSeen": "2026-09-19",
       "lastSeen": "2027-01-02",
       "status": "expired"
