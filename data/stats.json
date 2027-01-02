@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-02T11:38:11.230Z",
+  "generatedAt": "2027-01-02T14:09:15.432Z",
   "today": "2027-01-02",
-  "todayNew": 65,
+  "todayNew": 73,
   "totals": {
-    "games": 576,
-    "codes": 8775,
-    "active": 1248,
-    "expired": 7527,
-    "withExpiry": 5020
+    "games": 577,
+    "codes": 8783,
+    "active": 1249,
+    "expired": 7534,
+    "withExpiry": 5021
   },
   "newByDate": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "date": "2027-01-02",
-      "count": 65
+      "count": 73
     }
   ],
   "expiringSoon": [
@@ -386,14 +386,14 @@
       "total": 36
     },
     {
+      "slug": "geim",
+      "active": 19,
+      "total": 36
+    },
+    {
       "slug": "raas",
       "active": 18,
       "total": 23
-    },
-    {
-      "slug": "geim",
-      "active": 17,
-      "total": 34
     },
     {
       "slug": "idle-berserker",
@@ -471,5 +471,5 @@
       "total": 31
     }
   ],
-  "noImage": 179
+  "noImage": 180
 }

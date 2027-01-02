@@ -5,7 +5,7 @@
   "image": null,
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-02T06:24:23.656Z",
+  "updatedAt": "2027-01-02T13:56:41.748Z",
   "codes": [
     {
       "code": "NEWYEAR2027ORIGIN",
@@ -51,28 +51,8 @@
       "code": "melasculaishere",
       "reward": "",
       "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2027-01-02",
-      "status": "expired"
-    },
-    {
-      "code": "newraidcordin",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
-      "firstSeen": "2026-12-06",
-      "lastSeen": "2027-01-02",
-      "status": "expired"
-    },
-    {
-      "code": "keepfaith",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224508049232",
       "firstSeen": "2026-12-06",
       "lastSeen": "2027-01-02",
       "status": "expired"
@@ -81,8 +61,28 @@
       "code": "gowtherrerun",
       "reward": "",
       "expiry": "2026-12-08",
-      "postedAt": "2026-12-04",
-      "sourceUrl": "https://blog.naver.com/tmclsms1dlek/224503400704",
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224508049232",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "newraidcordin",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224508049232",
+      "firstSeen": "2026-12-06",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
+      "code": "keepfaith",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-08",
+      "sourceUrl": "https://blog.naver.com/znvhsdl/224508049232",
       "firstSeen": "2026-12-06",
       "lastSeen": "2027-01-02",
       "status": "expired"
