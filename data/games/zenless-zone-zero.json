@@ -5,7 +5,7 @@
   "image": "https://media.pocketgamer.com/artwork/na-34179-1710751368/zenless-zone-zero-ios-android-amplifying-cover.jpg",
   "source": "naver-search",
   "howTo": "",
-  "updatedAt": "2027-01-01T18:36:08.521Z",
+  "updatedAt": "2027-01-02T00:08:26.888Z",
   "codes": [
     {
       "code": "SEASUNBRINGER",
@@ -32,7 +32,7 @@
       "reward": "",
       "expiry": null,
       "postedAt": "2026-12-31",
-      "sourceUrl": "https://blog.naver.com/noorimer/224538563686",
+      "sourceUrl": "https://blog.naver.com/hyjueng/224538465126",
       "firstSeen": "2026-12-31",
       "lastSeen": "2027-01-02",
       "status": "active"
@@ -41,19 +41,9 @@
       "code": "RETURN2ZZZ",
       "reward": "",
       "expiry": "2027-01-12",
-      "postedAt": "2027-01-02",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224539819184",
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224521311049",
       "firstSeen": "2026-12-07",
-      "lastSeen": "2027-01-02",
-      "status": "active"
-    },
-    {
-      "code": "LEVELUP34",
-      "reward": "",
-      "expiry": "2027-01-12",
-      "postedAt": "2027-01-02",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224539819184",
-      "firstSeen": "2026-11-25",
       "lastSeen": "2027-01-02",
       "status": "active"
     },
@@ -61,29 +51,19 @@
       "code": "INKSHIFT34",
       "reward": "",
       "expiry": "2027-01-12",
-      "postedAt": "2027-01-02",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224539819184",
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224521311049",
       "firstSeen": "2026-11-25",
       "lastSeen": "2027-01-02",
       "status": "active"
     },
     {
-      "code": "HOLLOWRUN34",
+      "code": "LEVELUP34",
       "reward": "",
-      "expiry": null,
-      "postedAt": "2027-01-02",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224539819184",
+      "expiry": "2027-01-12",
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224521311049",
       "firstSeen": "2026-11-25",
-      "lastSeen": "2027-01-02",
-      "status": "active"
-    },
-    {
-      "code": "ZZZ34SUNBRINGER",
-      "reward": "",
-      "expiry": null,
-      "postedAt": "2027-01-02",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224539819184",
-      "firstSeen": "2026-11-21",
       "lastSeen": "2027-01-02",
       "status": "active"
     },
@@ -91,8 +71,8 @@
       "code": "ZENLESSGIFT",
       "reward": "50 Polychrome, 2 Official Investigator Log, 3 W-Engine Power Supply, 1 Bangboo Algorithm Module",
       "expiry": "2027-01-12",
-      "postedAt": "2027-01-02",
-      "sourceUrl": "https://blog.naver.com/didcjddns/224539819184",
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224521311049",
       "firstSeen": "2026-08-31",
       "lastSeen": "2027-01-02",
       "status": "active"
@@ -128,6 +108,16 @@
       "status": "expired"
     },
     {
+      "code": "HOLLOWRUN34",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224521311049",
+      "firstSeen": "2026-11-25",
+      "lastSeen": "2027-01-02",
+      "status": "expired"
+    },
+    {
       "code": "SUNBRINGER",
       "reward": "",
       "expiry": null,
@@ -145,6 +135,16 @@
       "sourceUrl": "https://blog.naver.com/riwen/224491377917",
       "firstSeen": "2026-11-25",
       "lastSeen": "2026-12-11",
+      "status": "expired"
+    },
+    {
+      "code": "ZZZ34SUNBRINGER",
+      "reward": "",
+      "expiry": null,
+      "postedAt": "2026-12-18",
+      "sourceUrl": "https://blog.naver.com/eeuu1133/224521311049",
+      "firstSeen": "2026-11-21",
+      "lastSeen": "2027-01-02",
       "status": "expired"
     },
     {
